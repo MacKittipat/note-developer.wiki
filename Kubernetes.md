@@ -20,4 +20,8 @@ Application can run in same environment during development and in production.
 ### 3. DevOps and NoOps
 Developer are able to deploy application without knowing about hardware and infrastructure.
 
+## Container technologies
 
+### Virtual Machine vs Container 
+
+* When software components start getting smaller and their numbers start to grow, you can’t give each of them their own VM.
