@@ -1,11 +1,21 @@
-# Monolith to Microservices
+## Why Kubernetes
+
+1. Moving from Monolith to Microservices
 
 **Monolith**
-* Slow release cycle.
+* Each component tightly coupled. Have to developed, deployed and managed as one entity.
+* Change to one part require a deployment of whole application.
+* Require powerful server when application is getting bigger.
+* Good with scale up but expensive.
 
-**Microservices**
-* There are too many deployable component.
-* Difficult to manage and configure. We need automation tool, Kubernetes.
+**Microservices** : Each service run as independent process and communicate with other service through APIs. 
+* There are too many deployable component. Difficult to manage and configure. We need automation tool, Kubernetes.
 
 **Kubernetes**
 * Abstracts away the hardware infrastructure and expose whole data-center as single enormous computational resource.
+
+2. Providing consistent environment to application. Application can run in same environment during development and in production.
+
+3. Developer are able to deploy application without knowing about hardware and infrastructure.
+
+
