@@ -37,3 +37,4 @@ Developer are able to deploy application without knowing about hardware and infr
 
 * Allows you to easily deploy and manage containerized applications on top of it.
 * Enable you to run application on thousands server as it is single server.
+* Consist of Master and Worker node. 
