@@ -3,21 +3,26 @@
 ### 1. Moving from Monolith to Microservices
 
 **Monolith**
+
 * Each component tightly coupled. Have to developed, deployed and managed as one entity.
 * Change to one part require a deployment of whole application.
 * Require powerful server when application is getting bigger.
 * Good with scale up but expensive.
 
 **Microservices** : Each service run as independent process and communicate with other service through APIs. 
+
 * There are too many deployable component. Difficult to manage and configure. We need automation tool, Kubernetes.
 
 **Kubernetes**
+
 * Abstracts away the hardware infrastructure and expose whole data-center as single enormous computational resource.
 
-### 2. Providing consistent environment to application. 
+### 2. Providing consistent environment to application.
+ 
 Application can run in same environment during development and in production.
 
 ### 3. DevOps and NoOps
+
 Developer are able to deploy application without knowing about hardware and infrastructure.
 
 ## Container technologies
@@ -25,3 +30,5 @@ Developer are able to deploy application without knowing about hardware and infr
 ### Virtual Machine vs Container 
 
 * When software components start getting smaller and their numbers start to grow, you can’t give each of them their own VM.
+* Containers are much more lightweight. Allows you to run higher numbers of software components on the same hardware.
+* Run a container, nothing needs to be booted up, as is the case in VMs. A process run in a container starts up immediately.
