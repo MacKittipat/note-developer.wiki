@@ -32,3 +32,8 @@ Developer are able to deploy application without knowing about hardware and infr
 * When software components start getting smaller and their numbers start to grow, you can’t give each of them their own VM.
 * Containers are much more lightweight. Allows you to run higher numbers of software components on the same hardware.
 * Run a container, nothing needs to be booted up, as is the case in VMs. A process run in a container starts up immediately.
+
+## Kubernetes 
+
+* Allows you to easily deploy and manage containerized applications on top of it.
+* Enable you to run application on thousands server as it is single server.
