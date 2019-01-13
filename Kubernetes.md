@@ -1,6 +1,6 @@
 ## Why Kubernetes
 
-1. Moving from Monolith to Microservices
+### 1. Moving from Monolith to Microservices
 
 **Monolith**
 * Each component tightly coupled. Have to developed, deployed and managed as one entity.
@@ -14,8 +14,10 @@
 **Kubernetes**
 * Abstracts away the hardware infrastructure and expose whole data-center as single enormous computational resource.
 
-2. Providing consistent environment to application. Application can run in same environment during development and in production.
+### 2. Providing consistent environment to application. 
+Application can run in same environment during development and in production.
 
-3. Developer are able to deploy application without knowing about hardware and infrastructure.
+### 3. DevOps and NoOps
+Developer are able to deploy application without knowing about hardware and infrastructure.
 
 
