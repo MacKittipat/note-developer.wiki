@@ -50,4 +50,14 @@ Developer are able to deploy application without knowing about hardware and infr
   * Kublet
   * Kubernetes Service Proxy
 
+### Run application in Kubernetes
+
+Package it up to container image, push to image registry, and the post description of app to Kubernetes API server.
+
+### Benefit of using Kubernetes
+
+* Decouple app from infrastructure.
+* App are freely to around cluster at anytime.
+* Monitor app and automatically reschedule them to other node in case of node failure.
+* Auto scale.
 
