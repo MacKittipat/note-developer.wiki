@@ -67,4 +67,4 @@ Package it up to container image, push to image registry, and the post descripti
 * Container should have only one process.
 * Pods may have multiple container in the same node.
 * Pods allow you to run related processes together.
-
+* Container should not run multiple processes and Pod should not contain multiple containers if they don't need to run on the same machine.
