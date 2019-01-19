@@ -57,7 +57,7 @@ Package it up to container image, push to image registry, and the post descripti
 ### Benefit of using Kubernetes
 
 * Decouple app from infrastructure.
-* App are freely to around cluster at anytime.
+* App are freely move around cluster at anytime.
 * Monitor app and automatically reschedule them to other node in case of node failure.
 * Auto scale.
 
