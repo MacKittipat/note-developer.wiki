@@ -61,3 +61,10 @@ Package it up to container image, push to image registry, and the post descripti
 * Monitor app and automatically reschedule them to other node in case of node failure.
 * Auto scale.
 
+## Pods
+
+* Co-located group of container.
+* Container should have only one process.
+* Pods may have multiple container in the same node.
+* Pods allow you to run related processes together.
+
