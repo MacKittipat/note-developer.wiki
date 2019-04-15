@@ -26,12 +26,14 @@ Example :
 * ZooKeeper
 
 It is :
-* It is database that store location of service. 
-* Once service is start. It will register with Service discovery. If service is down, it will be remove from Service discovery.
+* It is database of available service instances.
+* Once service instance is start, It will register with Service discovery.
+* Once service instance is down, it will be remove from Service discovery.
 
 Why need it : 
-* In cloud environment, service have dynamic IP address. Service consumer need to find location of service by Service discovery.
-* It help service scale easier.
+* In cloud environment, Service instance have dynamic IP address. Service consumer need to find location of service by Service discovery.
+* Offer ability to quickly scale number of service instance. Service consumer are abstracted away from physical location of service.
+* It help increase application resiliency. When a service instance becomes unhealthy or unavailable, most service discovery will remove that instance from its internal list of available services.
 
 ### Circuit Breaker
 
