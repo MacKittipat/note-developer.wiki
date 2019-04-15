@@ -44,3 +44,9 @@ Why need it :
 * Zuul
 * Kong
 
+It is : 
+* Filter, Router for all services.
+* Acts as an intermediary between the service client and a service being invoked.
+
+Why need it : 
+* Implement security, logging, metric in API Gateway only instead of in all services.
