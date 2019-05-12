@@ -16,7 +16,8 @@
   * Message in queue is delivered once to single consumer.
   * Message is in queue until it is delivered or expired.
 * Topic/Pub-Sub
-  * 
+  * Message are sent and received either sync or async.
+  * Message in topic is delivered to all consumers.
 
 Ref : 
 * https://www.3pillarglobal.com/insights/rabbitmq-understanding-message-broker
