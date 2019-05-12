@@ -1,8 +1,8 @@
 # Note Camel & ActiveMQ
 
 ## ActiveMQ
+* Implementation of JSM.
 * Message broker for remote communication between system using JMS specifications.
-* It is implementation of JSM.
 * Provide ability for communication in asynchronous, loosely coupled manner.
 
 
