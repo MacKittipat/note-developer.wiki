@@ -10,6 +10,14 @@
 * Consumer : Consuming message.
 * Message : Consist of Header, provide metadata and payload, an actual message.
 
+### JMS Domain
+* Queue/Point-To-Point
+  * Message are sent and received either sync or async.
+  * Message in queue is delivered once to single consumer.
+  * Message is in queue until it is delivered or expired.
+* Topic/Pub-Sub
+  * 
+
 Ref : 
 * https://www.3pillarglobal.com/insights/rabbitmq-understanding-message-broker
 * https://dzone.com/articles/when-use-apache-camel
