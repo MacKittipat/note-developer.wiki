@@ -8,4 +8,4 @@
   * Atomic : All or nothing. If one of command fail, all will fail.
   * Consistency
   * Isolation
-  * Durability :  The effects of a successfully accomplished transaction are permanently recorded in the database. 
+  * Durability :  The effects of a successfully accomplished transaction are permanently stored in the database. 
