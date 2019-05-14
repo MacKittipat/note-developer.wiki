@@ -11,6 +11,17 @@
 * Scale only high traffic service.
 * Deploy each service is independent from other service.
 
+## Synchronous vs Asynchronous
+
+### Synchronous 
+* Request/Response or Orchestration.
+* Request/Response can be Asynchronous. Client send asynchronous request and wait for callback.
+* Request to server is blocked until the operation complete.
+
+### Asynchronous
+* Event-base or Choreography
+* Client emit event and other services can subscribe to event.
+
 ## Tools 
 
 ### Configuration Server 
