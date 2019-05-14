@@ -17,6 +17,7 @@
 * Request/Response or Orchestration.
 * Request/Response can be Asynchronous. Client send asynchronous request and wait for callback.
 * Request to server is blocked until the operation complete.
+* Example, RPC, REST
 
 ### Asynchronous
 * Event-base or Choreography
