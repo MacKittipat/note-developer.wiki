@@ -63,3 +63,8 @@ It is :
 
 Why need it : 
 * Implement security, logging, metric in API Gateway only instead of in all services.
+
+
+## Ref
+
+* https://blogs.oracle.com/developers/getting-started-with-microservices-part-one
