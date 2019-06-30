@@ -68,3 +68,4 @@ Why need it :
 ## Ref
 
 * https://blogs.oracle.com/developers/getting-started-with-microservices-part-one
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/
