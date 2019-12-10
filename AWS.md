@@ -3,7 +3,7 @@
 ### Region
 
 * It is a collection of Availability Zone (AZ)
-* Each Region have at least 2 AZs
+* Each Region have multiple, isolated locations that are known as Availability Zones
 * Region consideration
   * Cost
   * Latency (Distance to customer)
