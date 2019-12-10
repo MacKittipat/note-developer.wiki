@@ -1,6 +1,6 @@
 # AWS
 
-### Region
+## Region
 * It is a collection of Availability Zone (AZ)
 * Each Region have multiple, isolated locations that are known as Availability Zones
 * Region consideration
@@ -12,6 +12,8 @@
 For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
 * `ap-southeast-1a`
 * `ap-southeast-1b`
+
+## Network
 
 ### VPC (Virtual Private Cloud)
 * Used to isolate your application from the millions of other applications all running on AWS
@@ -28,11 +30,11 @@ For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
 * `10.10.1.0/24` => Fix first 24 digit, `10.10.1.*`
 
 
-### EC2
+## EC2
 * Compute service
 * Allow us to provision virtual server on demand, called EC2 instance 
 
-### Services
+## Services
 * EC2
 * ECS : Elastic Container Service
 * ELB : Elastic Load Balancing
