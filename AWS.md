@@ -25,6 +25,8 @@ For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
 * Can be public and private 
 * Must be assigned AZ
 * After creating a VPC, you can add one or more Subnets in each Availability Zone
+* When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block. 
+* Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones.
 
 ### CIDR block 
 * `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
