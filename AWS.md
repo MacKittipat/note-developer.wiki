@@ -11,3 +11,11 @@
   * Service (New features)
 
  
+
+### Services
+
+* EC2
+* ECS
+* Lambda
+* RDS
+* SQS
