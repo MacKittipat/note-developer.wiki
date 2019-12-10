@@ -1,7 +1,6 @@
 # AWS
 
 ### Region
-
 * It is a collection of Availability Zone (AZ)
 * Each Region have multiple, isolated locations that are known as Availability Zones
 * Region consideration
@@ -10,13 +9,30 @@
   * Compliance
   * Service (New features)
 
-### EC2
+For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
+* `ap-southeast-1a`
+* `ap-southeast-1b`
 
+### VPC (Virtual Private Cloud)
+* Used to isolate your application from the millions of other applications all running on AWS
+* Provide a box that all of your application lives inside, and the idea is nothing comes in the box, nothing gets out of the box, without your specific permission
+* When you create a VPC, you also then divide the space inside the VPC into Subnets
+* Span across AZs
+
+### Subnet 
+* Can be public and private 
+* Must be assigned AZ
+
+### CIDR block 
+* `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
+* `10.10.1.0/24` => Fix first 24 digit, `10.10.1.*`
+
+
+### EC2
 * Compute service
 * Allow us to provision virtual server on demand, called EC2 instance 
 
 ### Services
-
 * EC2
 * ECS : Elastic Container Service
 * ELB : Elastic Load Balancing
