@@ -19,7 +19,7 @@ For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
 * Used to isolate your application from the millions of other applications all running on AWS
 * Provide a box that all of your application lives inside, and the idea is nothing comes in the box, nothing gets out of the box, without your specific permission
 * When you create a VPC, you also then divide the space inside the VPC into Subnets
-* Span across AZs
+* Spans all the Availability Zones in the Region
 
 ### Subnet 
 * Can be public and private 
