@@ -18,7 +18,8 @@
 ### Services
 
 * EC2
-* ECS
+* ECS : Elastic Container Service
+* ELB : Elastic Load Balancing
 * Lambda
 * RDS
 * SQS
