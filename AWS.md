@@ -10,7 +10,10 @@
   * Compliance
   * Service (New features)
 
- 
+### EC2
+
+* Compute service
+* Allow us to provision virtual server on demand, called EC2 instance 
 
 ### Services
 
