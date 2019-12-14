@@ -9,6 +9,8 @@
   * Compliance
   * Service (New features)
 
+## Availability Zone (AZ)
+
 For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
 * `ap-southeast-1a`
 * `ap-southeast-1b`
