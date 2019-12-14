@@ -1,7 +1,7 @@
 # AWS
 
 ## Region
-* Separate geographic areas that house AWS infrastructure.
+* Separate geographic areas that house AWS infrastructure
 * Each Region have multiple, isolated locations that are known as Availability Zones
 * Region consideration
   * Cost
@@ -18,17 +18,13 @@
 ## Network
 
 ### VPC (Virtual Private Cloud)
-* Used to isolate your application from the millions of other applications all running on AWS
-* Provide a box that all of your application lives inside, and the idea is nothing comes in the box, nothing gets out of the box, without your specific permission
-* When you create a VPC, you also then divide the space inside the VPC into Subnets
+* Used to isolate our application from the millions of other applications all running on AWS
 * Spans all the Availability Zones in the Region
 
 ### Subnet 
 * Can be public and private 
-* Must be assigned AZ
-* After creating a VPC, you can add one or more Subnets in each Availability Zone
-* When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block. 
-* Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones.
+* Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones
+* When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block
 
 ### CIDR block 
 * `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
