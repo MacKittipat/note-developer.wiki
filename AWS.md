@@ -1,7 +1,7 @@
 # AWS
 
 ## Region
-* It is a collection of Availability Zone (AZ)
+* Separate geographic areas that house AWS infrastructure.
 * Each Region have multiple, isolated locations that are known as Availability Zones
 * Region consideration
   * Cost
@@ -9,11 +9,11 @@
   * Compliance
   * Service (New features)
 
-## Availability Zone (AZ)
-
-For ex, Region `Singapore` (`ap-southeast-1`) have 2 AZs
-* `ap-southeast-1a`
-* `ap-southeast-1b`
+## Availability Zones (AZs)
+* Logical building block that makes up an AWS Region
+* For example, Region `Singapore` (`ap-southeast-1`) have 2 AZs
+  * `ap-southeast-1a`
+  * `ap-southeast-1b`
 
 ## Network
 
