@@ -1,0 +1,19 @@
+* *ngFor
+```
+<div *ngFor="let product of products">
+</div>
+```
+* *ngIf
+```
+<p *ngIf="product.description">
+</p>
+```
+* Interpolation `{{ }}`
+* Property binding `[ ]`
+* Event binding `( )`
+* Component
+  * Reuseable sets of UI functionality.
+  * Consist of 3 things 
+    * A component class that handles data and functionality.
+    * An HTML template that determines the UI. 
+    * Component-specific styles that define the look and feel.
