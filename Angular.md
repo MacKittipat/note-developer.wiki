@@ -17,3 +17,7 @@
     * A component class that handles data and functionality.
     * An HTML template that determines the UI. 
     * Component-specific styles that define the look and feel.
+* Input 
+  *  `@Input()` decorator indicates that the property value passes in from the component's parent
+* Output 
+  * `@Output() output = new EventEmitter();`
