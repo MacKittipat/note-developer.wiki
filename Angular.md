@@ -21,3 +21,5 @@
   *  `@Input()` decorator indicates that the property value passes in from the component's parent
 * Output 
   * `@Output() output = new EventEmitter();`
+* Service 
+  * Services are the place where you share data between parts of your application
