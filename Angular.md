@@ -40,7 +40,7 @@ ng generate component {COMPONENT_NAME}
 
 ## Other 
 
-* *ngFor
+* Repeater directive `*ngFor` 
 ```
 <div *ngFor="let product of products">
 </div>
