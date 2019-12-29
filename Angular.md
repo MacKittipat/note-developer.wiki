@@ -1,4 +1,4 @@
-## Concept 
+## Core Concept 
 
 * **Module**
   * Every Angular app has at least one NgModule class, the root module, which is conventionally named AppModule and resides in a file named app.module.ts
@@ -83,6 +83,23 @@ export class MessageService {
 * Two-way data binding `[(ngModel)]`
 * Pipe operator `|`,  used for format strings, currency amounts, dates and other display data
 
+## Directives
+
+* **Structural directives**
+  * `*ngFor`, Repeater directive
+  * `*ngIf`
+```
+<div *ngFor="let product of products">
+</div>
+
+<p *ngIf="product.description">
+</p>
+```
+
+* **Attribute directives**
+  * `[(ngModel)]`
+
+
 ## Angular CLI
 
 ```
@@ -101,16 +118,7 @@ ng generate service {SERVICE_NAME}
 
 ## Other 
 
-* Repeater directive `*ngFor` 
-```
-<div *ngFor="let product of products">
-</div>
-```
-* `*ngIf`
-```
-<p *ngIf="product.description">
-</p>
-```
+
 
 * Input 
   *  `@Input()` decorator indicates that the property value passes in from the component's parent
