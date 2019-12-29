@@ -3,9 +3,27 @@
 * Component
   * Reuseable sets of UI functionality.
   * Consist of 3 things 
-    * `app.component.ts` A component class that handles data and functionality.
-    * `app.component.html` An HTML template that determines the UI. 
-    * `app.component.css` Component-specific styles that define the look and feel.
+    * `heroes.component.ts` A component class that handles data and functionality.
+    * `heroes.component.html` An HTML template that determines the UI. 
+    * `heroes.component.css` Component-specific styles that define the look and feel.
+
+```ts
+import { Component, OnInit } from '@angular/core';
+
+@Component({
+  selector: 'app-heroes',
+  templateUrl: './heroes.component.html',
+  styleUrls: ['./heroes.component.css']
+})
+export class HeroesComponent implements OnInit {
+
+  constructor() { }
+
+  ngOnInit() {
+  }
+
+}
+```
 
 ## Angular CLI
 
