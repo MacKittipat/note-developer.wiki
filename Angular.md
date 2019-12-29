@@ -73,6 +73,16 @@ export class MessageService {
 
 ```
 
+## Data Binding 
+
+![](https://angular.io/generated/images/guide/architecture/databinding.png)
+
+* Interpolation binding `{{ }}`
+* Property binding `[ ]`
+* Event binding `( )`
+* Two-way data binding `[(ngModel)]`
+* Pipe operator `|`,  used for format strings, currency amounts, dates and other display data
+
 ## Angular CLI
 
 ```
@@ -101,11 +111,7 @@ ng generate service {SERVICE_NAME}
 <p *ngIf="product.description">
 </p>
 ```
-* Interpolation binding `{{ }}`
-* Property binding `[ ]`
-* Event binding `( )`
-* Pipe operator `|`,  used for format strings, currency amounts, dates and other display data
-* Two-way data binding `[(ngModel)]`
+
 * Input 
   *  `@Input()` decorator indicates that the property value passes in from the component's parent
 * Output 
