@@ -45,7 +45,7 @@ ng generate component {COMPONENT_NAME}
 <div *ngFor="let product of products">
 </div>
 ```
-* *ngIf
+* `*ngIf`
 ```
 <p *ngIf="product.description">
 </p>
