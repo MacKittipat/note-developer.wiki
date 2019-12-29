@@ -23,3 +23,13 @@
   * `@Output() output = new EventEmitter();`
 * Service 
   * Services are the place where you share data between parts of your application
+
+## Angular CLI
+
+```
+# Create new angular app name, mac-angular
+ng new mac-angular 
+
+# Run angular app and open browser
+ng serve --open 
+```
