@@ -36,6 +36,9 @@ ng serve --open
 
 # Generate component 
 ng generate component {COMPONENT_NAME}
+
+# Generate service 
+ng generate service {SERVICE_NAME}
 ```
 
 ## Other 
