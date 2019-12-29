@@ -50,6 +50,8 @@ export class HeroesComponent implements OnInit {
 
 * **Service**
 
+  * The place where you share data between parts of your application
+
 ```ts
 import { Injectable } from '@angular/core';
 
@@ -125,4 +127,4 @@ ng generate service {SERVICE_NAME}
 * Output 
   * `@Output() output = new EventEmitter();`
 * Service 
-  * Services are the place where you share data between parts of your application
+  * Services are 
