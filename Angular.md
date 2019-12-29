@@ -10,11 +10,14 @@
 ## Angular CLI
 
 ```
-# Create new angular app name, mac-angular
-ng new mac-angular 
+# Create new angular app name
+ng new {APP_NAME}
 
 # Run angular app and open browser
 ng serve --open 
+
+# Generate component 
+ng generate component {COMPONENT_NAME}
 ```
 
 ## Other 
@@ -29,7 +32,7 @@ ng serve --open
 <p *ngIf="product.description">
 </p>
 ```
-* Interpolation `{{ }}`
+* Interpolation binding `{{ }}`
 * Property binding `[ ]`
 * Event binding `( )`
 
