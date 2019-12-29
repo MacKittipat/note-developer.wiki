@@ -54,7 +54,7 @@ ng generate component {COMPONENT_NAME}
 * Property binding `[ ]`
 * Event binding `( )`
 * Pipe operator `|`,  used for format strings, currency amounts, dates and other display data
-
+* Two-way data binding `[(ngModel)]`
 * Input 
   *  `@Input()` decorator indicates that the property value passes in from the component's parent
 * Output 
