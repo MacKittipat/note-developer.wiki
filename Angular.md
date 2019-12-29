@@ -1,6 +1,6 @@
 ## Concept 
 
-* Module 
+* **Module**
   * Every Angular app has at least one NgModule class, the root module, which is conventionally named AppModule and resides in a file named app.module.ts
 
 ```ts
@@ -22,7 +22,7 @@ export class AppModule { }
     * providers: Creators of services that this NgModule contributes to the global collection of services; they become accessible in all parts of the app
     * bootstrap: The main application view, called the root component, which hosts all other app views. Only the root NgModule should set the bootstrap property.
 
-* Component
+* **Component**
   * Reuseable sets of UI functionality.
   * Consist of 3 things 
     * `heroes.component.ts` A component class that handles data and functionality.
@@ -47,7 +47,7 @@ export class HeroesComponent implements OnInit {
 }
 ```
 
-* Service 
+* **Service**
 
 ```ts
 import { Injectable } from '@angular/core';
