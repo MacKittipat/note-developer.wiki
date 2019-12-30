@@ -2,8 +2,8 @@
 
 # Advantage 
 
-* Stateless. Server don't have to store token. No database lookup.
+* Stateless. Server don't have to store token. 
 * Performance. 
-  * For server to server communication, No round trip communication for validating token because client can create token by itself with secret key which is store in both client and server.
-  * No round trip communication, If client has secret key and want to validate the token. Client can validate with secret key.
-  * JWT can store all information client need such as user info, no database lookup required.
+  * No database lookup for checking token validity.
+  * JWT can store all information client need in payload such as user info, no round trip to server to get this info.
+  * Client can validate token if it has secret key. No round trip to check token validity.
