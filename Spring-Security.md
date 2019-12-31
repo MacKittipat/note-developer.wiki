@@ -59,5 +59,18 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 }
 ```
 
+Explanation : 
+
+1. Open http://localhost:8080/user, browser will redirect to /login page
+2. After enter user and pass and click login, `UsernamePasswordAuthenticationFilter.attemptAuthentication()` will intercept the request.
+It can intercept login page because there is path configuration in constructor.
+```java
+public UsernamePasswordAuthenticationFilter() {
+    super(new AntPathRequestMatcher("/login", "POST"));
+}
+```
+3. In `UsernamePasswordAuthenticationFilter`, `this.getAuthenticationManager().authenticate(authRequest)` will call `ProviderManager.authenticate()`
+4. In `ProviderManager`, `provider.authenticate(authentication);` will call `DaoAuthenticationProvider.authenticate()`
+
 ## Reference 
 * https://springbootdev.com/2017/08/23/spring-security-authentication-architecture/
