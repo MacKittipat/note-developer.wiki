@@ -3,8 +3,10 @@
 ## Architecture
 
 ![](https://github.com/MacKittipat/note-developer/blob/master/images/SpringSecurityArchitecture1.png?raw=true)
+Ref : http://shazsterblog.blogspot.com/2018/10/spring-security-authentication-security.html
 
 ![](https://github.com/MacKittipat/note-developer/blob/master/images/SpringSecurityArchitecture2.png?raw=true)
+Ref : https://docs.gigaspaces.com/latest/security/introducing-spring-security.html
 
 ## Example 
 
@@ -55,5 +57,4 @@ public class WebSecurityConfig extends WebSecurityConfigurerAdapter {
 ```
 
 ## Reference 
-* https://docs.gigaspaces.com/latest/security/introducing-spring-security.html
-* http://shazsterblog.blogspot.com/2018/10/spring-security-authentication-security.html
+* https://springbootdev.com/2017/08/23/spring-security-authentication-architecture/
