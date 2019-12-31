@@ -73,7 +73,24 @@ public UsernamePasswordAuthenticationFilter() {
 4. In `ProviderManager`, `provider.authenticate(authentication);` will call `DaoAuthenticationProvider.authenticate()` to check username and password.
 
 ## Filter 
-`DelegatingFilterProxy.doFilter()` -> `FilterChainProxy.doFilter()` -> `AbstractAuthenticationProcessingFilter.doFilter()` -> `UsernamePasswordAuthenticationFilter.attemptAuthentication()`
+
+`DelegatingFilterProxy` use `FilterChainProxy` to execute filter in order from `WebAsyncManagerIntegrationFilter` to `FilterSecurityInterceptor`
+
+### Execute order
+
+`DelegatingFilterProxy.doFilter()` -> 
+
+`FilterChainProxy.doFilter()` -> 
+
+`WebAsyncManagerIntegrationFilter.doFilter()` -> 
+
+`SecurityContextPersistenceFilter.doFilter()` -> 
+
+...
+
+(`AbstractAuthenticationProcessingFilter.doFilter()` -> `UsernamePasswordAuthenticationFilter.attemptAuthentication()`)
+
+...
 
 ## Reference 
 * https://springbootdev.com/2017/08/23/spring-security-authentication-architecture/
