@@ -70,7 +70,7 @@ public UsernamePasswordAuthenticationFilter() {
 }
 ```
 3. In `UsernamePasswordAuthenticationFilter`, `this.getAuthenticationManager().authenticate(authRequest)` will call `ProviderManager.authenticate()`
-4. In `ProviderManager`, `provider.authenticate(authentication);` will call `DaoAuthenticationProvider.authenticate()`
+4. In `ProviderManager`, `provider.authenticate(authentication);` will call `DaoAuthenticationProvider.authenticate()` to check username and password.
 
 ## Reference 
 * https://springbootdev.com/2017/08/23/spring-security-authentication-architecture/
