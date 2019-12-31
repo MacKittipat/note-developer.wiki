@@ -8,6 +8,9 @@ Ref : http://shazsterblog.blogspot.com/2018/10/spring-security-authentication-se
 ![](https://github.com/MacKittipat/note-developer/blob/master/images/SpringSecurityArchitecture2.png?raw=true)
 Ref : https://docs.gigaspaces.com/latest/security/introducing-spring-security.html
 
+![](https://github.com/MacKittipat/note-developer/blob/master/images/SpringSecurityArchitecture3.png?raw=true)
+Ref : https://springbootdev.com/2017/08/23/spring-security-authentication-architecture/
+
 ## Example 
 
 ```java
