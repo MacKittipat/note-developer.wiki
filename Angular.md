@@ -120,11 +120,12 @@ ng generate service {SERVICE_NAME}
 
 ## Other 
 
-
-
 * Input 
   *  `@Input()` decorator indicates that the property value passes in from the component's parent
 * Output 
   * `@Output() output = new EventEmitter();`
 * Service 
   * Services are 
+
+## Reference 
+* https://angular.io/guide/cheatsheet
