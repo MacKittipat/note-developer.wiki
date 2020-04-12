@@ -6,6 +6,7 @@
 * [Apache Cassandra](https://github.com/MacKittipat/note-developer/wiki/Apache-Cassandra)
 * [REST vs SOAP](https://github.com/MacKittipat/note-developer/wiki/Rest-vs-SOAP)
 * [Camel & ActiveMQ](https://github.com/MacKittipat/note-developer/wiki/Camel-&-ActiveMQ)
+* [Kafka](https://github.com/MacKittipat/note-developer/wiki/Kafka)
 * [Hadoop](https://github.com/MacKittipat/note-developer/wiki/Hadoop)
 * [RDBMS](https://github.com/MacKittipat/note-developer/wiki/RDBMS)
 * [Prometheus](https://github.com/MacKittipat/note-developer/wiki/Prometheus)
