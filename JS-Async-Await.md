@@ -1,8 +1,10 @@
 ## Reference 
 * https://medium.com/javascript-in-plain-english/async-await-javascript-5038668ec6eb
+* https://medium.com/front-end-weekly/callbacks-promises-and-async-await-ad4756e01d90
+* https://alligator.io/js/async-functions/
 
 ### Sample code 
-```
+```js
 function getmessage() {
   console.log(new Date().toUTCString() + '>>> 4');
   return new Promise(resolve => {
