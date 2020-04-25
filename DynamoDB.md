@@ -36,6 +36,7 @@ There are 2 type of Primary key.
 * Global Secondary Index 
   * Create copy of table with difference primary key.
   * An index with a partition key and a sort key that can be different from those on the base table.
+  * Operation is eventually consistency because data will be copied to GSI table.
 * Secondary Index
   * Allow a table to have more than 1 sort key.
   * An index that has the same partition key as the base table, but a different sort key.
