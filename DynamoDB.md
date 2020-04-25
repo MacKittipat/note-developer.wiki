@@ -7,6 +7,7 @@ There is no concept of Database in DynamoDB. There is no way to group tables tog
   * Split in to many partition.
 * Item 
   * A group of attributes that is **uniquely identifiable** among all of the other items.
+  * Maximum item size is 400KB.
 * Attribute 
   * Each item is composed of one or more attributes.
 
@@ -30,6 +31,8 @@ There are 2 type of Primary key.
 * Each table has RCU/WCU assigned.
 * 1 RCU can read up to 4KB / sec.
 * 1 WCU can write up to 1KB / sec.
+
+
 
 ## Reference 
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes
