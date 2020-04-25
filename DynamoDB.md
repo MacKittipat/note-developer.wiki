@@ -32,8 +32,13 @@ There are 2 type of Primary key.
 * 1 RCU can read up to 4KB / sec.
 * 1 WCU can write up to 1KB / sec.
 
-
-
+## Index Type 
+* Global Secondary Index 
+  * Create copy of table with difference primary key.
+  * An index with a partition key and a sort key that can be different from those on the base table.
+* Secondary Index
+  * Allow a table to have more than 1 sort key.
+  * An index that has the same partition key as the base table, but a different sort key.
 ## Reference 
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Partitions.html
