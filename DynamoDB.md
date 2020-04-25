@@ -7,8 +7,14 @@
 
 ## Primary Key
 There are 2 type of Primary key 
-* Primary Key : Consist of Partition Key only
+* Simple Primary Key : Consist of Partition Key only
 * Composite Primary Key : Consist of Partition Key and Sort Key
+
+## Key Type
+* Partition Key 
+  * Identify where item is in cluster.
+* Sort Key 
+  * Sort item in partition
 
 ## Capacity Units
 * Each table has RCU/WCU assigned.
