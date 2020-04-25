@@ -4,7 +4,7 @@ There is no concept of Database in DynamoDB. There is no way to group tables tog
 * Table 
   * Consist of items. 
   * It is schemaless.
-  * Splited in to many partition.
+  * Split in to many partition.
 * Item 
   * A group of attributes that is **uniquely identifiable** among all of the other items.
 * Attribute 
