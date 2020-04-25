@@ -9,3 +9,8 @@
 There are 2 type of Primary key 
 * Primary Key : Consist of Partition Key only
 * Composite Primary Key : Consist of Partition Key and Sort Key
+
+## Capacity Units
+* Each table has RCU/WCU assigned.
+* 1 RCU can read up to 4KB / sec
+* 1 WCU can write up to 1KB / sec
