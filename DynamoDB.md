@@ -42,3 +42,4 @@ There are 2 type of Primary key.
 ## Reference 
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes
 * https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Partitions.html
+* https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/SecondaryIndexes.html
