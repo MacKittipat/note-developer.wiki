@@ -30,3 +30,7 @@ There are 2 type of Primary key.
 * Each table has RCU/WCU assigned.
 * 1 RCU can read up to 4KB / sec.
 * 1 WCU can write up to 1KB / sec.
+
+## Reference 
+* https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.CoreComponents.html#HowItWorks.CoreComponents.TablesItemsAttributes
+* https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/HowItWorks.Partitions.html
