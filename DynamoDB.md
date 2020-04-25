@@ -13,8 +13,10 @@ There are 2 type of Primary key
 ## Key Type
 * Partition Key 
   * Identify where partition is in cluster.
+  * Can use `=` operation for query
 * Sort Key 
   * Sort item in partition
+  * Can use `=, >, <, >=, <=, Between and BeginWith` operation for filter
 
 ## Capacity Units
 * Each table has RCU/WCU assigned.
