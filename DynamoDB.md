@@ -12,7 +12,7 @@ There are 2 type of Primary key
 
 ## Key Type
 * Partition Key 
-  * Identify where item is in cluster.
+  * Identify where partition is in cluster.
 * Sort Key 
   * Sort item in partition
 
