@@ -7,5 +7,6 @@
 ## Benefit
 * Send a GraphQL query to your API and get exactly what you need
   * Reduce payload size
+  * No over fetch and under fetch
 * Get many resources in a single request
-  * Speed up the API call
+  * Speed up the API call. No round trip to API
