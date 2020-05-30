@@ -16,3 +16,4 @@
 * [JWT](https://github.com/MacKittipat/note-developer/wiki/JWT)
 * [JS Async Await](https://github.com/MacKittipat/note-developer/wiki/JS-Async-Await)
 * [DynamoDB](https://github.com/MacKittipat/note-developer/wiki/DynamoDB)
+* [GraphQL](https://github.com/MacKittipat/note-developer/wiki/GraphQL)
