@@ -10,3 +10,4 @@
   * No over fetch and under fetch
 * Get many resources in a single request
   * Speed up the API call. No round trip to API
+* Require schema which serve as contract between client and server
