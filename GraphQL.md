@@ -3,7 +3,7 @@
 
 ## What it is ? 
 * Query language for API
-* One endpoint 
+* Single endpoint 
 
 ## Benefit
 * Send a GraphQL query to your API and get exactly what you need
