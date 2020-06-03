@@ -4,6 +4,7 @@
 ## What it is ? 
 * Query language for API
 * Single endpoint 
+* Schema base
 
 ## Benefit
 * Send a GraphQL query to your API and get exactly what you need
