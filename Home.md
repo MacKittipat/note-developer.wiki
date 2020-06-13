@@ -17,3 +17,4 @@
 * [JS Async Await](https://github.com/MacKittipat/note-developer/wiki/JS-Async-Await)
 * [DynamoDB](https://github.com/MacKittipat/note-developer/wiki/DynamoDB)
 * [GraphQL](https://github.com/MacKittipat/note-developer/wiki/GraphQL)
+* [JavaScript ES6](https://github.com/MacKittipat/note-developer/wiki/JavaScript-ES6)
