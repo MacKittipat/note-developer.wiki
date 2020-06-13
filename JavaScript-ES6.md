@@ -73,9 +73,11 @@ numbers.add(1)
 numbers.add(3)
 for(let n of numbers) {
     console.log(n);
-}```
+}
+```
 
 ## Module 
+
 * CommonJS
 ```js 
 // greeting.js
@@ -87,4 +89,5 @@ exports.sayHello = function hello() {
 let greeting = require('./greeting');
 console.log(greeting.sayHello())
 ```
+
 * ES6 Module 
