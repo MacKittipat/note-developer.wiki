@@ -53,3 +53,24 @@ names.forEach(name => {
     console.log(name)
 })
 ```
+
+## Collection 
+* Map
+```js
+var userMap = new Map();
+userMap.set('Mac', 'mac@mac.com')
+userMap.set('Java', 'java@java.com')
+for(let [k, v] of userMap) { 
+    console.log(k + ' = ' + v)
+}
+```
+* Set 
+```js
+var numbers = new Set()
+numbers.add(1)
+numbers.add(2)
+numbers.add(1)
+numbers.add(3)
+for(let n of numbers) {
+    console.log(n);
+}```
