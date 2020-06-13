@@ -4,7 +4,7 @@
 
 * `let` and `const`
   * Has block scope. Cannot be accessible from outside code block 
-```
+```js
 let name = "Mac"
 if(name === "Mac") {
     let greeting = "Hello"
@@ -14,7 +14,7 @@ console.log(greeting) // ReferenceError: greeting is not defined
 
 ## Function
 * Can have default variable
-```
+```js
 function hello(msg = "Hello") {
     return msg;
 }
@@ -22,7 +22,7 @@ console.log(hello()) // Print out "Hello"
 ```
 
 ## Template string
-```
+```js
 let name = "Mac"
 let msg = `Hello. My name is ${name}`
 ```
@@ -35,7 +35,7 @@ console.log(add(1, 2))
 
 ## Looping 
 
-```
+```js
 var names = ["Java", "Python", "JavaScript", "C#"]
 
 // Use in
