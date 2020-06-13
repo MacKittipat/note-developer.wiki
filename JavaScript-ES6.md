@@ -32,3 +32,24 @@ let msg = `Hello. My name is ${name}`
 let add = (a, b) => a + b
 console.log(add(1, 2))
 ```
+
+## Looping 
+
+```
+var names = ["Java", "Python", "JavaScript", "C#"]
+
+// Use in
+for(let i in names) {
+    console.log(names[i])
+}
+
+// Use of 
+for(let name of names) {
+    console.log(name)
+}
+
+// Use forEach
+names.forEach(name => {
+    console.log(name)
+})
+```
