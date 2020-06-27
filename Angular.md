@@ -1,4 +1,6 @@
 ## Core Concept 
+* **Intro**
+  * Angular is a platform and framework for building single-page client applications using HTML and TypeScript
 
 * **Module**
   * Every Angular app has at least one NgModule class, the root module, which is conventionally named AppModule and resides in a file named app.module.ts
