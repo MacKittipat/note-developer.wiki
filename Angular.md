@@ -132,3 +132,4 @@ ng generate service {SERVICE_NAME}
 ## Reference 
 * https://angular.io/guide/cheatsheet
 * https://angular.io/guide/template-syntax#input-and-output-properties
+* https://codecraft.tv/courses/angular/reactive-programming-with-rxjs/streams-and-reactive-programming/#
