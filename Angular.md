@@ -132,4 +132,5 @@ ng generate service {SERVICE_NAME}
 ## Reference 
 * https://angular.io/guide/cheatsheet
 * https://angular.io/guide/template-syntax#input-and-output-properties
+* https://netbasal.com/understanding-viewchildren-contentchildren-and-querylist-in-angular-896b0c689f6e
 * https://codecraft.tv/courses/angular/reactive-programming-with-rxjs/streams-and-reactive-programming/#
