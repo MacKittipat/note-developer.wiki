@@ -6,6 +6,10 @@
 # CQRS
 
 * Command Query Responsibility Segregation
+* Splitting an application into two parts
+  * Command (Write)
+  * Query (Read)
+* Decouples the load from writes and reads allowing each to be scaled independently.
 
 # Reference 
 
