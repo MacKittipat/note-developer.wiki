@@ -12,8 +12,10 @@
   * Command (Write)
   * Query (Read)
 * Decouples the load from writes and reads allowing each to be scaled independently.
+* Often combine with Event Sourcing. Application will write command to Event Store and then Projection data will be created for query operation.
 
 # Reference 
 
 * https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/
 * https://eventuate.io/whyeventsourcing.html
+* https://courses.cognitiveclass.ai/courses/course-v1:Lightbend+LB0111EN+2018
