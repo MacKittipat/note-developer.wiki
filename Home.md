@@ -18,3 +18,4 @@
 * [DynamoDB](https://github.com/MacKittipat/note-developer/wiki/DynamoDB)
 * [GraphQL](https://github.com/MacKittipat/note-developer/wiki/GraphQL)
 * [JavaScript ES6](https://github.com/MacKittipat/note-developer/wiki/JavaScript-ES6)
+* [Oracle SQL](https://github.com/MacKittipat/note-developer/wiki/Oracle-SQL)
