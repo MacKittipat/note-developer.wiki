@@ -2,6 +2,7 @@
 
 * [AWS](https://github.com/MacKittipat/note-developer/wiki/AWS)
 * [Micorservice](https://github.com/MacKittipat/note-developer/wiki/Microservice)
+* [Event Sourcing & CQRS](https://github.com/MacKittipat/note-developer/wiki/Event-Sourcing-&-CQRS)
 * [Kubernetes](https://github.com/MacKittipat/note-developer/wiki/Kubernetes)
 * [Apache Cassandra](https://github.com/MacKittipat/note-developer/wiki/Apache-Cassandra)
 * [REST vs SOAP](https://github.com/MacKittipat/note-developer/wiki/Rest-vs-SOAP)
