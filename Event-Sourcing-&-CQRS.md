@@ -3,7 +3,7 @@
 * Storing the event that trigger the state change in an immutable log.
 * Provides a complete log of every state change ever made to an object.
 * 100% accurate audit logging.
-* Data is stored as log, It is difficult to get the current state of data.
+* Data is stored as log. It is difficult to get the current state of data. Replay all event to get current state.
 
 # CQRS
 
