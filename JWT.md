@@ -8,4 +8,4 @@
 
 ### Disadvantage 
 
-* No expire time
+* Once token is created, it cannot be invalidate because token is not stored on the server. Need to set proper expire time.
