@@ -1,5 +1,3 @@
-### JWT
-
 # Advantage 
 
 * Stateless. Server don't have to store token. 
