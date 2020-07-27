@@ -1,9 +1,16 @@
 # Event Sourcing
 
 * Storing the event that trigger the state change in an immutable log.
-* Provides a complete log of every state change ever made to an object.
-* 100% accurate audit logging.
-* Data is stored as log. It is difficult to get the current state of data. Replay all event to get current state.
+* Provides a complete audit  log of every state change ever made to an object.
+
+### Benefits 
+* Auditability
+* Use log for debugging application
+* Undo operation
+* Analysis and forecast log
+
+### Downside
+* Data is stored as log. It is difficult to get the current state of data. Replay all event to get current state. This is where CQRS come in.
 
 # CQRS
 
