@@ -26,3 +26,4 @@
 * https://www.confluent.io/blog/event-sourcing-cqrs-stream-processing-apache-kafka-whats-connection/
 * https://eventuate.io/whyeventsourcing.html
 * https://courses.cognitiveclass.ai/courses/course-v1:Lightbend+LB0111EN+2018
+* https://www.slideshare.net/gschmutz/kafka-as-an-event-store-is-it-good-enough
