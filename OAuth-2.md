@@ -4,7 +4,7 @@
 
 ## Actors
 * Resource Owner
-* Client
+* Client (Application)
 * Resource Server 
 * Authorization Server
 
