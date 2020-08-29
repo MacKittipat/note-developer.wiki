@@ -1,4 +1,15 @@
 # OAuth 2
 
-Sample implementation 
+* Authorization Framework / Open standard for Authorization.
+
+## Actors
+* Resource Owner
+* Client
+* Resource Server 
+* Authorization Server
+
+## Reference
+* https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
+
+## Sample implementation 
 * https://github.com/MacKittipat/mac-boot-oauth2
