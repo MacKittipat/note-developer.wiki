@@ -24,9 +24,11 @@
   * Example, Web or App that is using Google or Facebook account for login.
 * Client Credential Flow
   * Example, Server to Server.
+  * Client is also the Resource Owner. No end-user authorization is needed.
+  * Client holds the Client ID and Client Secret and uses them to get an Access Token from the Authorization Server.
 * Implicit Flow (Legacy)
   * Example, Single Page Application.
-  * Cannot store client secret.
+  * Cannot store Client Secret.
 * Resource Owner Password Flow (Legacy)
  * 
 
