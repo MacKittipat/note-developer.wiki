@@ -16,7 +16,7 @@
   * Use for get a new access token
 
 ## Token Format 
-* JWT
+* JWT, https://github.com/MacKittipat/note-developer/wiki/JWT
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
