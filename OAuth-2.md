@@ -22,16 +22,23 @@
 
 * Authorization Code Flow
   * Example, Web or App that is using Google or Facebook account for login.
+  * https://www.oauth.com/oauth2-servers/access-tokens/authorization-code-request/
+
 * Client Credential Flow
   * Example, Server to Server.
   * Client is also the Resource Owner. No end-user authorization is needed.
   * Client holds the Client ID and Client Secret and uses them to get an Access Token from the Authorization Server.
+  * https://www.oauth.com/oauth2-servers/access-tokens/client-credentials/
+
 * Implicit Flow (Legacy)
   * Example, Single Page Application.
   * Cannot store Client Secret.
+  * https://www.oauth.com/oauth2-servers/single-page-apps/#implicit
+
 * Resource Owner Password Flow (Legacy)
   * Example, Trusted clients, Desktop application.
   * Resource Owner enter credential into Client and it will be sent to Authorization server to get the token.
+  * https://www.oauth.com/oauth2-servers/access-tokens/password-grant/
 
 
 ## Reference
