@@ -18,6 +18,17 @@
 ## Token Format 
 * JWT, https://github.com/MacKittipat/note-developer/wiki/JWT
 
+## OAuth Flow 
+
+* Authorization Code Flow
+  * 
+* Client Credential Flow
+  * 
+* Implicit Flow (Legacy)
+  * Use for Single Page Application
+* Resource Owner Password Flow (Legacy)
+ * 
+
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
 
