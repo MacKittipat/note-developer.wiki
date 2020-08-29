@@ -8,8 +8,15 @@
 * Resource Server 
 * Authorization Server
 
-## Access Token 
-* Access tokens are the token that Client uses to access the Resource Server.
+## Token Type
+* Access Token 
+  * Uses to access the Resource Server.
+  * Meant to be short-lived
+* Refresh Token 
+  * Use for get a new access token
+
+## Token Format 
+* JWT
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
