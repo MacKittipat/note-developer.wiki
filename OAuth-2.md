@@ -33,13 +33,13 @@
 * Implicit Flow (Legacy)
   * Example, Single Page Application.
   * Cannot store Client Secret.
+  * Similar to Authorization Code Flow but Access Token is returned immediately without an extra authorization code exchange step.
   * https://www.oauth.com/oauth2-servers/single-page-apps/#implicit
 
 * Resource Owner Password Flow (Legacy)
   * Example, Trusted clients, Desktop application.
   * Resource Owner enter credential into Client and it will be sent to Authorization server to get the token.
   * https://www.oauth.com/oauth2-servers/access-tokens/password-grant/
-
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
