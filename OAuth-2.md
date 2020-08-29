@@ -21,7 +21,7 @@
 ## OAuth Flow 
 
 * Authorization Code Flow
-  * 
+  * Example, Login to application using Google or Facebook account.
 * Client Credential Flow
   * 
 * Implicit Flow (Legacy)
@@ -31,6 +31,7 @@
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
+* https://alexbilbie.com/guide-to-oauth-2-grants/
 
 ## Sample implementation 
 * https://github.com/MacKittipat/mac-boot-oauth2
