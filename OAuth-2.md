@@ -30,7 +30,9 @@
   * Example, Single Page Application.
   * Cannot store Client Secret.
 * Resource Owner Password Flow (Legacy)
- * 
+  * Example, Trusted clients, Desktop application.
+  * Resource Owner enter credential into Client and it will be sent to Authorization server to get the token.
+
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
