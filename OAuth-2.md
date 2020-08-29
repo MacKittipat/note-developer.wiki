@@ -21,16 +21,18 @@
 ## OAuth Flow 
 
 * Authorization Code Flow
-  * Example, Login to application using Google or Facebook account.
+  * Example, Web or App that is using Google or Facebook account for login.
 * Client Credential Flow
-  * 
+  * Example, Server to Server.
 * Implicit Flow (Legacy)
-  * Use for Single Page Application
+  * Example, Single Page Application.
+  * Cannot store client secret.
 * Resource Owner Password Flow (Legacy)
  * 
 
 ## Reference
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
+* https://auth0.com/docs/authorization/which-oauth-2-0-flow-should-i-use
 * https://alexbilbie.com/guide-to-oauth-2-grants/
 
 ## Sample implementation 
