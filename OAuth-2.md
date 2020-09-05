@@ -46,6 +46,7 @@
 * https://auth0.com/docs/authorization/which-oauth-2-0-flow-should-i-use
 * https://alexbilbie.com/guide-to-oauth-2-grants/
 * https://medium.com/@darutk/diagrams-and-movies-of-all-the-oauth-2-0-flows-194f3c3ade85
+* https://aaronparecki.com/oauth-2-simplified/#web-server-apps
 
 ## Sample implementation 
 * https://github.com/MacKittipat/mac-boot-oauth2
