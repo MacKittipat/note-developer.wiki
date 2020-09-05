@@ -21,9 +21,13 @@
 ## OAuth Flow 
 
 * Authorization Code Flow
-  * Example, Server-side web app, Client-side web app, Mobile app.
-  * Client-side web app and Mobile app must use Authorization Code Flow with PKCE.
+  * Example, Server-side web app.
   * https://www.oauth.com/oauth2-servers/access-tokens/authorization-code-request/
+
+* Authorization Code Flow + PKCE (Proof Key for Code Exchange, Pixy)
+  * Example, Client-side web app, Mobile app.
+  * Same as normal Authorization Code Flow but not require Client Secret.
+  * Use `code_verifier` and `code_challenge` instead of `client_secret`.
 
 * Client Credential Flow
   * Example, Server to Server.
