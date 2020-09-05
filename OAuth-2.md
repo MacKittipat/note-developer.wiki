@@ -22,7 +22,7 @@
 
 * Authorization Code Flow
   * Example, Server-side web app, Client-side web app, Mobile app.
-  * It's recommend to use Authorization Code Flow + PKCE with Client-side web app and Mobile app.
+  * Client-side web app and Mobile app must use Authorization Code Flow with PKCE.
   * https://www.oauth.com/oauth2-servers/access-tokens/authorization-code-request/
 
 * Client Credential Flow
