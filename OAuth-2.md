@@ -21,7 +21,8 @@
 ## OAuth Flow 
 
 * Authorization Code Flow
-  * Example, Web or App that is using Google or Facebook account for login.
+  * Example, Server-side web app, Client-side web app, Mobile app.
+  * For Client-side web app, use Authorization Code Flow with PKCE
   * https://www.oauth.com/oauth2-servers/access-tokens/authorization-code-request/
 
 * Client Credential Flow
