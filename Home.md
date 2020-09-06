@@ -3,6 +3,7 @@
 * [AWS](https://github.com/MacKittipat/note-developer/wiki/AWS)
 * [Micorservice](https://github.com/MacKittipat/note-developer/wiki/Microservice)
 * [OAuth 2](https://github.com/MacKittipat/note-developer/wiki/OAuth-2)
+* [Open ID Connect](https://github.com/MacKittipat/note-developer/wiki/Open-ID-Connect)
 * [Domain Driven Design](https://github.com/MacKittipat/note-developer/wiki/Domain-Driven-Design-(DDD))
 * [Event Sourcing & CQRS](https://github.com/MacKittipat/note-developer/wiki/Event-Sourcing-&-CQRS)
 * [Kubernetes](https://github.com/MacKittipat/note-developer/wiki/Kubernetes)
