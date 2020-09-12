@@ -1,5 +1,6 @@
 * Thin layer that sit on top of OAuth 2
 * Add functionality around login and profile info of logged in user
+* Enable Single Sign On
 
 ## Reference 
 * https://auth0.com/intro-to-iam/what-is-openid-connect-oidc/
