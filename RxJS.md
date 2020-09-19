@@ -4,3 +4,21 @@
 * Observable is similar to wrapper of stream of data
 * Observable : http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html
 * Observer : http://reactivex.io/rxjs/class/es6/MiscJSDoc.js~ObserverDoc.html
+
+Sample : 
+
+```js
+const { of, from, Observable } = require('rxjs');
+const { map, filter } = require('rxjs/operators');
+
+of('hello').subscribe(i => console.log(i));
+from('hello').subscribe(i => console.log(i));
+new Observable(observer => {
+    observer.next(1);
+    observer.next(2);
+    observer.next(3);
+    observer.complete();
+}).subscribe(i => {
+    console.log(i);
+})
+```
