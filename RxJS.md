@@ -22,3 +22,6 @@ new Observable(observer => {
     console.log(i);
 })
 ```
+
+Reference : 
+* https://rxjs.dev/guide/overview
