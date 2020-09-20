@@ -9,6 +9,12 @@
   * https://rxjs-dev.firebaseapp.com/api/index/class/Subscriber
 * Subscription :
   * https://rxjs-dev.firebaseapp.com/api/index/class/Subscription
+* Subject : 
+  * Similar to Hot observable
+* Hot : 
+  * Allow broadcast same value to multiple subscriber.
+* Cold : 
+  * Don't emit value until it is subscribed.
 
 Sample : 
 
