@@ -7,6 +7,10 @@
 * Observer : 
   * https://rxjs.dev/api/index/interface/Observer
   * http://reactivex.io/rxjs/class/es6/MiscJSDoc.js~ObserverDoc.html
+* Subscriber : 
+  * https://rxjs-dev.firebaseapp.com/api/index/class/Subscriber
+* Subscription :
+  * https://rxjs-dev.firebaseapp.com/api/index/class/Subscription
 
 Sample : 
 
