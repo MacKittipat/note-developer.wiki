@@ -13,8 +13,10 @@
   * https://rxjs-dev.firebaseapp.com/api/index/class/Subject
   * Similar to Hot observable
 * Hot : 
+  * Multicast 
   * Allow broadcast same value to multiple subscriber.
-* Cold : 
+* Cold :  
+  * Unicast
   * Don't emit value until it is subscribed.
 
 Sample : 
