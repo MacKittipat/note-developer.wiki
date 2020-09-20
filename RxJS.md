@@ -3,10 +3,8 @@
   * RxJS work with stream of data such as mouse click event.
 * Observable is similar to wrapper of stream of data
   * https://rxjs.dev/api/index/class/Observable
-  * http://reactivex.io/rxjs/class/es6/Observable.js~Observable.html
 * Observer : 
   * https://rxjs.dev/api/index/interface/Observer
-  * http://reactivex.io/rxjs/class/es6/MiscJSDoc.js~ObserverDoc.html
 * Subscriber : 
   * https://rxjs-dev.firebaseapp.com/api/index/class/Subscriber
 * Subscription :
