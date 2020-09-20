@@ -18,12 +18,13 @@ const { map, filter } = require('rxjs/operators');
 
 of('hello').subscribe(i => console.log(i));
 from('hello').subscribe(i => console.log(i));
-new Observable(observer => {
-    observer.next(1);
-    observer.next(2);
-    observer.next(3);
-    observer.complete();
-}).subscribe(i => {
+let observable= new Observable(subscriber => {
+    subscriber .next(1);
+    subscriber .next(2);
+    subscriber .next(3);
+    subscriber .complete();
+})
+let subscription = observable.subscribe(i => {
     console.log(i);
 })
 ```
