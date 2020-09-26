@@ -5,9 +5,9 @@
 * **Module**
   * Every Angular app has at least one NgModule class, the root module, which is conventionally named AppModule and resides in a file named app.module.ts
   * `@NgModule()` decorator is a function that takes a single metadata object
-    * declarations: List of components, directives, and pipes that belong to this module.
+    * declarations: List of components, directives, and pipes in the module.
     * imports: List of modules to import into this module. Everything from the imported modules is available to declarations of this module.
-    * exports: The subset of declarations that should be visible and usable in the component templates of other NgModules.
+    * exports: List of components, directives, and pipes that will be available for other module.
     * providers: List of dependency injection providers visible both to the contents of this module and to importers of this module.
     * bootstrap: The main application view, called the root component, which hosts all other app views. Only the root NgModule should set the bootstrap property.
 
