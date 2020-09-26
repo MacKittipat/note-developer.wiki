@@ -11,6 +11,7 @@
     * providers: List of dependency injection providers visible both to the contents of this module and to importers of this module.
     * bootstrap: The main application view, called the root component, which hosts all other app views. Only the root NgModule should set the bootstrap property.
 
+Components are declared, Modules are imported, and Services are provided
 
 ```ts
 import { NgModule }      from '@angular/core';
