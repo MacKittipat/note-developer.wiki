@@ -20,7 +20,7 @@
   * Don't emit value until it is subscribed.
 
 ```js
-let observable = new Observable(xxxx);
+let observable = new Observable(subscriber);
 let subscritption = observable.subscribe(observer);
 subscription.unsubscribe();
 ```
