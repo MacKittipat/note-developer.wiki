@@ -19,6 +19,12 @@
   * Unicast
   * Don't emit value until it is subscribed.
 
+```js
+let observable = new Observable(xxxx);
+let subscritption = observable.subscribe(observer);
+subscription.unsubscribe();
+```
+
 Sample : 
 
 ```js
