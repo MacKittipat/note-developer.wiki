@@ -69,3 +69,4 @@ Why need it :
 
 * https://blogs.oracle.com/developers/getting-started-with-microservices-part-one
 * https://docs.microsoft.com/en-us/azure/architecture/patterns/
+* https://www.nginx.com/blog/introduction-to-microservices/
