@@ -2,6 +2,8 @@
 
 * Storing the event that trigger the state change in an immutable log.
 * Provides a complete audit  log of every state change ever made to an object.
+* Rather than store the current state of an entity, the application stores a sequence of state‑changing events
+* The application reconstructs an entity’s current state by replaying the events.
 
 ### Benefits 
 * Auditability
@@ -27,3 +29,4 @@
 * https://eventuate.io/whyeventsourcing.html
 * https://courses.cognitiveclass.ai/courses/course-v1:Lightbend+LB0111EN+2018
 * https://www.slideshare.net/gschmutz/kafka-as-an-event-store-is-it-good-enough
+* https://www.nginx.com/blog/event-driven-data-management-microservices/
