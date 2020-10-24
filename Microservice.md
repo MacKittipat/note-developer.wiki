@@ -1,7 +1,7 @@
 # Microservice
 
 * Collection of loosely coupled services and communicate via network call.
-* Loose-coupling : Each service independent from each other.
+* Loose-coupling : Each services can be developed and deployed independently of one another.
 * High-cohesion : Each service do only one thing.
 
 ## Benefit 
