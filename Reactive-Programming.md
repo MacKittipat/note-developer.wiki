@@ -3,5 +3,9 @@
 * Use less resource to do more works.
 * Reactive eXtension (http://reactivex.io, a.ka. RX) is an implementation of the reactive programming principles.
 
+## How to implement in Java
+* https://github.com/ReactiveX/RxJava
+* https://projectreactor.io/
+
 ## References
 * https://developers.redhat.com/blog/2017/06/30/5-things-to-know-about-reactive-programming/
