@@ -6,6 +6,9 @@
 ## How to implement in Java
 * https://github.com/ReactiveX/RxJava
 * https://projectreactor.io/
+* Akka Streams
+* Vert.x
+* Ratpack
 
 ## References
 * https://developers.redhat.com/blog/2017/06/30/5-things-to-know-about-reactive-programming/
