@@ -1,5 +1,5 @@
 ## What is it ? 
-* Asynchronous IO
+* Asynchronous and non-blocking IO
 * Use less resource to do more works.
 * Reactive eXtension (http://reactivex.io, a.ka. RX) is an implementation of the reactive programming principles.
 
