@@ -5,12 +5,12 @@
 * Reactive eXtension (http://reactivex.io, a.ka. RX) is an implementation of the reactive programming principles.
 
 ## How to implement in Java
-* ReactiveX, http://reactivex.io/
-  * RxJava, https://github.com/ReactiveX/RxJava
-* Project Reactor, https://projectreactor.io/
-* Akka Streams
-* Vert.x
-* Ratpack
+* https://www.reactive-streams.org/
+  * ReactiveX, http://reactivex.io/
+    * RxJava, https://github.com/ReactiveX/RxJava
+  * Project Reactor, https://projectreactor.io/
+  * Akka Streams
+  * Java9 Flow API
 
 ## References
 * https://developers.redhat.com/blog/2017/06/30/5-things-to-know-about-reactive-programming/
