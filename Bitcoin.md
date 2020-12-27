@@ -1,7 +1,14 @@
-## It is ..
+## Bitcoin
 * Cryptocurrency, Digital money that use cryptography to secure and verify transaction.
-* Build on Blockchain Technology. A special kind of database where data can only be added (and not removed or changed)
-* It is decentralize/peer-to-peer.
+* Decentralize/peer-to-peer.
+* Build on Blockchain Technology.
+
+## Blockchain 
+* A special kind of database where data can only be added (and not removed or changed).
+* Consensus algorithm
+* Proof of Work
+
 
 ## Reference 
 * https://academy.binance.com/en/articles/what-is-bitcoin
+* https://academy.binance.com/en/articles/what-is-cryptocurrency
