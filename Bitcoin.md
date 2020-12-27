@@ -1,2 +1,6 @@
+## It is ..
+* Cryptocurrency, Digital money that use cryptography to secure and verify transaction.
+* Build on Blockchain Technology.
+
 ## Reference 
 * https://academy.binance.com/en/articles/what-is-bitcoin
