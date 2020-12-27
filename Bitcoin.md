@@ -2,6 +2,7 @@
 * Cryptocurrency, Digital money that use cryptography to secure and verify transaction.
 * Decentralize/peer-to-peer.
 * Build on Blockchain Technology.
+* Has value because it is useful and scarce. 
 
 ## Blockchain 
 * A special kind of database where data can only be added (and not removed or changed).
