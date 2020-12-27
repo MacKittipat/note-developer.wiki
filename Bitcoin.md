@@ -5,8 +5,7 @@
 
 ## Blockchain 
 * A special kind of database where data can only be added (and not removed or changed).
-* Consensus algorithm
-* Proof of Work
+* Transaction can be validated by Consensus algorithm such as Proof of Work.
 
 
 ## Reference 
