@@ -11,3 +11,4 @@
 ## Reference 
 * https://academy.binance.com/en/articles/what-is-bitcoin
 * https://academy.binance.com/en/articles/what-is-cryptocurrency
+* https://academy.binance.com/en/articles/proof-of-work-explained
