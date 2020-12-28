@@ -13,6 +13,7 @@
 ## Challenges
 * Double spend problem, Spending the same money twice
 * Byzantine generals problem
+  * Solution : Consensus algorithm, Proof of Work.
 
 ## Reference 
 * https://academy.binance.com/en/articles/what-is-bitcoin
