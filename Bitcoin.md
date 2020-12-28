@@ -4,6 +4,9 @@
 * Build on Blockchain Technology.
 * Has value because it is useful and scarce. 
 
+## Transaction
+* UTXO, Unspent Transaction Output, https://www.youtube.com/watch?v=-xoCoZGJ9AQ&ab_channel=CryptoeconomicsStudy
+
 ## Blockchain 
 * A special kind of database where data can only be added (and not removed or changed).
 * Distribute Ledger
