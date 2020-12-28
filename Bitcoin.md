@@ -10,6 +10,10 @@
 * Transaction can be validated by Consensus algorithm such as Proof of Work.
   * Prevent double-spends
 
+## Challenges
+* Double spend problem, Spending the same money twice
+* Byzantine generals problem
+
 ## Reference 
 * https://academy.binance.com/en/articles/what-is-bitcoin
 * https://academy.binance.com/en/articles/what-is-cryptocurrency
