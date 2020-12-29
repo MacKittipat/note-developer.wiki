@@ -9,6 +9,7 @@
 
 ## Blockchain 
 * A special kind of database where data can only be added (and not removed or changed).
+* Immutable.
 * Distribute Ledger/Database
 * Transaction can be validated by Consensus algorithm such as Proof of Work.
   * Prevent double-spends
