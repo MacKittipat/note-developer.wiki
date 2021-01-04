@@ -9,7 +9,8 @@
 
 ## Consensus Algorithm
 * Process of ensuring everyone's copy of the transaction data are the same.
-* Forces the miner to do some work, to use computational power to solve mathematical puzzle before submitting a block to the blockchain.
+* Proof of Work
+  * Forces the miner to do some work, to use computational power to solve mathematical puzzle before submitting a block to the blockchain.
 
 ## Challenges
 * Double spend problem, Spending the same money twice
