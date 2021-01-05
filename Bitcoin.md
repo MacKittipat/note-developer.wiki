@@ -23,3 +23,4 @@
 * https://academy.binance.com/en/articles/what-is-bitcoin
 * https://academy.binance.com/en/articles/what-is-cryptocurrency
 * https://academy.binance.com/en/articles/proof-of-work-explained
+* https://www.asynclabs.co/blog/blockchain-development/proof-of-work-what-it-is-and-how-does-it-work/
