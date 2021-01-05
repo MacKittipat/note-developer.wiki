@@ -1,6 +1,6 @@
 ## What is it ? 
 * A special kind of database where data can only be added (Immutable).
-* Distribute Ledger/Database.
+* Distribute Ledger. It stores a record of every transaction.
 * Transaction can be validated by Consensus algorithm such as Proof of Work, Proof of Stake.
 
 ## Smart Contract
