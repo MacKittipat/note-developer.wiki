@@ -14,6 +14,10 @@
   * The goal is to inflict a modest cost on the person wanting to use the service once, but to make it very expensive for someone to use the service thousands or millions of times.
   * Hard to compute but easy for others to verify.
 
+## Wallet
+* Store public, private key and address.
+* `private key` =gen=> `public key` =gen=> `address`
+
 ## Challenges
 * Double spend problem, Spending the same money twice
 * Byzantine generals problem
