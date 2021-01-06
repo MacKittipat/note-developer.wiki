@@ -6,3 +6,7 @@
 
 ## Smart Contract
 * A Computer code that establishes agreements between parties and then executes the transaction when certain conditions are met.
+
+## Smart Contract Language
+* Solidity, Vyper
+* Compiled by EVM (Ethereum Virtual Machine) to byte code.
