@@ -3,7 +3,3 @@
 * Distributed, Decentralize, Immutable database for storing transaction.
 * Distribute Ledger. It stores a record of every transaction.
 * Transaction can be validated by Consensus algorithm such as Proof of Work, Proof of Stake.
-
-## Smart Contract
-* A Computer code that establishes agreements between parties and then executes the transaction when certain conditions are met.
-
