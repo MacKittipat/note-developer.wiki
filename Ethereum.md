@@ -1,5 +1,6 @@
 ## What is it ? 
 * Open source, decentralize blockchain platform that can execute smart contract.
+* Bitcoin was designed to be digital currency but Ethereum was designed to be general purpose Blockchain.
 
 ## Smart Contract
 * A Computer code that establishes agreements between parties and then executes the transaction when certain conditions are met.
