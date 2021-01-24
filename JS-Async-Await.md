@@ -2,6 +2,7 @@
 * https://medium.com/javascript-in-plain-english/async-await-javascript-5038668ec6eb
 * https://medium.com/front-end-weekly/callbacks-promises-and-async-await-ad4756e01d90
 * https://alligator.io/js/async-functions/
+* https://www.loginradius.com/blog/async/callback-vs-promises-vs-async-await/
 
 ### Sample code 
 ```js
