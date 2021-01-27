@@ -6,7 +6,7 @@
 
 ### Sample code 
 ```js
-async function getmessage() {
+function getmessage() {
   console.log(new Date().toUTCString() + '>>> 4');
   return new Promise(resolve => {
     setTimeout(() => {
