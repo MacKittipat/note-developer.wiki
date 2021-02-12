@@ -30,6 +30,13 @@
 * `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
 * `10.10.1.0/24` => Fix first 24 digit, `10.10.1.*`
 
+## NACL 
+* Firewall of subnet
+* Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
+
+## Security Group
+* Firewall of EC2 
+* Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
 
 ## EC2
 * Compute service
