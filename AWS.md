@@ -42,6 +42,9 @@
 * Firewall of EC2 
 * Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
 
+### NAT 
+* Enable instances in a private subnet to connect to the internet or other AWS services, but prevent the internet from initiating a connection with those instances
+
 ## EC2
 * Compute service
 * Allow us to provision virtual server on demand, called EC2 instance 
