@@ -31,6 +31,9 @@
 * `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
 * `10.10.1.0/24` => Fix first 24 digit, `10.10.1.*`
 
+## Route Table
+* A set of rules, called routes, that are used to determine where network traffic from your subnet or gateway is directed.
+
 ## NACL 
 * Firewall of subnet
 * Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
