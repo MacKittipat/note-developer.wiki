@@ -20,6 +20,7 @@
 ### VPC (Virtual Private Cloud)
 * Used to isolate our application from the millions of other applications all running on AWS
 * Spans all the Availability Zones in the Region
+* VPC must be associated with a route table, which controls the routing for the subnet
 
 ### Subnet 
 * Can be public and private 
