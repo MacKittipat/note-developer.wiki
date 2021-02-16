@@ -15,9 +15,11 @@
 * Hot : 
   * Multicast 
   * Allow broadcast same value to multiple subscriber.
+  * Data is produced outside the Observable
 * Cold :  
   * Unicast
   * Don't emit value until it is subscribed.
+  * Data is produced inside the Observable
 
 ```js
 let observable = new Observable(subscriber => { ... });
