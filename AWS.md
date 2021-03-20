@@ -45,6 +45,11 @@
 ### NAT 
 * Enable instances in a private subnet to connect to the internet or other AWS services, but prevent the internet from initiating a connection with those instances
 
+### Internet Gateway 
+
+### VPC Peering 
+* Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
+
 ## EC2
 * Compute service
 * Allow us to provision virtual server on demand, called EC2 instance 
