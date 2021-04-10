@@ -69,8 +69,8 @@
 * User
 * Role
 * Policy : Permission. https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_identity-vs-resource.html
-  * Identity base policy
-  * Resource base policy 
+  * Identity base policy : Attached to an IAM user, group, or role. This policy let you specify what that identity can do with resource.
+  * Resource base policy : Attached to a resource. This policy let you specify who has access to the resource and what actions they can perform on it.
 
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
