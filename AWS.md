@@ -64,6 +64,12 @@
 * RDS
 * SQS
 
+## IAM 
+* Group : Group of users
+* User
+* Role
+* Policy : Permission
+
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
