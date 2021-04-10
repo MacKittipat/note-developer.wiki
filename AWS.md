@@ -68,7 +68,9 @@
 * Group : Group of users
 * User
 * Role
-* Policy : Permission
+* Policy : Permission. https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_identity-vs-resource.html
+  * Identity base policy
+  * Resource base policy 
 
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
