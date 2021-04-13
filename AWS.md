@@ -17,38 +17,38 @@
 
 ## Network
 
-### VPC (Virtual Private Cloud)
+#### VPC (Virtual Private Cloud)
 * Used to isolate our application from the millions of other applications all running on AWS
 * Spans all the Availability Zones in the Region
 * VPC must be associated with a route table, which controls the routing for the subnet
 
-### Subnet 
+#### Subnet 
 * Can be public and private 
 * Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones
 * When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block
 
-### CIDR block 
+#### CIDR block 
 * `10.10.0.0/16` => Fix first 16 digit, `10.10.*.*`
 * `10.10.1.0/24` => Fix first 24 digit, `10.10.1.*`
 
-### Route Table
+#### Route Table
 * A set of rules, called routes, that are used to determine where network traffic from your subnet or gateway is directed.
 
-### NACL 
+#### NACL 
 * Firewall of subnet
 * Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
 
-### Security Group
+#### Security Group
 * Firewall of EC2 
 * Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
 
-### NAT 
+#### NAT 
 * Enable instances in a private subnet to connect to the internet or other AWS services, but prevent the internet from initiating a connection with those instances
 
-### Internet Gateway 
+#### Internet Gateway 
 * Allows communication between your VPC and the internet.
 
-### VPC Peering 
+#### VPC Peering 
 * Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
 
 ## EC2
