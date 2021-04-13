@@ -72,6 +72,13 @@
   * Identity base policy : Attached to an IAM user, group, or role. This policy let you specify what that identity can do with resource.
   * Resource base policy : Attached to a resource. This policy let you specify who has access to the resource and what actions they can perform on it.
 
+## RDS
+* The basic building block of Amazon RDS is the DB instance.
+* DB instance can contain multiple user-created databases.
+* Each DB instance runs a DB engine. Amazon RDS currently supports the MySQL, MariaDB, PostgreSQL, Oracle, and Microsoft SQL Server DB engines. 
+* In a Multi-AZ deployment, Amazon RDS automatically provisions and maintains a synchronous standby replica in a different Availability Zone.
+* With Read replica, the source DB instance becomes the primary DB instance. Updates made to the primary DB instance are asynchronously copied to the read replica. You can reduce the load on your primary DB instance by routing read queries from your applications to the read replica.
+
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
