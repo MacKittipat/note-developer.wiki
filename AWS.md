@@ -1,5 +1,3 @@
-# AWS
-
 ## Region
 * Separate geographic areas that house AWS infrastructure
 * Each Region have multiple, isolated locations that are known as Availability Zones
