@@ -91,7 +91,12 @@
 * With Read replica, the source DB instance becomes the primary DB instance. Updates made to the primary DB instance are asynchronously copied to the read replica. You can reduce the load on your primary DB instance by routing read queries from your applications to the read replica.
 
 ## API Gateway 
-* There are 2 type : HTTP and REST 
+* There are 2 types
+  * HTTP APIs 
+    * A collection of routes and methods that are integrated with backend HTTP endpoints or Lambda functions. Each route can expose one or more API methods that have unique HTTP verbs supported by API Gateway.
+    * Lower latency and lower cost than REST APIs
+  * REST APIs
+    * A collection of HTTP resources and methods that are integrated with backend HTTP endpoints, Lambda functions, or other AWS services. Typically, API resources are organized in a resource tree according to the application logic. Each API resource can expose one or more API methods that have unique HTTP verbs supported by API Gateway.
 * VPC Link 
 
 ## Reference 
