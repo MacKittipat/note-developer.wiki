@@ -44,6 +44,13 @@
 #### VPC Peering 
 * Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
 
+#### VPC Endpoint 
+*  Enables you to privately connect your VPC to supported AWS services and VPC endpoint services powered by PrivateLink without requiring an internet gateway, NAT device, VPN connection, or AWS Direct Connect connection.
+* Traffic between your VPC and the other service does not leave the Amazon network
+
+#### AWS Private Link
+* Establishes private connectivity between VPC and services hosted on AWS or on-premises, without exposing data to the internet.
+
 ## Security 
 
 #### NACL 
