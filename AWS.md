@@ -21,6 +21,7 @@
 * VPC must be associated with a route table, which controls the routing for the subnet
 
 #### Subnet 
+* It is a range of IP addresses in your VPC. 
 * Can be public and private 
 * Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones
 * When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block
