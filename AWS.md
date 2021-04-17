@@ -40,7 +40,7 @@
 * Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
 
 #### Security Group
-* Firewall of EC2 
+* Firewall of AWS Resource such as EC2, Load Balancer, RDS
 * Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
 
 #### NAT 
