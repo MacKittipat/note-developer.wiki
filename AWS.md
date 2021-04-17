@@ -102,7 +102,7 @@
     * A collection of HTTP resources and methods that are integrated with backend HTTP endpoints, Lambda functions, or other AWS services. Typically, API resources are organized in a resource tree according to the application logic. Each API resource can expose one or more API methods that have unique HTTP verbs supported by API Gateway.
     * Support private integration using an Network Load Balancer only.
 
-* VPC Link, Enable you to create private integrations that connect your HTTP API routes to private resources in a VPC, such as Application Load Balancers or Amazon ECS container-based applications.
+* VPC Link, Enable you to create private integrations that connect your API to private resources in a VPC, such as Application Load Balancers or Amazon ECS container-based applications.
 
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
