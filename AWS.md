@@ -35,14 +35,6 @@
 #### Route Table
 * A set of rules, called routes, that are used to determine where network traffic from your subnet or gateway is directed.
 
-#### NACL 
-* Firewall of subnet
-* Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
-
-#### Security Group
-* Firewall of AWS Resource such as EC2, Load Balancer, RDS
-* Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
-
 #### NAT 
 * Enable instances in a private subnet to connect to the internet or other AWS services, but prevent the internet from initiating a connection with those instances
 
@@ -51,6 +43,17 @@
 
 #### VPC Peering 
 * Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
+
+## Security 
+
+#### NACL 
+* Firewall of subnet
+* Stateless, any change applied to an incoming rule isn’t automatically applied to an outgoing rule.
+
+#### Security Group
+* Firewall of AWS Resource such as EC2, Load Balancer, RDS
+* Stateful, any changes which are applied to an incoming rule is automatically applied to a rule which is outgoing.
+
 
 ## Services
 * EC2
