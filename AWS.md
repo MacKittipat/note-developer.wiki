@@ -90,6 +90,10 @@
 * In a Multi-AZ deployment, Amazon RDS automatically provisions and maintains a synchronous standby replica in a different Availability Zone.
 * With Read replica, the source DB instance becomes the primary DB instance. Updates made to the primary DB instance are asynchronously copied to the read replica. You can reduce the load on your primary DB instance by routing read queries from your applications to the read replica.
 
+## API Gateway 
+* There are 2 type : HTTP and REST 
+* VPC Link 
+
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
