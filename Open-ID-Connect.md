@@ -1,6 +1,7 @@
 * Thin layer that sit on top of OAuth 2
 * Add functionality around login and profile info of logged in user
 * Enable Single Sign On
+* With Authorization code flow, we have to add scope "openid" and Authorization server will return both access_token and id_token
 
 ## Reference 
 * https://auth0.com/intro-to-iam/what-is-openid-connect-oidc/
