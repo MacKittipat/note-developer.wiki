@@ -19,7 +19,7 @@
   * Allow broadcast same value to multiple subscriber.
   * Data is produced outside the Observable
 * Cold :  
-  * Unicast
+  * Unicast. Subscriber receive the same value.
   * Don't emit value until it is subscribed.
   * Data is produced inside the Observable
 
