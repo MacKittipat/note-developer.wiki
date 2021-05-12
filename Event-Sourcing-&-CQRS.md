@@ -30,3 +30,4 @@
 * https://courses.cognitiveclass.ai/courses/course-v1:Lightbend+LB0111EN+2018
 * https://www.slideshare.net/gschmutz/kafka-as-an-event-store-is-it-good-enough
 * https://www.nginx.com/blog/event-driven-data-management-microservices/
+* https://www.upsolver.com/blog/cqrs-event-sourcing-build-database-architecture
