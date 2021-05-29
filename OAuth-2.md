@@ -3,6 +3,10 @@
 * Authorization Framework / Open standard for Authorization.
 * Delegation protocol, letting someone who controls a resource allow a software application to access that resource on their behalf without impersonating them.
 
+## Authentication vs Authorization
+* Authentication : Process of validating that users are whom they claim to be.
+* Authorization :  Process of giving the user permission to access a specific resource or function.
+
 ## Actors
 * Resource Owner
 * Client (Application)
