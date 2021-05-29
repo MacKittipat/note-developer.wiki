@@ -1,6 +1,7 @@
 # OAuth 2
 
 * Authorization Framework / Open standard for Authorization.
+* Delegation protocol, letting someone who controls a resource allow a software application to access that resource on their behalf without impersonating them.
 
 ## Actors
 * Resource Owner
