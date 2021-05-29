@@ -1,3 +1,4 @@
+* OpenID Connect or OIDC is an identity protocol.
 * A standard way to retrieve identity information about a user, such as their name, email address, postal address, and telephone number.
 * Add functionality around login and profile info of logged in user
 * Enable Single Sign On
