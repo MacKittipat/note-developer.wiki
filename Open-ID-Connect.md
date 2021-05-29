@@ -1,4 +1,4 @@
-* Thin layer that sit on top of OAuth 2
+* A standard way to retrieve identity information about a user, such as their name, email address, postal address, and telephone number.
 * Add functionality around login and profile info of logged in user
 * Enable Single Sign On
 * With Authorization code flow, we have to add scope "openid" and Authorization server will return both access_token and id_token
