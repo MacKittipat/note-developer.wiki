@@ -1,5 +1,6 @@
 ## What is Kubernetes 
 * Container Orchestrator
+* Tools for manage container such as deploy, scaling container.
 
 ## Why Kubernetes
 
