@@ -5,6 +5,7 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Decouple Producer and Consumer
 * Topic (Pub/Sub) model 
   * Topic is a stream of messages in Kafka
+  * Topic is immutable logs
 
   ![](https://i.stack.imgur.com/B6H90.png)
 
