@@ -14,6 +14,16 @@
 * Immutable logs or Commit logs.
 * Similar to table in RDBMS.
 
+## Producer 
+* Create message.
+* Producer does not care what partition a message is written to and will balance messages over all partitions of a topic evenly.
+
+## Consumer
+* Read message.
+* Consumer subscribes to one or more topics and reads the messages in the order in which they were produced.
+* Consumer group
+  * A group of consumer that work together to consume a topic.
+  * Consumer group assures that each partition is only consumed by one member.
 
 ## Architecture
 Producer ---write---> Kafka Cluster ---read---> Consumer
