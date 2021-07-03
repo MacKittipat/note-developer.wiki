@@ -2,6 +2,7 @@
 Producer ---write---> Kafka Cluster ---read---> Consumer
 
 * Distributed event streaming platform
+* Distributed commit log
 * Decouple Producer and Consumer
 * Topic (Pub/Sub) pattern
   * Topic is a stream of messages in Kafka
