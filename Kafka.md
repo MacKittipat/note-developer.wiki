@@ -10,9 +10,10 @@
 
 ## Topic 
 * A stream of messages in Kafka.
-* Immutable logs.
-* Similar to table in RDBMS.
 * Broken down into a number of partitions.
+* Immutable logs or Commit logs.
+* Similar to table in RDBMS.
+
 
 ## Architecture
 Producer ---write---> Kafka Cluster ---read---> Consumer
