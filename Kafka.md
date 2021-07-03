@@ -1,14 +1,18 @@
-## Components
-Producer ---write---> Kafka Cluster ---read---> Consumer
+## Kafka 
+* Distributed event streaming platform.
+* Distributed commit log.
+* Publish/Subscribe messaging system.
 
-* Distributed event streaming platform
-* Distributed commit log
-* Decouple Producer and Consumer
-* Topic (Pub/Sub) pattern
-  * Topic is a stream of messages in Kafka
-  * Topic is immutable logs
+## Topic 
+  * A stream of messages in Kafka
+  * Immutable logs
 
   ![](https://i.stack.imgur.com/B6H90.png)
+
+## Architecture
+Producer ---write---> Kafka Cluster ---read---> Consumer
+
+
 
 
 # Reference 
