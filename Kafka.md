@@ -3,15 +3,20 @@
 * Distributed commit log.
 * Publish/Subscribe messaging system.
 
-## Topic 
-  * A stream of messages in Kafka
-  * Immutable logs
+## Message
+* A unit of data with in Kafka.
+* Consist of key/value pair.
+* Key used to select partition to be written to.
 
-  ![](https://i.stack.imgur.com/B6H90.png)
+## Topic 
+* A stream of messages in Kafka.
+* Immutable logs.
+* Similar to table in RDBMS.
+* Broken down into a number of partitions.
 
 ## Architecture
 Producer ---write---> Kafka Cluster ---read---> Consumer
-
+![](https://i.stack.imgur.com/B6H90.png)
 
 
 
