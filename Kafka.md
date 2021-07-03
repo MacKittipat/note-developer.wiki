@@ -6,7 +6,7 @@
 ## Message
 * A unit of data with in Kafka.
 * Consist of key/value pair.
-* Key used to select partition to be written to.
+* Key used to select partition to be written to. Message with same key will be written to the same partition.
 
 ## Topic 
 * A stream of messages in Kafka.
