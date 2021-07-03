@@ -11,16 +11,15 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 ### Cluster
 * Consist of multiple brokers (Servers)
 
+### Topic 
+* A stream of messages in Kafka, Immutable logs or Commit logs.
+* Broken down into a number of partitions.
+* Similar to table in RDBMS.
+
 ### Message
 * A unit of data with in Kafka.
 * Consist of key/value pair.
 * Key used to select partition to be written to. Message with same key will be written to the same partition.
-
-### Topic 
-* A stream of messages in Kafka.
-* Broken down into a number of partitions.
-* Immutable logs or Commit logs.
-* Similar to table in RDBMS.
 
 ### Producer 
 * Create message.
