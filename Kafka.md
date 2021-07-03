@@ -28,9 +28,11 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 ### Consumer
 * Read message.
 * Consumer subscribes to one or more topics and reads the messages in the order in which they were produced.
-* Consumer group
-  * A group of consumer that work together to consume a topic.
-  * Consumer group assures that each partition is only consumed by one member.
+* Can read message from multiple partitions.
+
+### Consumer group
+* A group of consumer that work together to consume a topic.
+* Consumer group assures that each partition is only consumed by one member.
 
 ## Reference 
 * https://www.youtube.com/watch?v=XFqm_ILuhs0&list=PLt1SIbA8guusxiHz9bveV-UHs_biWFegU
