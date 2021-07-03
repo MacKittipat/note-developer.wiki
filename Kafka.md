@@ -4,7 +4,7 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Distributed event streaming platform
 * Decouple Producer and Consumer
 * Topic (Pub/Sub) model 
-  * Stream of messages in Kafka
+  * Topic is a stream of messages in Kafka
 
   ![](https://i.stack.imgur.com/B6H90.png)
 
