@@ -4,8 +4,7 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Distributed event streaming platform
 * Decouple Producer and Consumer
 * Topic (Pub/Sub) model 
-
-![](https://i.stack.imgur.com/B6H90.png)
+  ![](https://i.stack.imgur.com/B6H90.png)
 
 
 # Reference 
