@@ -8,6 +8,9 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 
 ## Components 
 
+### Cluster
+* Consist of multiple brokers (Servers)
+
 ### Message
 * A unit of data with in Kafka.
 * Consist of key/value pair.
