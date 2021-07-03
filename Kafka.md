@@ -1,7 +1,7 @@
 *  Distributed event streaming platform
 
 ## Components
-Producer ---write---> Kafka Cluster <---poll--- Consumer
+Producer ---write---> Kafka Cluster ---read---> Consumer
 
 # Reference 
 * https://www.youtube.com/watch?v=XFqm_ILuhs0&list=PLt1SIbA8guusxiHz9bveV-UHs_biWFegU
