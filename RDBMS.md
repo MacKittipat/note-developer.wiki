@@ -4,6 +4,7 @@
 
 ## Single Index vs Composite Index
 * https://user3141592.medium.com/single-vs-composite-indexes-in-relational-databases-58d0eb045cbe
+* https://www.youtube.com/watch?v=xAQga907NVU
 
 ## Index Type 
 * https://www.postgresqltutorial.com/postgresql-indexes/postgresql-index-types/
