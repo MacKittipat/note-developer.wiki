@@ -1,6 +1,7 @@
 # Index 
 * Index Intro : https://www.youtube.com/watch?v=Xk3cgUdoieU
 * MySQL Explain : https://www.sitepoint.com/mysql-performance-indexes-explain/
+* https://user3141592.medium.com/single-vs-composite-indexes-in-relational-databases-58d0eb045cbe
 
 ## Index Type 
 * https://www.postgresqltutorial.com/postgresql-indexes/postgresql-index-types/
