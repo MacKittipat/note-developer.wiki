@@ -16,6 +16,9 @@ SELECT '[1, 2, 3]'::jsonb @> '[1, 4]'::jsonb; -- false
 SELECT '[1, [2, 3]]'::jsonb @> '[2, 3]'::jsonb; -- false
 SELECT '[1, [2, 3]]'::jsonb @> '[[2, 3]]'::jsonb; -- true
 SELECT '[1, [2, 3]]'::jsonb @> '[[3]]'::jsonb; -- true
+
+SELECT '{"product": "PostgreSQL", "version": 9.4, "jsonb": true}'::jsonb @> '{"version": 9.4}'::jsonb; -- true
+SELECT '{"product": "PostgreSQL", "version": 9.4, "jsonb": true}'::jsonb @> '{"version": 10.10}'::jsonb; -- false
 ```
 
 ### Reference 
