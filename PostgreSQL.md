@@ -4,7 +4,7 @@
 
 ## Operator 
 
-### Containment 
+### Containment Value
 `jsonb @> jsonb → boolean` : Does the first JSON value contain the second ? 
 
 ```
@@ -19,6 +19,15 @@ SELECT '[1, [2, 3]]'::jsonb @> '[[3]]'::jsonb; -- true
 
 SELECT '{"product": "PostgreSQL", "version": 9.4, "jsonb": true}'::jsonb @> '{"version": 9.4}'::jsonb; -- true
 SELECT '{"product": "PostgreSQL", "version": 9.4, "jsonb": true}'::jsonb @> '{"version": 10.10}'::jsonb; -- false
+```
+
+### Containment Key
+`jsonb ? text → boolean` : Does the text string exist as a top-level key or array element within the JSON value?
+
+```
+SELECT '{"a":1, "b":2}'::jsonb ? 'b'; -- true
+SELECT '{"a":1, "b":2}'::jsonb ? 'c'; -- false
+SELECT '["a", "b", "c"]'::jsonb ? 'b'; -- true
 ```
 
 ### Reference 
