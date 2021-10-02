@@ -40,3 +40,4 @@ select * from json_to_record('{"a":1,"b":[1,2,3],"c":[1,2,3],"e":"bar","r": {"a"
 ### Reference 
 * https://www.postgresql.org/docs/current/datatype-json.html
 * https://www.postgresql.org/docs/current/functions-json.html
+* https://scalegrid.io/blog/using-jsonb-in-postgresql-how-to-effectively-store-index-json-data-in-postgresql/
