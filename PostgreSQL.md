@@ -30,6 +30,13 @@ SELECT '{"a":1, "b":2}'::jsonb ? 'c'; -- false
 SELECT '["a", "b", "c"]'::jsonb ? 'b'; -- true
 ```
 
+### Processing 
+```
+select * from json_each_text('{"a":"foo", "b":"bar", "c": {"d": "zzz"}}');
+
+select * from json_to_record('{"a":1,"b":[1,2,3],"c":[1,2,3],"e":"bar","r": {"a": 123, "b": "a b c"}}') as x(a int, b text, c int[], d text, r text);
+```
+
 ### Reference 
 * https://www.postgresql.org/docs/current/datatype-json.html
 * https://www.postgresql.org/docs/current/functions-json.html
