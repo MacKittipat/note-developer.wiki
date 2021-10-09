@@ -10,6 +10,8 @@
 * https://www.postgresqltutorial.com/postgresql-indexes/postgresql-index-types/
 
 ## Cluster vs Non-Cluster Index
+* Cluster index is like Primary Key
+* Non-Cluster index is like unique index, index
 * https://www.geeksforgeeks.org/difference-between-clustered-and-non-clustered-index/
 * https://www.sqlshack.com/what-is-the-difference-between-clustered-and-non-clustered-indexes-in-sql-server/
 
