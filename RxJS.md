@@ -24,8 +24,13 @@
   * Data is produced inside the Observable
 
 ```js
-let observable = new Observable(subscriber => { ... });
-let subscritption = observable.subscribe(observer);
+let observable = new Observable(subscriber => {
+  subscriber.next(1);
+  subscriber.next(2);
+  subscriber.complete();
+});
+
+let subscription = observable.subscribe(observer);
 subscription.unsubscribe();
 ```
 
@@ -37,7 +42,7 @@ const { map, filter } = require('rxjs/operators');
 
 of('hello').subscribe(i => console.log(i));
 from('hello').subscribe(i => console.log(i));
-let observable= new Observable(subscriber => {
+let observable = new Observable(subscriber => {
     subscriber .next(1);
     subscriber .next(2);
     subscriber .next(3);
