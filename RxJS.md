@@ -24,11 +24,25 @@
   * Data is produced inside the Observable
 
 ```js
-let observable = new Observable(subscriber => {
+const { Observable } = require("rxjs");
+
+let observable = new Observable((subscriber) => {
   subscriber.next(1);
   subscriber.next(2);
   subscriber.complete();
 });
+
+let observer = {
+  next: (item) => {
+    console.log(item);
+  },
+  error: (error) => {
+    console.log(error);
+  },
+  complete: () => {
+    console.log("Completed.");
+  },
+};
 
 let subscription = observable.subscribe(observer);
 subscription.unsubscribe();
