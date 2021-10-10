@@ -5,6 +5,7 @@
   * RxJS work with stream of data such as mouse click event.
 * Observable is similar to wrapper of stream of data
   * https://rxjs.dev/api/index/class/Observable
+  * It's a collection of item over time.
 * Observer : 
   * https://rxjs.dev/api/index/interface/Observer
 * Subscriber : 
