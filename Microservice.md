@@ -28,6 +28,8 @@
 ## Key concepts
 
 * Independent Deployable
+* Modeled around a business domain
+* Avoid the used of shared database
 
 ## Tools 
 
