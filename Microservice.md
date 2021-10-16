@@ -25,6 +25,10 @@
 * Client emit event and other services can subscribe to event.
 * Example, Message broker 
 
+## Key concepts
+
+* Independent Deployable
+
 ## Tools 
 
 ### Configuration Server 
