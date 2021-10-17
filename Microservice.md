@@ -5,12 +5,28 @@
 * Loose-coupling : Each services can be developed and deployed independently of one another.
 * High-cohesion : Each service do only one thing.
 
-## Benefit 
+### Key concepts
+
+* Independent Deployable
+* Modeled around a business domain
+* Avoid the used of shared database
+
+### Benefits
 
 * Each service can be build with different technology.
 * If one of service die, it does not have impact to other service.
 * Scale only high traffic service.
 * Deploy each service is independent from other service.
+
+### Pain points
+
+* Developer experience. If there are 20 microservices, can developer run all services on their machine ?
+* Technology overloaded. If each microservice use difference technology
+* Making report is difficult because data is not in the same location
+* Latency
+* Data consistency
+* Monitoring and debugging
+* Cost
 
 ## Synchronous vs Asynchronous
 
@@ -24,12 +40,6 @@
 * Event-base or Choreography
 * Client emit event and other services can subscribe to event.
 * Example, Message broker 
-
-## Key concepts
-
-* Independent Deployable
-* Modeled around a business domain
-* Avoid the used of shared database
 
 ## Tools 
 
