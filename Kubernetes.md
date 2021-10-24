@@ -76,13 +76,20 @@ Package it up to container image, push to image registry, and the post descripti
 * Container should not run multiple processes and Pod should not contain multiple containers if they don't need to run on the same machine.
 
 ### Service 
+* Provide permanent IP to Pod
+* Load balance Pod
 
 ### Ingress
+* Route to Service 
 
 ### ConfigMap
+* Store config 
 
 ### Secret 
+* Store secret such as credential
 
 ### Deployment 
+* Define blueprint for Pod (Stateless app)
 
 ### StatefulSet
+* Define blueprint for Pod (Stateful app such as Database)
