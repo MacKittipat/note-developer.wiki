@@ -65,10 +65,24 @@ Package it up to container image, push to image registry, and the post descripti
 * Monitor app and automatically reschedule them to other node in case of node failure.
 * Auto scale.
 
-## Pods
+## Component 
 
+### Pods
+* Container of container, abstraction of container.
 * Co-located group of container.
 * Container should have only one process.
 * Pods may have multiple container in the same node.
 * Pods allow you to run related processes together.
 * Container should not run multiple processes and Pod should not contain multiple containers if they don't need to run on the same machine.
+
+### Service 
+
+### Ingress
+
+### ConfigMap
+
+### Secret 
+
+### Deployment 
+
+### StatefulSet
