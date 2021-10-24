@@ -96,6 +96,7 @@ Package it up to container image, push to image registry, and the post descripti
   * Rolling (Default)
   * Blue-Green
   * Canary
+  * Rollback
 
 ### StatefulSet
 * Define blueprint for Pod (Stateful app such as Database)
