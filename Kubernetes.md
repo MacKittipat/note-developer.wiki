@@ -92,6 +92,10 @@ Package it up to container image, push to image registry, and the post descripti
 * Define blueprint for Pod (Stateless app)
 * Ensure Pod is always up and running
 * Scale Pod
+* Support multiple deployment strategy
+  * Rolling (Default)
+  * Blue-Green
+  * Canary
 
 ### StatefulSet
 * Define blueprint for Pod (Stateful app such as Database)
