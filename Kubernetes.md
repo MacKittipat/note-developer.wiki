@@ -90,6 +90,8 @@ Package it up to container image, push to image registry, and the post descripti
 
 ### Deployment 
 * Define blueprint for Pod (Stateless app)
+* Ensure Pod is always up and running
+* Scale Pod
 
 ### StatefulSet
 * Define blueprint for Pod (Stateful app such as Database)
