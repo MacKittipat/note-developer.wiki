@@ -78,7 +78,12 @@ Package it up to container image, push to image registry, and the post descripti
 ### Service 
 * Provide permanent IP to Pod
 * Load balance Pod
-
+* Type 
+  * ClusterIP
+  * NodePort 
+  * LoadBalancer
+  * ExternalName
+ 
 ### Ingress
 * Route to Service 
 
