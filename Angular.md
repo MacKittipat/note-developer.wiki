@@ -130,6 +130,9 @@ ng generate service {SERVICE_NAME}
 
 ![](https://angular.io/generated/images/guide/inputs-outputs/input-output-diagram.svg)
 
+## Testing
+* https://testing-angular.com/introduction/#introduction
+
 ## Reference 
 * https://angular.io/guide/cheatsheet
 * https://angular.io/guide/template-syntax#input-and-output-properties
