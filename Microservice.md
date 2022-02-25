@@ -2,8 +2,12 @@
 
 * Collection of loosely coupled, autonomous services and communicate via network call.
 * Independently releasable services that are modeled around a business domain.
-* Loose-coupling : Each services can be developed and deployed independently of one another.
-* High-cohesion : Each service do only one thing.
+* Loose-coupling : 
+  * Each services can be developed and deployed independently of one another.
+  * Degree to which the elements of a module/class belong together, it is suggested that the related code should be close to each other
+* High-cohesion : 
+  * Each service do only one thing.
+  * Degree to which the different modules/classes depend on each other
 
 ### Key concepts
 
