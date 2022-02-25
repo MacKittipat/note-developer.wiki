@@ -1,6 +1,6 @@
 # Microservice
 
-* Collection of loosely coupled services and communicate via network call.
+* Collection of loosely coupled, autonomous services and communicate via network call.
 * Independently releasable services that are modeled around a business domain.
 * Loose-coupling : Each services can be developed and deployed independently of one another.
 * High-cohesion : Each service do only one thing.
