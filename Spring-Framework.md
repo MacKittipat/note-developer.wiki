@@ -5,3 +5,4 @@
 
 * Inversion of Control (IoC) principle
   * When using this principle, instead of allowing the app to control the execution, we give control to some other piece of software—in our case, the Spring framework
+  * The app execution is controlled by the dependency. The Spring framework controls an app during its execution.
