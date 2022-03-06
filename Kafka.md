@@ -35,8 +35,8 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * **Consumer group assures that each partition is only consumed by one member.**
 
 ## Queue vs Pub/Sub
-* Quote
-  * 1 Consumer group with multiple consumer subscript to the topic.
+* Queue
+  * 1 Consumer group with multiple consumer subscribe to the topic.
 * Pub/Sub
   * Multiple consumer group subscribe to same topic.
 
