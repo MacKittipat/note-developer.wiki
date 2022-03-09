@@ -3,6 +3,10 @@
 * Have three key components: event producers, event routers, and event consumers.
 * Producer services and consumer services are decoupled, which allows them to be scaled, updated, and deployed independently.
 
+#### Event-driven architecture models
+* Pub/sub model
+* Event streaming model
+
 #### Benefit 
 * Scale and fail independently
 * No point-to-point integrations. It's easy to add new consumers to the system.
