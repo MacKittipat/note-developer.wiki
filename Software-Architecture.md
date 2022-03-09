@@ -5,7 +5,7 @@
 
 #### Benefit 
 * Scale and fail independently
-* Highly scalable and distributed.
+* No point-to-point integrations. It's easy to add new consumers to the system.
 
 #### Trade off 
 * Eventual consistency
