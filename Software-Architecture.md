@@ -12,3 +12,4 @@
 
 ### References 
 * https://aws.amazon.com/event-driven-architecture/
+* https://docs.microsoft.com/en-us/azure/architecture/guide/architecture-styles/event-driven
