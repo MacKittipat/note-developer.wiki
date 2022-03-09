@@ -5,6 +5,7 @@
 
 #### Benefit 
 * Scale and fail independently
+* Highly scalable and distributed.
 
 #### Trade off 
 * Eventual consistency
