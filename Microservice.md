@@ -52,7 +52,7 @@
 * A database of services, their instances and their locations
 * Service instances are registered with the service registry on startup and deregistered on shutdown
 * Client of the service query the service registry to find the available instances of a service
-* Example, Apache Zookeeper, Consul, Etcd
+* Example : Eureka , Zookeeper, Consul, Etcd
 
 #### Client-side discovery
 * When making a request to a service, the client service obtains the location of a service instance by querying a Service Registry
