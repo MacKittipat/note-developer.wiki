@@ -44,6 +44,25 @@
 * Client emit event and other services can subscribe to event.
 * Example, Message broker 
 
+## Design Patterns 
+
+### Service discovery
+
+#### Service Registry
+* A database of services, their instances and their locations
+* Service instances are registered with the service registry on startup and deregistered on shutdown
+* Client of the service and/or routers query the service registry to find the available instances of a service
+* Example, Apache Zookeeper, Consul, Etcd
+#### Client-side discovery
+* When making a request to a service, the client obtains the location of a service instance by querying a Service Registry
+#### Server-side discovery
+* When making a request to a service, the client makes a request via a router (a.k.a load balancer) that runs at a well known location. 
+* The router queries a service registry, which might be built into the router, and forwards the request to an available service instance
+### External API
+
+#### API gateway
+#### Backend for front-end
+
 ## Tools 
 
 ### Configuration Server 
