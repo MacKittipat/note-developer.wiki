@@ -1,5 +1,3 @@
-# Design Patterns 
-
 ## Service discovery
 
 ### Service Registry
@@ -18,6 +16,13 @@
 * The load balancer queries the service registry and routes each request to an available service instance.
 * More latency between service because more network hop but no service discovery logic required on client service.
 * Example : AWS ELB
+
+## Reliability
+
+### Circuit Breaker
+* When the number of consecutive failures crosses a threshold, the circuit breaker trips
+* For the duration of a timeout period all attempts to invoke the remote service will fail immediately
+* Fail fast to prevent cascading failure
 
 ## External API
 
