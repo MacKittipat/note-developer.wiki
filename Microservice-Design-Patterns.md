@@ -23,6 +23,7 @@
 * When the number of consecutive failures crosses a threshold, the circuit breaker trips
 * For the duration of a timeout period all attempts to invoke the remote service will fail immediately
 * Fail fast to prevent cascading failure
+* Example : Hystrix
 
 ## External API
 
