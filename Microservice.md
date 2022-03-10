@@ -51,14 +51,19 @@
 #### Service Registry
 * A database of services, their instances and their locations
 * Service instances are registered with the service registry on startup and deregistered on shutdown
-* Client of the service and/or routers query the service registry to find the available instances of a service
+* Client of the service query the service registry to find the available instances of a service
 * Example, Apache Zookeeper, Consul, Etcd
+
 #### Client-side discovery
-* When making a request to a service, the client obtains the location of a service instance by querying a Service Registry
+* When making a request to a service, the client service obtains the location of a service instance by querying a Service Registry
+
 #### Server-side discovery
-* When making a request to a service, the client makes a request via a router (a.k.a load balancer) that runs at a well known location. 
-* The router queries a service registry, which might be built into the router, and forwards the request to an available service instance
+* When making a request to a service, the client service makes a request via a router or load balancer
+* The router or load balancer queries a service registry, which might be built into the router, and forwards the request to an available service instance
+* More latency between service because more network hop but no service discovery logic required on client service.
+
 ### External API
+
 
 #### API gateway
 #### Backend for front-end
