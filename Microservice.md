@@ -56,7 +56,7 @@
 
 #### Client-side discovery
 * When making a request to a service, the client service obtains the location of a service instance by querying a Service Registry
-
+* Client service is responsible for determining the network locations of available service instances and load balancing requests across them
 #### Server-side discovery
 * When making a request to a service, the client service makes a request via a router or load balancer
 * The router or load balancer queries a service registry, which might be built into the router, and forwards the request to an available service instance
