@@ -44,33 +44,6 @@
 * Client emit event and other services can subscribe to event.
 * Example, Message broker 
 
-## Design Patterns 
-
-### Service discovery
-
-#### Service Registry
-* A database of services, their instances and their locations
-* Service instances are registered with the service registry on startup and deregistered on shutdown
-* Client of the service query the service registry to find the available instances of a service
-* Example : Eureka , Zookeeper, Consul, Etcd
-
-#### Client-side discovery
-* When making a request to a service, the client service obtains the location of a service instance by querying a Service Registry
-* Client service is responsible for determining the network locations of available service instances and load balancing requests across them
-* Example : Ribbon 
-
-#### Server-side discovery 
-* When making a request to a service, the client service makes a request to a service via a load balancer.
-* The load balancer queries the service registry and routes each request to an available service instance.
-* More latency between service because more network hop but no service discovery logic required on client service.
-* Example : AWS ELB
-
-### External API
-
-
-#### API gateway
-#### Backend for front-end
-
 ## Tools 
 
 ### Configuration Server 
