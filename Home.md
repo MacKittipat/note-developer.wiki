@@ -4,6 +4,7 @@
 * [AWS](https://github.com/MacKittipat/note-developer/wiki/AWS)
 * [Software Architecture](https://github.com/MacKittipat/note-developer/wiki/Software-Architecture)
 * [Micorservice](https://github.com/MacKittipat/note-developer/wiki/Microservice)
+* [Microservice Design Patterns](https://github.com/MacKittipat/note-developer/wiki/Microservice-Design-Patterns)
 * [Service Mesh + Istio](https://github.com/MacKittipat/note-developer/wiki/Service-Mesh)
 * [OAuth 2](https://github.com/MacKittipat/note-developer/wiki/OAuth-2)
 * [Open ID Connect](https://github.com/MacKittipat/note-developer/wiki/Open-ID-Connect)
