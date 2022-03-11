@@ -18,8 +18,8 @@
 
 * Command Query Responsibility Segregation
 * Splitting an application into two parts
-  * Command (Write)
-  * Query (Read)
+  * Command (Write) : Event sourcing publish command to event store
+  * Query (Read) : Subscribe to event store to update view
 * Decouples the load from writes and reads allowing each to be scaled independently.
 * Often combine with Event Sourcing. Application will write command to Event Store and then Projection data will be created for query operation.
 
