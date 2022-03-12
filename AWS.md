@@ -24,6 +24,7 @@
 #### Subnet 
 * It is a range of IP addresses in your VPC. 
 * Can be public and private 
+  * Public subnet has internet gateway attached to route table
 * Each Subnet must reside entirely within one Availability Zone, and it can't span Availability Zones
 * When you create a Subnet, you specify the CIDR block for the Subnet, which is a subset of the VPC CIDR block
 * You can explicitly associate a subnet with a particular route table. Otherwise, the subnet is implicitly associated with the main route table.
