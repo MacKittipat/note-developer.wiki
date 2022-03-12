@@ -41,6 +41,7 @@
 
 #### Internet Gateway 
 * Allows communication between your VPC and the internet.
+* Allows resources within your VPC to access the internet, and vice versa. 
 
 #### VPC Peering 
 * Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
