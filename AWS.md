@@ -78,6 +78,7 @@
 * Allow us to provision virtual server on demand, called EC2 instance 
 
 ## IAM 
+* Use for manage access of user and resources
 * Group : Group of users
 * User
 * Role
