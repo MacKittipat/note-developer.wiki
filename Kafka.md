@@ -40,6 +40,10 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Pub/Sub
   * Multiple consumer group subscribe to same topic.
 
+## Topic vs Consumer
+* 1 Topic can be consume by multiple consumer group
+* 1 Partition can be consumed by 1 consumer in consumer group
+
 ## Reference 
 * https://www.youtube.com/watch?v=XFqm_ILuhs0&list=PLt1SIbA8guusxiHz9bveV-UHs_biWFegU
 * https://www.youtube.com/watch?v=B5j3uNBH8X4
