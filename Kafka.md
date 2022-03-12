@@ -44,6 +44,9 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * 1 Topic can be consume by multiple consumer group
 * 1 Partition can be consumed by 1 consumer in consumer group
 
+![image](https://user-images.githubusercontent.com/1029736/158009284-831f962b-6ee9-4e7a-815c-144b75b55008.png)
+
+
 ## Reference 
 * https://www.youtube.com/watch?v=XFqm_ILuhs0&list=PLt1SIbA8guusxiHz9bveV-UHs_biWFegU
 * https://www.youtube.com/watch?v=B5j3uNBH8X4
