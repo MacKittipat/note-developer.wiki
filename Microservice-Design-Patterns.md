@@ -29,3 +29,7 @@
 
 ### API gateway
 ### Backend for front-end
+
+## References 
+* https://microservices.io/patterns/index.html
+* https://docs.microsoft.com/en-us/azure/architecture/patterns/
