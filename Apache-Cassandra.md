@@ -4,6 +4,10 @@
   * No single point of failure 
 * Support Partition(Sharding) & Replication
 
+### Model 
+* Keyspace = Database 
+* Table = Table
+
 ### Primary Key
 * The Primary Key is equivalent to the Partition Key in a single-field-key table.
 * The Partition Key is responsible for data distribution across nodes.
