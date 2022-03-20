@@ -1,5 +1,6 @@
 ### Intro
 * NoSQL distributed database
+* Peer to peer
 
 ### Primary Key
 * The Primary Key is equivalent to the Partition Key in a single-field-key table.
