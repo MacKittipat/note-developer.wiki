@@ -1,6 +1,7 @@
-# Cassandra
+### Intro
+* NoSQL distributed database
 
-## Primary Key
+### Primary Key
 * The Primary Key is equivalent to the Partition Key in a single-field-key table.
 * The Partition Key is responsible for data distribution across nodes.
 * The Clustering Key is responsible for data sorting within the partition.
