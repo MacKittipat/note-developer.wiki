@@ -25,6 +25,14 @@ PRIMARY KEY ((a, b), c): The composite partition key is (a, b), the clustering k
 PRIMARY KEY ((a, b), c, d): The composite partition key is (a, b), the composite clustering key is (c, d).
 ```
 
+## Good for write intensive app.
+![image](https://user-images.githubusercontent.com/1029736/159285330-66382839-8122-432f-a410-f49264a187b2.png)
+
+* Write very fast
+* Write to Memory (MemTable) and HDD (Commit Log).
+  * MemTable sort data by clustering key. Use for read
+  * Commit Log, append only. Use for restore MemTable if node crash
+
 
 ## Reference 
 
