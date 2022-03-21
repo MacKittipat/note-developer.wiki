@@ -1,5 +1,6 @@
 ### Intro
 * NoSQL distributed database
+* Wide column
 * Peer to peer architecture 
   * No single point of failure 
 * Support Partition(Sharding) & Replication
