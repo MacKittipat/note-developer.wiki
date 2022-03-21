@@ -10,7 +10,7 @@
 * Table = Table
 
 ### Primary Key
-* The Primary Key is equivalent to the Partition Key in a single-field-key table.
+* The Primary Key. Must be unique.
 * The Partition Key is responsible for data distribution across nodes.
 * The Clustering Key is responsible for data sorting within the partition.
 * The Composite/Compound Key is a multiple-columns key
