@@ -31,10 +31,10 @@ Example below has one partition key which is state name (TX)  and one clustering
 ![image](https://user-images.githubusercontent.com/1029736/159285330-66382839-8122-432f-a410-f49264a187b2.png)
 
 * Write very fast
-* Write to Memory (MemTable) and HDD (Commit Log). When MemTable full, it will flush to HDD (SSTable) then delete Commit log.
+* Write to Memory (MemTable) and HDD (Commit Log). When MemTable full, Cassandra will flush to HDD (SSTable) then Commit log will be deleted.
   * MemTable sort data by clustering key. Use for read
   * Commit Log, append only. Use for restore MemTable if node crash
-  * SSTable (Sorted String Table) same structure as Member but it is stored on disk
+  * SSTable (Sorted String Table) same structure as Member but it is stored on disk. It's immutable
 * https://www.youtube.com/watch?v=mDd4I-isodE
 
 ## Reference 
