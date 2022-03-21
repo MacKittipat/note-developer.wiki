@@ -5,7 +5,7 @@
 * Support Partition(Sharding) & Replication
 
 ### Model 
-* Keyspace = Database 
+* Keyspace = Container of Table. Similar to Database in RDMBS
 * Table = Table
 
 ### Primary Key
