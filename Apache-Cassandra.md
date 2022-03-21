@@ -34,6 +34,7 @@ Example below has one partition key which is state name (TX)  and one clustering
 * Write to Memory (MemTable) and HDD (Commit Log).
   * MemTable sort data by clustering key. Use for read
   * Commit Log, append only. Use for restore MemTable if node crash
+* When MemTable full, it will flush to HDD (SSTable) then delete Commit log.
 * https://www.youtube.com/watch?v=mDd4I-isodE
 
 ## Reference 
