@@ -30,7 +30,7 @@ PRIMARY KEY ((a, b), c, d): The composite partition key is (a, b), the composite
 Example below has one partition key which is state name (TX)  and one clustering key which is city name (Dallas, etc)
 ![image](https://user-images.githubusercontent.com/1029736/159285330-66382839-8122-432f-a410-f49264a187b2.png)
 
-* Write very fast
+* Write very fast. Cassandra uses log-structured merge trees for storing, which means all writes are done sequentially (the database is the append-only log), which results in lower write latency
 * Write to Memory (MemTable) and HDD (Commit Log). When MemTable full, Cassandra will flush to HDD (SSTable) then Commit log will be deleted.
   * MemTable sort data by clustering key. Use for read
   * Commit Log, append only. Use for restore MemTable if node crash
