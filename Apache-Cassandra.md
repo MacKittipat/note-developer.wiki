@@ -25,7 +25,9 @@ PRIMARY KEY ((a, b), c): The composite partition key is (a, b), the clustering k
 PRIMARY KEY ((a, b), c, d): The composite partition key is (a, b), the composite clustering key is (c, d).
 ```
 
-## Good for write intensive app.
+### Good for write intensive app
+
+Example below has one partition key which is state name (TX)  and one clustering key which is city name (Dallas, etc)
 ![image](https://user-images.githubusercontent.com/1029736/159285330-66382839-8122-432f-a410-f49264a187b2.png)
 
 * Write very fast
