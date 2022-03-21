@@ -32,7 +32,7 @@ PRIMARY KEY ((a, b), c, d): The composite partition key is (a, b), the composite
 * Write to Memory (MemTable) and HDD (Commit Log).
   * MemTable sort data by clustering key. Use for read
   * Commit Log, append only. Use for restore MemTable if node crash
-
+* https://www.youtube.com/watch?v=mDd4I-isodE
 
 ## Reference 
 
