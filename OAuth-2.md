@@ -60,6 +60,7 @@
 * https://alexbilbie.com/guide-to-oauth-2-grants/
 * https://medium.com/@darutk/diagrams-and-movies-of-all-the-oauth-2-0-flows-194f3c3ade85
 * https://aaronparecki.com/oauth-2-simplified/#web-server-apps
+* https://medium.com/javarevisited/oauth-2-0-basics-b732e857cb25
 
 ## Sample implementation 
 * https://github.com/MacKittipat/mac-boot-oauth2
