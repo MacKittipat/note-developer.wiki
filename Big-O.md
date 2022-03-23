@@ -1,6 +1,8 @@
 ## Meaning
 * How code slow as data growth
 
+![image](https://user-images.githubusercontent.com/1029736/159702122-5ce938a8-adba-44de-b8a8-a02a57df28e1.png)
+
 ## Term 
 * O(1) : Constant time
 * O(N) : Liner
