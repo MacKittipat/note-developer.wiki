@@ -16,6 +16,9 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Broken down into a number of partitions.
 * Similar to table in RDBMS.
 
+### Partition
+* Each broker store one or more partition.
+
 ### Message
 * A unit of data with in Kafka.
 * Consist of key/value pair.
