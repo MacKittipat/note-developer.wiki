@@ -22,6 +22,7 @@
   * Query (Read) : Subscribe to event store to update view
 * Decouples the load from writes and reads allowing each to be scaled independently.
 * Often combine with Event Sourcing. Application will write command to Event Store and then Projection data will be created for query operation.
+* Command is like version control of the data.
 
 # Reference 
 
