@@ -4,6 +4,7 @@
 * Provides a complete audit  log of every state change ever made to an object.
 * Rather than store the current state of an entity, the application stores a sequence of state‑changing events
 * The application reconstructs an entity’s current state by replaying the events.
+* Event become a version control of the data.
 
 ### Benefits 
 * Auditability
@@ -22,7 +23,6 @@
   * Query (Read) : Subscribe to event store to update view
 * Decouples the load from writes and reads allowing each to be scaled independently.
 * Often combine with Event Sourcing. Application will write command to Event Store and then Projection data will be created for query operation.
-* Command is like version control of the data.
 
 # Reference 
 
