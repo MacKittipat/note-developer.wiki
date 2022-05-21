@@ -105,3 +105,6 @@ Package it up to container image, push to image registry, and the post descripti
 
 ### StatefulSet
 * Define blueprint for Pod (Stateful app such as Database)
+
+### References 
+* https://k8s.picocourses.com/
