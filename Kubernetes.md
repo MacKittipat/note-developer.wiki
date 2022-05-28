@@ -83,6 +83,7 @@ Package it up to container image, push to image registry, and the post descripti
   * ClusterIP
     * Provide internal IP in the cluster
     * Use as internal LB of services in cluster. For example service A want to call Service B (3 pods), we can create ClusterIP in front of Service B to load balance to 3 pods.
+    * LB for private Service or DB
   * NodePort 
   * LoadBalancer
   * ExternalName
