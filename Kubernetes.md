@@ -96,7 +96,7 @@ Package it up to container image, push to image registry, and the post descripti
 ### Deployment 
 * Define blueprint for Pod (Stateless app)
 * Ensure Pod is always up and running
-  *  If the Node hosting an instance goes down or is deleted, the Deployment controller replaces the instance with an instance on another Node in the cluster,
+  *  If the Node hosting an instance goes down or is deleted, the Deployment controller replaces the instance with an instance on another Node in the cluster.
 * Scale Pod
 * Support multiple deployment strategy
   * Rolling (Default)
