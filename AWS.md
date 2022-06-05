@@ -1,6 +1,7 @@
 ![](https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2021/06/15/VPC-Network-Engineers-Part-1-1.png)
 
 https://aws.amazon.com/blogs/apn/amazon-vpc-for-on-premises-network-engineers-part-one/
+https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 
 ## Region
 * Separate geographic areas that house AWS infrastructure
