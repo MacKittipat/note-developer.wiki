@@ -1,3 +1,5 @@
+![](https://d2908q01vomqb2.cloudfront.net/77de68daecd823babbb58edb1c8e14d7106e83bb/2021/06/15/VPC-Network-Engineers-Part-1-1.png)
+
 ## Region
 * Separate geographic areas that house AWS infrastructure
 * Each Region have multiple, isolated locations that are known as Availability Zones
