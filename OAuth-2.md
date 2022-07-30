@@ -3,7 +3,7 @@
 * Authorization Framework or Open standard for Authorization.
 * Delegation protocol, letting someone who controls a resource allow a software application to access that resource on their behalf without impersonating them.
 * OAuth enables clients ( third party applications ) to have scoped access to protected resource on resource owner’s behalf without knowing or storing resource owner’s (end-user’s) credentials.
-* Let app access user data without giving the user's password.
+* Let one app access your data in another app without giving your password.
 
 ## Authentication vs Authorization
 * Authentication : Process of validating that users are whom they claim to be.
