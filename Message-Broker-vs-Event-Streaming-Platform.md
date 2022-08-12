@@ -1,0 +1,12 @@
+# Message Broker vs Event Streaming Platform
+
+## Message Broker (Message Queue)
+* Point-to-Point communication
+* Message will only be delivered to single consumer
+* After message is delivered, it will be removed from the queue
+
+## Event Streaming Platform
+* Publish-Subscribe communication
+* Messages are organized into log files or topics
+* Message will be delivered to multiple consumers, in a specific order
+* Consumers can move backward and forward within log files to re-process messages they've already received.
