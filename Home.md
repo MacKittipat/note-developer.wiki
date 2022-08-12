@@ -48,10 +48,8 @@
 * [JavaScript ES6](https://github.com/MacKittipat/note-developer/wiki/JavaScript-ES6)
 * [JS Async Await](https://github.com/MacKittipat/note-developer/wiki/JS-Async-Await)
 
-### Message Broker
+### Message Broker and Event Streaming Platform
 * [Camel & ActiveMQ](https://github.com/MacKittipat/note-developer/wiki/Camel-&-ActiveMQ)
-
-### Event Streaming Platform
 * [Kafka](https://github.com/MacKittipat/note-developer/wiki/Kafka)
 
 ### Algorithm
