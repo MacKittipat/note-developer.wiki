@@ -52,8 +52,11 @@
 * [Camel & ActiveMQ](https://github.com/MacKittipat/note-developer/wiki/Camel-&-ActiveMQ)
 * [Kafka](https://github.com/MacKittipat/note-developer/wiki/Kafka)
 
-## Distributed System
+### Distributed System
 * 
+
+### Design Pattern
+* [Design Pattern](https://github.com/MacKittipat/note-design-pattern/wiki)
 
 ### Algorithm
 * [Big O](https://github.com/MacKittipat/note-developer/wiki/Big-O)
