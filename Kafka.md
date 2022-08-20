@@ -5,6 +5,7 @@
 
 ## Architecture
 Producer ---write---> Kafka Cluster ---read---> Consumer
+![](https://github.com/MacKittipat/note-developer/blob/master/images/Kafka-Architecture.drawio.png)
 
 ## Components 
 
