@@ -19,6 +19,7 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 
 ### Partition
 * Each broker store one or more partition.
+* Partition can be replicate. 
 
 ### Message
 * A unit of data with in Kafka.
