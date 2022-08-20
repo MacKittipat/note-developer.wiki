@@ -9,7 +9,7 @@
 * Publish-Subscribe communication
 * Messages are organized into log files or topics
 * Message will be delivered to multiple consumers, in a specific order
-* Consumers can move backward and forward within log files to re-process messages they've already received.
+* Replay ability, Consumers can move backward and forward within log files to re-process messages they've already received.
 
 ## References
 * https://blog.iron.io/message-queue-vs-streaming/
