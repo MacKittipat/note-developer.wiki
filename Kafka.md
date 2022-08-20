@@ -31,9 +31,10 @@ Producer ---write---> Kafka Cluster ---read---> Consumer
 * Producer does not care what partition a message is written to and will balance messages over all partitions of a topic evenly.
 
 ### Consumer
-* Read message.
+* Pull message
 * Consumer subscribes to one or more topics and reads the messages in the order in which they were produced.
 * Can read message from multiple partitions.
+* Consumer offset is used for keeps track of the last message read
 
 ### Consumer group
 * A group of consumer that work together to consume a topic.
