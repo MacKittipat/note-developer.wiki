@@ -1,0 +1,14 @@
+## Database 
+
+### [https://debezium.io/](https://debezium.io/) 
+* Debezium is an open source distributed platform for change data capture. Start it up, point it at your databases, and your apps can start responding to all of the inserts, updates, and deletes that other apps commit to your databases. Debezium is durable and fast, so your apps can respond quickly and never miss an event, even when things go wrong.
+
+## Microservices
+
+### [https://dapr.io/](https://dapr.io/)
+* The Distributed Application Runtime (Dapr) provides APIs that simplify microservice connectivity.
+* By letting Dapr’s sidecar take care of the complex challenges such as service discovery, message broker integration, encryption, observability, and secret management, you can focus on business logic and keep your code simple.
+
+### [https://istio.io/](https://istio.io/)
+* Service Mesh tools, A service mesh is a dedicated infrastructure layer that you can add to your applications. It allows you to transparently add capabilities like observability, traffic management, and security, without adding them to your own code.
+* Istio is an open source service mesh that layers transparently onto existing distributed applications
