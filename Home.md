@@ -52,6 +52,7 @@
 * [Camel & ActiveMQ](https://github.com/MacKittipat/note-developer/wiki/Camel-&-ActiveMQ)
 * [Kafka](https://github.com/MacKittipat/note-developer/wiki/Kafka)
 * [Message Broker vs Event Streaming](https://github.com/MacKittipat/note-developer/wiki/Message-Broker-vs-Event-Streaming-Platform)
+* [Messaging Model](https://github.com/MacKittipat/note-developer/wiki/Messaging-Model)
 
 ### Distributed System
 * [CAP Theorem](https://github.com/MacKittipat/note-developer/wiki/CAP-Theorem)
