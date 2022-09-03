@@ -69,4 +69,4 @@
 
 ### Others 
 * [Prometheus](https://github.com/MacKittipat/note-developer/wiki/Prometheus)
-[Interesting new Tool and Tech](https://github.com/MacKittipat/note-developer/wiki/Interesting-new-Tool-and-Tech)
+* [Interesting new Tool and Tech](https://github.com/MacKittipat/note-developer/wiki/Interesting-new-Tool-and-Tech)
