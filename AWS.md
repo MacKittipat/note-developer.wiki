@@ -117,3 +117,4 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
 * [AWS Essentials](https://www.youtube.com/watch?v=CGFrYNDpzUM&list=PLv2a_5pNAko0Mijc6mnv04xeOut443Wnk&ab_channel=LinuxAcademy)
 * [AWS Virtual Private Cloud: Subnets and Routing](https://www.youtube.com/watch?v=lurWKrWiu8M)
+* [AWS Messaging : SQS, SNS, EventBridge, Kinesis](https://betterdev.blog/aws-messaging-services-sqs-sns-kinesis-eventbridge/)
