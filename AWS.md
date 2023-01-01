@@ -92,7 +92,8 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
   * Allow access to AWS account
 * Role
   * Does not has credentials (Username, Password)
-  * Allow application access AWS services
+  * Allow application or AWS resource access to AWS services
+  * You can't assign role to user
 * Policy : Permission. https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_identity-vs-resource.html
   * Identity base policy : Attached to an IAM user, group, or role. This policy let you specify what that identity can do with resource.
   * Resource base policy : Attached to a resource. This policy let you specify who has access to the resource and what actions they can perform on it.
