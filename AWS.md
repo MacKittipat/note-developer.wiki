@@ -84,7 +84,9 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 
 ## IAM 
 * Use for manage access of user and resources
-* Group : Group of users
+* Group : 
+  * A collection of IAM users
+  * You can use groups to specify permissions for multiple users at a time
 * User
   * Has credentials (Username, Password)
   * Allow access to AWS account
