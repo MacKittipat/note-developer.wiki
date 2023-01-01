@@ -119,6 +119,15 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 
 * VPC Link, Enable you to create private integrations that connect your API to private resources in a VPC, such as Application Load Balancers or Amazon ECS container-based applications.
 
+## AWS Cognito
+* User Pools 
+  * User directory
+  * User pools are for authentication (identity verification). 
+  * With a user pool, your app users can sign in through the user pool or federate through a third-party identity provider (IdP)
+* Identity Pools
+  * Identity pools are for authorization (access control)
+  * You can use identity pools to create unique identities for users and give them access to other AWS services.
+
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
