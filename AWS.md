@@ -125,9 +125,9 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
   * User pools are for authentication (identity verification). 
   * With a user pool, your app users can sign in through the user pool or federate through a third-party identity provider (IdP)
 * Identity Pools
-  * Identity pools are for authorization (access control)
-  * You can use identity pools to create unique identities for users and give them access to other AWS services.
-  * Identity pools provide AWS credentials to grant your users access to other AWS services.
+  * Identity pools are for authorization (access control) or Federated Identities
+  * Provide AWS credentials to grant your users access to other AWS services.
+  * Used to assign IAM roles to users who authenticate through a separate Identity Provider. Because these users are assigned an IAM role, they each have their own set of IAM permissions, allowing them to access AWS resources directly.
 
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
