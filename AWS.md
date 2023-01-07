@@ -129,9 +129,15 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
   * Provide AWS credentials to grant your users access to other AWS services.
   * Used to assign IAM roles to users who authenticate through a separate Identity Provider. Because these users are assigned an IAM role, they each have their own set of IAM permissions, allowing them to access AWS resources directly.
 
+### Sample use case
+Let’s use an example to illustrate the distinction. Say you’re developing a serverless app using Cognito and Lambda. If you used User Pools to manage authentication, then you could configure API Gateway to pass through the user’s ID and group membership to your application. This would allow your code to determine if the user has sufficient permissions to access the requested functionality. However, the IAM permissions used to access the underlying AWS resources, like DynamoDB, would come from the Lambda execution role. All users who access your app would be operating under the same IAM role, and it would be up to you to make sure the right users get access to the right resources.
+
+However, if your application was using Identity Pools, then AWS would assign the user to an IAM role, and you could flow the permissions associated with that role through the application. This would mean, for example, that the user could access DynamoDB with her own IAM permissions, rather than the application-wide permissions that come from the Lambda execution role.
+
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
 * [AWS Networking Fundamentals](https://www.youtube.com/watch?v=hiKPPy584Mg )
 * [AWS Essentials](https://www.youtube.com/watch?v=CGFrYNDpzUM&list=PLv2a_5pNAko0Mijc6mnv04xeOut443Wnk&ab_channel=LinuxAcademy)
 * [AWS Virtual Private Cloud: Subnets and Routing](https://www.youtube.com/watch?v=lurWKrWiu8M)
 * [AWS Messaging : SQS, SNS, EventBridge, Kinesis](https://betterdev.blog/aws-messaging-services-sqs-sns-kinesis-eventbridge/)
+* Congnito User Pools vs Identity Pools (https://thenewstack.io/understanding-aws-cognito-user-and-identity-pools-for-serverless-apps/)
