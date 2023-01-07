@@ -127,6 +127,7 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 * Identity Pools
   * Identity pools are for authorization (access control)
   * You can use identity pools to create unique identities for users and give them access to other AWS services.
+  * Identity pools provide AWS credentials to grant your users access to other AWS services.
 
 ## Reference 
 * [AWS VPC & Subnets](https://www.youtube.com/watch?v=bGDMeD6kOz0)
