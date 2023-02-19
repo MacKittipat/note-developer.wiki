@@ -47,6 +47,8 @@
   * Example, Single Page Application.
   * Cannot store Client Secret.
   * Similar to Authorization Code Flow but Access Token is returned immediately without an extra authorization code exchange step.
+    * App redirect to Authorization server for user to login. If login success then return token back to App in the URL
+    * Since the implicit flow returns tokens directly in browser URLs, it is no longer recommended as a best practice.
   * https://www.oauth.com/oauth2-servers/single-page-apps/#implicit
 
 * Resource Owner Password Flow (Legacy)
