@@ -17,3 +17,4 @@
   * Publish/Subscribe (Fanout)
 
 ## EventBridge
+  * Message Bus (Similar to Topic)
