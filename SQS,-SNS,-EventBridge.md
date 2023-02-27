@@ -1,6 +1,6 @@
 ## SQS
   * Queue
-  * Poll Mechanism 
+  * Poll Mechanism, Consumers poll messages from SQS
   * Queue type
     * Standard queues
       * Unlimited Throughput, support a nearly unlimited number of API calls per second, per API action
@@ -13,7 +13,7 @@
 
 ## SNS 
   * Topic 
-  * Push Mechanism
+  * Push Mechanism, SNS pushes messages to consumers
   * Publish/Subscribe (Fanout)
 
 ## EventBridge
