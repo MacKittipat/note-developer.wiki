@@ -12,5 +12,7 @@
       * First-In-First-Out Delivery
 
 ## SNS 
+  * Topic 
+  * Publish/Subscribe (Fanout)
 
 ## EventBridge
