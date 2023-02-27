@@ -25,7 +25,7 @@
 
 ### AWS 
 * [AWS](https://github.com/MacKittipat/note-developer/wiki/AWS)
-* [SQS, SNS, EventBridge]()
+* [SQS, SNS, EventBridge](https://github.com/MacKittipat/note-developer/wiki/SQS,-SNS,-EventBridge)
 
 ### APIs 
 * [REST vs SOAP](https://github.com/MacKittipat/note-developer/wiki/Rest-vs-SOAP)
