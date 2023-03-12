@@ -17,6 +17,7 @@
 ### Reserved concurrency and provisioned concurrency
 * Reserved concurrency to reserve a portion of your account's concurrency for a function. This is useful if you don't want other functions taking up all the available unreserved concurrency.
 * Provisioned concurrency to pre-initialize a number of environment instances for a function. This is useful for reducing cold start latencies.
+  * Provisioned concurrency comes at a cost. You are billed for provisioned concurrency
 
 ### References
 * https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
