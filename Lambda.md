@@ -3,14 +3,20 @@
 * Compute service that lets you run code without provisioning or managing servers.
 
 ### Scaling and Throughput
+
 * **Concurrency** of a system is the ability to process more than one task simultaneously
   * Number of in-flight requests your AWS Lambda function is handling at the same time
   * For each concurrent request, Lambda provisions a separate instance of your execution environment
   * By default, Lambda provides your account with a total concurrency limit of 1,000 across all functions in a region
   * The burst concurrency quota provides an initial burst of traffic, between 500 and 3000 per minute, depending on the Region
+
 * **Throughput** is transactions/requests
   *  If a function takes 1 second to run, and 10 invocations happen concurrently, Lambda creates 10 execution environments. In this case, Lambda processes 10 requests per second.
   * If the function duration is halved to 500 ms, the Lambda concurrency remains 10. However, transactions per second are now 20.
+
+### Reserved concurrency and provisioned concurrency
+* Reserved concurrency to reserve a portion of your account's concurrency for a function. This is useful if you don't want other functions taking up all the available unreserved concurrency.
+* Provisioned concurrency to pre-initialize a number of environment instances for a function. This is useful for reducing cold start latencies.
 
 ### References
 * https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
