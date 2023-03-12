@@ -19,6 +19,9 @@
 * Provisioned concurrency to pre-initialize a number of environment instances for a function. This is useful for reducing cold start latencies.
   * Provisioned concurrency comes at a cost. You are billed for provisioned concurrency
 
+### Cold start
+* A Lambda cold start occurs when a new function instance must be created and initialized. The cold start refers to the delay between invocation and runtime created by the initialization process.
+
 ### References
 * https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
 * https://aws.amazon.com/blogs/compute/understanding-aws-lambda-scaling-and-throughput/
