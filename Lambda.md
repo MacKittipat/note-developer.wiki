@@ -21,7 +21,17 @@
 
 ### Cold start
 * A Lambda cold start occurs when a new function instance must be created and initialized. The cold start refers to the delay between invocation and runtime created by the initialization process.
+* Cold start duration is #1 and #2
+  1. Download our code 
+  2. Start new execution environment
+  3. Execute initialization code
+  4. Execute handler code
+* Reduce cold start 
+  * Provisioned concurrency 
+  * Lambda SnapStart (For Java)
+
 
 ### References
 * https://docs.aws.amazon.com/lambda/latest/dg/welcome.html
 * https://aws.amazon.com/blogs/compute/understanding-aws-lambda-scaling-and-throughput/
+* https://docs.aws.amazon.com/lambda/latest/operatorguide/execution-environments.html
