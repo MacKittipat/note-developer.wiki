@@ -32,6 +32,8 @@
 * Reduce cold start 
   * Provisioned concurrency 
   * Lambda SnapStart (For Java)
+  * Keep Lambda function warm by setup ping scheduler
+  * Choose the right language
 
 
 ### References
