@@ -26,5 +26,8 @@
 * Short polling : Amazon SQS sends the response right away, even if the query found no messages.
 * Long polling : Amazon SQS sends a response after it collects at least one available message, up to the maximum number of messages specified in the request. Amazon SQS sends an empty response only if the polling wait time expires.
 
+### Dead Letter Queue
+* Prevent message lost in case of failure
+
 ### References
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-basic-architecture.html
