@@ -16,5 +16,10 @@
   * Exactly-Once Processing, A message is delivered once and remains available until a consumer processes and deletes it
   * First-In-First-Out Delivery: The order in which messages are sent and received is strictly preserved.
 
+### Short and Long polling
+* Amazon SQS provides short polling and long polling to receive messages from a queue. By default, queues use short polling
+* Short polling : Amazon SQS sends the response right away, even if the query found no messages.
+* Long polling : Amazon SQS sends a response after it collects at least one available message, up to the maximum number of messages specified in the request. Amazon SQS sends an empty response only if the polling wait time expires.
+
 ### References
 * https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-basic-architecture.html
