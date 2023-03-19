@@ -31,8 +31,10 @@
   4. Execute handler code
 * Reduce cold start 
   * Provisioned concurrency 
+    *  Request a given number of workers to be always-warm and dedicated to a specific Lambda
   * Lambda SnapStart (For Java)
   * Keep Lambda function warm by setup ping scheduler
+    * The idea is to have a CloudWatch timer that fires every few minutes and sends N parallel requests to the target Lambda. If all those requests land at the same time, AWS has to provision at least N workers to process them
   * Choose the right language
 
 
