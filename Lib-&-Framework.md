@@ -4,6 +4,7 @@
 
 * https://vitejs.dev : JS build tools for bundling JS files and serve app on local host similar to WebPack but faster.
 * https://www.solidjs.com
+* https://qwik.builder.io
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
 
 ### Backend
