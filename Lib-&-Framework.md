@@ -2,6 +2,6 @@
 
 ### Frontend
 
-* https://vitejs.dev, JS build tools
+* https://vitejs.dev : JS build tools
 
 ### Backend
