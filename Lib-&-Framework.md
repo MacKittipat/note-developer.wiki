@@ -9,3 +9,6 @@
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
 
 ### Backend
+
+### Full-stack
+* https://sst.dev
