@@ -10,3 +10,6 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 ## Configure Kibana 
 * Enter ElasticSearch URL : http://mac-elasticsearch:9200
 * Enter Verification code from the terminal
+
+## ElasticSearch Doc
+* https://github.com/MacKittipat/note-elasticsearch/wiki/1.-Getting-started
