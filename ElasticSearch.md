@@ -6,3 +6,6 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 
 * `xpack.security.enabled=false` will allow client to access `http://localhost:9200` without asking for username and password
 * `xpack.security.http.ssl.enabled=false` will disable TSL and allow us to use HTTP instead of HTTPS
+
+## Configure Kibana 
+* Enter ElasticSearch URL : http://mac-elasticsearch:9200
