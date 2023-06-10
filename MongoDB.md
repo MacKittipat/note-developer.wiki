@@ -5,3 +5,4 @@
 
 ### Characteristic
 * Schemaless
+* BSON support all JSON type and Date, Number, ObjectID, etc
