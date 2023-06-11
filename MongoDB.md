@@ -7,5 +7,14 @@
 * Schemaless
 * BSON support all JSON type and Date, Number, ObjectID, etc
 
+### Data Modelling
+* Way to model relationship
+  * Embedding 
+  * Referencing
+* Relationship
+  * 1:1
+  * 1:M
+  * M:M
+
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
