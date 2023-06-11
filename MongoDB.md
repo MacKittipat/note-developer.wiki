@@ -11,6 +11,7 @@
 * Data that is accessed together should be stored together.
 * Way to model relationship
   * Embedding 
+    * Usually use with 1:M and M:M
   * Referencing
 * Relationship
   * 1:1
