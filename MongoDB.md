@@ -7,7 +7,8 @@
 * Schemaless
 * BSON support all JSON type and Date, Number, ObjectID, etc
 
-### Data Modelling
+### Data Modelling : 
+* Data that is accessed together should be stored together.
 * Way to model relationship
   * Embedding 
   * Referencing
