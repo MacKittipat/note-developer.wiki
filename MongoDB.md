@@ -6,3 +6,6 @@
 ### Characteristic
 * Schemaless
 * BSON support all JSON type and Date, Number, ObjectID, etc
+
+### Cheatsheet
+* https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
