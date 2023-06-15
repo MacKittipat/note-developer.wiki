@@ -18,5 +18,13 @@
   * 1:M
   * M:M
 
+### Scripts
+
+```
+show dbs # list all db
+show [COLLECTION_NAME] # list all collection in db
+
+```
+
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
