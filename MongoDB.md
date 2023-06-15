@@ -46,6 +46,12 @@ db.listingsAndReviews.findOne({property_type: "Apartment"})
 db.listingsAndReviews.find() 
 db.listingsAndReviews.find({property_type: "Apartment"})
 
+# Count 
+db.listingsAndReviews.count()
+db.listingsAndReviews.count({property_type: "Apartment"})
+
+# Finds the distinct values for a specified field
+db.listingsAndReviews.distinct("property_type")
 ```
 
 ### Cheatsheet
