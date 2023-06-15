@@ -25,7 +25,7 @@ docker run -d -p 27017:27017 --name mac-mongo mongo:latest
 
 ### Scripts
 
-```
+```js
 # list all db.
 show dbs  
 
