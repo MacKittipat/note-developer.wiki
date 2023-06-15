@@ -55,6 +55,10 @@ db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$ne 
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$in : [4, 5]}}) // In 
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin : [4, 5]}}) // Not in
 
+// Logical 
+db.listingsAndReviews.find({property_type: "Apartment", $and: [ {bedrooms: 3}, {beds: 4} ]})
+db.listingsAndReviews.find({property_type: "Apartment", $or: [ {bedrooms: 3}, {beds: 4} ]})
+
 // Count 
 db.listingsAndReviews.countDocuments()
 db.listingsAndReviews.countDocuments({property_type: "Apartment"})
