@@ -26,8 +26,25 @@ docker run -d -p 27017:27017 --name mac-mongo mongo:latest
 ### Scripts
 
 ```
-show dbs # list all db
-show [COLLECTION_NAME] # list all collection in db
+# list all db.
+show dbs  
+
+# list all collection in db
+show collections 
+
+# The command creates a new database if it doesn’t exist
+use [DB_NAME] 
+
+# Create collection
+db.createCollection("[COLLECTION_NAME]") 
+
+# Find one 
+db.listingsAndReviews.findOne() 
+db.listingsAndReviews.findOne({property_type: "Apartment"})
+
+# Find
+db.listingsAndReviews.find() 
+db.listingsAndReviews.find({property_type: "Apartment"})
 
 ```
 
