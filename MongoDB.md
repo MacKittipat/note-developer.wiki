@@ -45,10 +45,19 @@ db.listingsAndReviews.findOne({property_type: "Apartment"})
 # Find
 db.listingsAndReviews.find() 
 db.listingsAndReviews.find({property_type: "Apartment"})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$gt : 4}})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$gte : 4}})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$lt : 4}})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$lte : 4}})
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$eq : 4}}) # Equal
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$ne : 4}}) # Not equal
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$in : [4, 5]}}) # In 
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin : [4, 5]}}) # Not in
 
 # Count 
-db.listingsAndReviews.count()
-db.listingsAndReviews.count({property_type: "Apartment"})
+db.listingsAndReviews.countDocuments()
+db.listingsAndReviews.countDocuments({property_type: "Apartment"})
 
 # Finds the distinct values for a specified field
 db.listingsAndReviews.distinct("property_type")
