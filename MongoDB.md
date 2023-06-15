@@ -18,6 +18,11 @@
   * 1:M
   * M:M
 
+### Run in Docker 
+```
+docker run -d -p 27017:27017 --name mac-mongo mongo:latest
+```
+
 ### Scripts
 
 ```
