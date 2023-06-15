@@ -26,23 +26,23 @@ docker run -d -p 27017:27017 --name mac-mongo mongo:latest
 ### Scripts
 
 ```js
-# list all db.
+// list all db.
 show dbs  
 
-# list all collection in db
+// list all collection in db
 show collections 
 
-# The command creates a new database if it doesn’t exist
+// The command creates a new database if it doesn’t exist
 use [DB_NAME] 
 
-# Create collection
+// Create collection
 db.createCollection("[COLLECTION_NAME]") 
 
-# Find one 
+// Find one 
 db.listingsAndReviews.findOne() 
 db.listingsAndReviews.findOne({property_type: "Apartment"})
 
-# Find
+// Find
 db.listingsAndReviews.find() 
 db.listingsAndReviews.find({property_type: "Apartment"})
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5})
@@ -50,16 +50,16 @@ db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$gt 
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$gte : 4}})
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$lt : 4}})
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$lte : 4}})
-db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$eq : 4}}) # Equal
-db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$ne : 4}}) # Not equal
-db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$in : [4, 5]}}) # In 
-db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin : [4, 5]}}) # Not in
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$eq : 4}}) // Equal
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$ne : 4}}) // Not equal
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$in : [4, 5]}}) // In 
+db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin : [4, 5]}}) // Not in
 
-# Count 
+// Count 
 db.listingsAndReviews.countDocuments()
 db.listingsAndReviews.countDocuments({property_type: "Apartment"})
 
-# Finds the distinct values for a specified field
+// Finds the distinct values for a specified field
 db.listingsAndReviews.distinct("property_type")
 ```
 
