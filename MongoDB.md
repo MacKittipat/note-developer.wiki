@@ -39,6 +39,8 @@ db.collection.aggregate([
 * Stage : An aggregation operation performed on the data
   * $match
   * $group
+  * $sort
+  * $limit
 * Aggregation Pipeline : A series of stages completed on the data in order
 
 ### Run in Docker 
