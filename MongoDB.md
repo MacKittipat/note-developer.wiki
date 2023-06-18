@@ -20,9 +20,26 @@
 
 ### Aggregation 
 
-* Aggregation : An analysis and summary of data
+**Structure**
+```js
+db.collection.aggregate([
+    {
+        $stage1: {
+            { expression1 },
+            { expression2 }...
+        },
+        $stage2: {
+            { expression1 }...
+        }
+    }
+])
+```
+
+* Aggregation : Collection and summary of data
 * Stage : An aggregation operation performed on the data
-* Aggregation Pipeline : A series of stages completed one at the time in order
+  * $match
+  * $group
+* Aggregation Pipeline : A series of stages completed on the data in order
 
 ### Run in Docker 
 ```
@@ -85,6 +102,16 @@ db.listingsAndReviews.find().sort({price: -1}).limit(3)
 db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1}) // Include specific fields
 db.listingsAndReviews.findOne({}, {reviews: 0}) // Exclude specific field
 db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1, _id: 0}) // Exclude _id field. 
+
+// Aggregate
+db.listingsAndReviews.aggregate([
+  {
+    $match : { property_type : "Hotel"}
+  },
+  {
+    $group: { _id: "$room_type", totalRoolTypes: { $count: {} } }
+  }
+])
 ```
 
 ### Cheatsheet
