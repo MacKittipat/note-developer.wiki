@@ -55,6 +55,9 @@ db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$ne 
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$in : [4, 5]}}) // In 
 db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin : [4, 5]}}) // Not in
 
+// Find sub document
+db.listingsAndReviews.find({"address.country": "Portugal"})
+
 // Logical 
 db.listingsAndReviews.find({property_type: "Apartment", $and: [ {bedrooms: 3}, {beds: 4} ]})
 db.listingsAndReviews.find({property_type: "Apartment", $or: [ {bedrooms: 3}, {beds: 4} ]})
@@ -70,6 +73,9 @@ db.listingsAndReviews.distinct("property_type")
 db.listingsAndReviews.find().sort({price: 1}) // Ascending
 db.listingsAndReviews.find().sort({price: -1}) // Decending
 db.listingsAndReviews.find().sort({price: -1}).limit(3)
+
+// Projection : selecting only the necessary data rather than selecting whole of the data of a document
+db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1})
 ```
 
 ### Cheatsheet
