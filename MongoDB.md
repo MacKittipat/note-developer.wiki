@@ -65,6 +65,11 @@ db.listingsAndReviews.countDocuments({property_type: "Apartment"})
 
 // Finds the distinct values for a specified field
 db.listingsAndReviews.distinct("property_type")
+
+// Sort & Limit
+db.listingsAndReviews.find().sort({price: 1}) // Ascending
+db.listingsAndReviews.find().sort({price: -1}) // Decending
+db.listingsAndReviews.find().sort({price: -1}).limit(3)
 ```
 
 ### Cheatsheet
