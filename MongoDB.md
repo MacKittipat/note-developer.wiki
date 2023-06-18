@@ -18,6 +18,12 @@
   * 1:M
   * M:M
 
+### Aggregation 
+
+* Aggregation : An analysis and summary of data
+* Stage : An aggregation operation performed on the data
+* Aggregation Pipeline : A series of stages completed one at the time in order
+
 ### Run in Docker 
 ```
 docker run -d -p 27017:27017 --name mac-mongo mongo:latest
