@@ -111,7 +111,7 @@ db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedroom
 
 // Aggregate
 
-// Count each room_type of Hotel. $room_type is reference to room_type field
+// === Count each room_type of Hotel. $room_type is reference to room_type field ===
 db.listingsAndReviews.aggregate([
   {
     $match : { property_type : "Hotel"}
@@ -126,6 +126,7 @@ db.listingsAndReviews.aggregate([
   { _id: 'Private room', totalRoolTypes: 25 },
   { _id: 'Shared room', totalRoolTypes: 1 }
 ]
+// ======
 ```
 
 ### Cheatsheet
