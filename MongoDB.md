@@ -75,7 +75,10 @@ db.listingsAndReviews.find().sort({price: -1}) // Decending
 db.listingsAndReviews.find().sort({price: -1}).limit(3)
 
 // Projection : selecting only the necessary data rather than selecting whole of the data of a document
-db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1})
+// Inclusion & Exclusion cannot be together except for _id field
+db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1}) // Include specific fields
+db.listingsAndReviews.findOne({}, {reviews: 0}) // Exclude specific field
+db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1, _id: 0}) // Exclude _id field. 
 ```
 
 ### Cheatsheet
