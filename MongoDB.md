@@ -104,6 +104,8 @@ db.listingsAndReviews.findOne({}, {reviews: 0}) // Exclude specific field
 db.listingsAndReviews.findOne({}, {name:1, property_type:1, room_type:1, bedrooms: 1, beds: 1, _id: 0}) // Exclude _id field. 
 
 // Aggregate
+
+// Count each room_type of Hotel
 db.listingsAndReviews.aggregate([
   {
     $match : { property_type : "Hotel"}
