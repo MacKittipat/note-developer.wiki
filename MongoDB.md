@@ -41,6 +41,10 @@ db.collection.aggregate([
   * $group
   * $sort
   * $limit
+  * project : Select fields to return in the result. Same as projection in find(). Normally this will be use as last stage to format output.
+  * $set : Creates new fields or changes the value of existing fields, and then outputs the documents with the new fields.
+  * $count
+  * $out : Write the documents that returned by an aggregation pipeline into a collection. Must be a last stage
 * Aggregation Pipeline : A series of stages completed on the data in order
 
 ### Run in Docker 
@@ -116,6 +120,12 @@ db.listingsAndReviews.aggregate([
     $group: { _id: "$room_type", totalRoolTypes: { $count: {} } }
   }
 ])
+
+// return
+[
+  { _id: 'Private room', totalRoolTypes: 25 },
+  { _id: 'Shared room', totalRoolTypes: 1 }
+]
 ```
 
 ### Cheatsheet
