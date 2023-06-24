@@ -129,5 +129,10 @@ db.listingsAndReviews.aggregate([
 // ======
 ```
 
+## Index 
+* Single field indexes
+* Compound indexes : For multiple fields.
+* Multikey indexes : For Array field
+
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
