@@ -129,7 +129,7 @@ db.listingsAndReviews.aggregate([
 // ======
 ```
 
-## Index 
+### Index 
 * Single field indexes
 * Compound indexes : For multiple fields.
 * Multikey indexes : For Array field
