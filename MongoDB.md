@@ -167,7 +167,7 @@ db.listingsAndReviews.find({"address.country": "Portugal", accommodates: 2}, {re
 db.listingsAndReviews.find({accommodates: 2, "address.country": "Portugal"}, {reviews:0})
 
 ```
-### Hide/Unhide Index
+### Hide/Delete Index
 * By hiding an index from the planner, users can evaluate the potential impact of dropping an index without actually dropping the index. If the impact is negative, the user can unhide the index instead of having to recreate a dropped index.
 
 ```js 
