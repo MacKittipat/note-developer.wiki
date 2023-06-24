@@ -52,7 +52,7 @@ db.collection.aggregate([
 docker run -d -p 27017:27017 --name mac-mongo mongo:latest
 ```
 
-### Scripts
+### Query Scripts
 
 ```js
 // list all db.
@@ -132,7 +132,26 @@ db.listingsAndReviews.aggregate([
 ### Index 
 * Single field indexes
 * Compound indexes : For multiple fields.
+  * Can be Multikey indexes if one of the key is Array. 
 * Multikey indexes : For Array field
+
+### Explain 
+Use `explain()` : Check if an index is being used on a query
+
+* The `IXSCAN` stage indicates the query is using an index and what index is being selected.
+* The `COLLSCAN` stage indicates a collection scan is perform, not using any indexes.
+* The `FETCH` stage indicates documents are being read from the collection.
+* The `SORT` stage indicates documents are being sorted in memory.
+
+
+### Index Script
+```js
+// List all indexes
+db.listingsAndReviews.getIndexes()
+
+// Explain query 
+db.listingsAndReviews.explain().find({property_type: "Apartment"})
+```
 
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
