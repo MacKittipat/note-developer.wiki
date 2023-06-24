@@ -133,6 +133,7 @@ db.listingsAndReviews.aggregate([
 * Single field indexes
 * Compound indexes : For multiple fields.
   * Can be Multikey indexes if one of the field is Array. 
+  * The order of the fields matters when creating the index and the sort order. It is recommended to list the fields in the following order: Equality, Sort, and Range.
 * Multikey indexes : For Array field
   * Can have 1 Array field per index
 
