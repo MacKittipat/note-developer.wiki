@@ -145,7 +145,6 @@ Use `explain()` : Check if an index is being used on a query
 * The `FETCH` stage indicates documents are being read from the collection.
 * The `SORT` stage indicates documents are being sorted in memory.
 
-
 ### Index Script
 ```js
 // List all indexes
@@ -167,6 +166,14 @@ db.listingsAndReviews.find({"address.country": "Portugal"}, {reviews:0})
 db.listingsAndReviews.find({"address.country": "Portugal", accommodates: 2}, {reviews:0})
 db.listingsAndReviews.find({accommodates: 2, "address.country": "Portugal"}, {reviews:0})
 
+```
+### Hide/Unhide Index
+* By hiding an index from the planner, users can evaluate the potential impact of dropping an index without actually dropping the index. If the impact is negative, the user can unhide the index instead of having to recreate a dropped index.
+
+```js 
+db.listingsAndReviews.hideIndex('{INDEX_NAME}')
+db.listingsAndReviews.unhideIndex('{INDEX_NAME}')
+db.listingsAndReviews.dropIndex('{INDEX_NAME}')
 ```
 
 ### Cheatsheet
