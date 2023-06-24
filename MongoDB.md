@@ -132,8 +132,9 @@ db.listingsAndReviews.aggregate([
 ### Index 
 * Single field indexes
 * Compound indexes : For multiple fields.
-  * Can be Multikey indexes if one of the key is Array. 
+  * Can be Multikey indexes if one of the field is Array. 
 * Multikey indexes : For Array field
+  * Can have 1 Array field per index
 
 ### Explain 
 Use `explain()` : Check if an index is being used on a query
@@ -151,6 +152,20 @@ db.listingsAndReviews.getIndexes()
 
 // Explain query 
 db.listingsAndReviews.explain().find({property_type: "Apartment"})
+
+// Create Single field indexes. Sort by property_type ascending
+db.listingsAndReviews.createIndex({property_type: 1})
+
+// Create Compound indexes. "address.country" will be prefix index
+db.listingsAndReviews.createIndex({"address.country": 1, accommodates: 1})
+
+// Query with address.country will use Compound indexes because address.country is prefix of the index
+db.listingsAndReviews.find({"address.country": "Portugal"}, {reviews:0})
+
+// Use Compound indexes
+db.listingsAndReviews.find({"address.country": "Portugal", accommodates: 2}, {reviews:0})
+db.listingsAndReviews.find({accommodates: 2, "address.country": "Portugal"}, {reviews:0})
+
 ```
 
 ### Cheatsheet
