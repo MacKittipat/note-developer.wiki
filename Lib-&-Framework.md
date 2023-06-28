@@ -15,3 +15,6 @@
 
 ### Container 
 * https://podman.io/features
+
+### AI
+* https://codeium.com/
