@@ -192,6 +192,13 @@ db.listingsAndReviews.unhideIndex('{INDEX_NAME}')
 db.listingsAndReviews.dropIndex('{INDEX_NAME}')
 ```
 
+### Transaction 
+* ACID
+* Atomic : All operation will either succeed or fail together
+* Consitency : All change made by operation are consistent with database constraints
+* Isolation : Multiple transaction can happen at the same time without affect outcome of the other transaction
+* Durability : All change that are made by operation in a transaction will persist, no matter what
+
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
 
