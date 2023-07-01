@@ -145,6 +145,58 @@ db.listingsAndReviews.aggregate([
 // ======
 ```
 
+### Insert Scripts
+```js 
+db.listingsAndReviews.insertOne({...})
+db.listingsAndReviews.insertMany([{...}, {...}, ...])
+```
+
+### Update Scripts
+```js 
+
+// Replace whole document
+db.books.replaceOne(
+  {
+    _id: ObjectId("6282afeb441a74a98dbbec4e"),
+  },
+  {
+    title: "Data Science Fundamentals for Python and MongoDB",
+    isbn: "1484235967",
+    publishedDate: new Date("2018-5-10"),
+    thumbnailUrl:
+      "https://m.media-amazon.com/images/I/71opmUBc2wL._AC_UY218_.jpg",
+    authors: ["David Paper"],
+    categories: ["Data Science"],
+  }
+)
+
+// The $set operator replaces the value of a field with the specified value, as shown in the following code:
+db.podcasts.updateOne(
+  {
+    _id: ObjectId("5e8f8f8f8f8f8f8f8f8f8f8"),
+  },
+
+  {
+    $set: {
+      subscribers: 98562,
+    },
+  }
+)
+
+// The $push operator adds a new value to the hosts array field. Here's an example:
+db.podcasts.updateOne(
+  { _id: ObjectId("5e8f8f8f8f8f8f8f8f8f8f8") },
+  { $push: { hosts: "Nic Raboy" } }
+)
+
+// Similar to db.podcasts.updateOne() but will return updated document to avoid 2 round trips to server (updateOne() and findOne())
+db.podcasts.findAndModify({
+  query: { _id: ObjectId("6261a92dfee1ff300dc80bf1") },
+  update: { $inc: { subscribers: 1 } },
+  new: true,
+})
+```
+
 ### Index 
 * Single field indexes
 * Compound indexes : For multiple fields.
