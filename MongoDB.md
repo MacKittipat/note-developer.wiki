@@ -189,12 +189,24 @@ db.podcasts.updateOne(
   { $push: { hosts: "Nic Raboy" } }
 )
 
+// Update multiple document
+db.books.updateMany(
+  { publishedDate: { $lt: new Date("2019-01-01") } },
+  { $set: { status: "LEGACY" } }
+)
+
 // Similar to db.podcasts.updateOne() but will return updated document to avoid 2 round trips to server (updateOne() and findOne())
 db.podcasts.findAndModify({
   query: { _id: ObjectId("6261a92dfee1ff300dc80bf1") },
   update: { $inc: { subscribers: 1 } },
   new: true,
 })
+```
+
+### Delete Scripts
+```js 
+db.podcasts.deleteOne({ _id: Objectid("6282c9862acb966e76bbf20a") })
+db.podcasts.deleteMany({category: “crime”})
 ```
 
 ### Index 
