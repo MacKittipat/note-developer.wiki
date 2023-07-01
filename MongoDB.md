@@ -200,6 +200,7 @@ db.listingsAndReviews.dropIndex('{INDEX_NAME}')
   * Durability : All change that are made by operation in a transaction will persist, no matter what. Guarantees that data is never lost, even in the event of a power or hardware failure.
 * All single document operation such as update one document are atomic
 * Multi document operation such as update 2 document are not atomic
+* Transaction has 1 mins transaction runtime. Each transaction cannot take over 1 mins. 
 
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
