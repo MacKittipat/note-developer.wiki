@@ -87,6 +87,9 @@ db.listingsAndReviews.find({property_type: "Apartment", bedrooms: 5, beds: {$nin
 // Find sub document
 db.listingsAndReviews.find({"address.country": "Portugal"})
 
+// Find array : Find all documents that has reviewer name Bart
+db.listingsAndReviews.find({"reviews.reviewer_name": "Bart"})
+
 // Logical 
 db.listingsAndReviews.find({property_type: "Apartment", $and: [ {bedrooms: 3}, {beds: 4} ]})
 db.listingsAndReviews.find({property_type: "Apartment", $or: [ {bedrooms: 3}, {beds: 4} ]})
