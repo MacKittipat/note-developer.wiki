@@ -194,10 +194,12 @@ db.listingsAndReviews.dropIndex('{INDEX_NAME}')
 
 ### Transaction 
 * ACID
-* Atomic : All operation will either succeed or fail together
-* Consitency : All change made by operation are consistent with database constraints
-* Isolation : Multiple transaction can happen at the same time without affect outcome of the other transaction
-* Durability : All change that are made by operation in a transaction will persist, no matter what. Guarantees that data is never lost, even in the event of a power or hardware failure.
+  * Atomic : All operation will either succeed or fail together
+  * Consitency : All change made by operation are consistent with database constraints
+  * Isolation : Multiple transaction can happen at the same time without affect outcome of the other transaction
+  * Durability : All change that are made by operation in a transaction will persist, no matter what. Guarantees that data is never lost, even in the event of a power or hardware failure.
+* All single document operation such as update one document are atomic
+* Multi document operation such as update 2 document are not atomic
 
 ### Cheatsheet
 * https://www.mongodb.com/developer/products/mongodb/cheat-sheet/
