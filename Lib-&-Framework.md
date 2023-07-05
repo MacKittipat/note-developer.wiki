@@ -32,3 +32,6 @@
 
 ### AI
 * https://codeium.com/
+
+### Auth
+* https://supertokens.com/
