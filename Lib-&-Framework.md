@@ -7,6 +7,7 @@
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
 * https://remix.run/
 * https://astro.build/
+* https://redwoodjs.com/
 
 ### Backend
 
