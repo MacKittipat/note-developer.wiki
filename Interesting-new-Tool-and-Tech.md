@@ -10,13 +10,8 @@
   * Service Mesh tools, A service mesh is a dedicated infrastructure layer that you can add to your applications. It allows you to transparently add capabilities like observability, traffic management, and security, without adding them to your own code.
   * Istio is an open source service mesh that layers transparently onto existing distributed applications
 
-#### Test 
-* https://wiremock.org
-* https://testcontainers.com/
-
-#### Auth
+### Auth
 * https://supertokens.com/
 
-#### Other 
-
+### Other 
 * https://roadmap.sh/
