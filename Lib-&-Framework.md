@@ -6,7 +6,7 @@
 * https://lit.dev/
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
 * https://remix.run/
-* https://astro.new/latest/
+* https://astro.build/
 
 ### Backend
 
