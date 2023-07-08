@@ -37,3 +37,4 @@
 
 ### Auth
 * https://supertokens.com/
+* https://lucia-auth.com/
