@@ -32,9 +32,6 @@
 * https://bun.sh/
 * https://deno.land/
 
-### AI
-* https://codeium.com/
-
 ### Auth
 * https://supertokens.com/
 * https://lucia-auth.com/
