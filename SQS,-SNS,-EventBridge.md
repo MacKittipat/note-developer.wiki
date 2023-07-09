@@ -15,6 +15,10 @@
   * Topic 
   * Push Mechanism, SNS pushes messages to consumers
   * Publish/Subscribe (Fanout)
+  * High Throughput
+  * Allow filter by messages attributes and are limited to just 10 attributes per message
 
 ## EventBridge
   * Message Bus (Similar to Topic)
+  * Allow filter by messages body 
+  * Ability to replay events from the archive but does not guarantee the order of events when replaying them to a given target
