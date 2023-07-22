@@ -1,6 +1,9 @@
 ## What is ElasticSearch
 
-Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
+* Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
+* Elasticsearch is a distributed document store. 
+* When a document is stored, it is indexed and fully searchable in near real-time within 1 second. Elasticsearch uses a data structure called an inverted index that supports very fast full-text searches
+* An inverted index lists every unique word that appears in any document and identifies all of the documents each word occurs in.
 
 ## Run ElasticSearch and Kibana
 
