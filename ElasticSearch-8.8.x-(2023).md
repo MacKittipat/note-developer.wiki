@@ -1,4 +1,4 @@
-### Setup ElasticSearch and Kibana
+## Setup ElasticSearch and Kibana
 
 #### 1. Run in Docker
 ```
