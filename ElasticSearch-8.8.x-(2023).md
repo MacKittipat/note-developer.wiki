@@ -2,7 +2,7 @@
 
 Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
 
-## Setup ElasticSearch and Kibana
+## Run ElasticSearch and Kibana
 
 #### 1. Run in Docker
 ```
