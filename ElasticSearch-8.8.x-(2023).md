@@ -1,3 +1,7 @@
+## What is ElasticSearch
+
+Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
+
 ## Setup ElasticSearch and Kibana
 
 #### 1. Run in Docker
@@ -15,3 +19,5 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 #### 3. Configure Kibana
 * Enter ElasticSearch URL : http://mac-elasticsearch:9200
 * Enter Verification code from the terminal
+
+
