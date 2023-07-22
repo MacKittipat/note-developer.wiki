@@ -35,7 +35,13 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
     * `jump` and `leap` are synonyms and can be indexed as a single word: `jump`.
 
 ### Analyzer
-* 
+* Consist of `character filters`, `tokenizers`, and `token filters`
+* Character filters : receives the original text as a stream of characters and can transform the stream by adding, removing, or changing characters. 
+  * For instance, strip HTML elements like `<b>` from the stream.
+* Tokenizer : receives a stream of characters, breaks it up into individual tokens (usually individual words), and outputs a stream of tokens
+  * For instance, a `whitespace` tokenizer breaks text into tokens whenever it sees any whitespace. It would convert the text `"Quick brown fox!"` into the terms `[Quick, brown, fox!]`.
+* Token filter : receives the token stream and may add, remove, or change tokens. 
+  * For example, a `lowercase` token filter converts all tokens to lowercase
 
 ## References
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
