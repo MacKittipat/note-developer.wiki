@@ -46,7 +46,7 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 ## Field Data Type
 * Text 
   * Text fields are analyzed, that is they are passed through an [analyzer to convert the string into a list of individual terms before being indexed
-  * Best suited for `unstructured but human-readable content`
+  * Best suited for `unstructured but human-readable content` such as such as the body of an email or the description of a product
 * Keyword
   * Often used in sorting, aggregations, and term-level queries
   * Best suited for `structured content` such as IDs, email addresses, hostnames, status codes, zip codes, or tags.
