@@ -23,4 +23,19 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Enter ElasticSearch URL : http://mac-elasticsearch:9200
 * Enter Verification code from the terminal
 
+## Text Analysis
 
+### Overview
+* Tokenizer 
+  * Breaking a text down into smaller chunks, called tokens. In most cases, these tokens are individual words.
+* Normallization
+  * Example
+    * `Quick` can be lowercased: `quick`.
+    * `foxes` can be stemmed, or reduced to its root word: `fox`.
+    * `jump` and `leap` are synonyms and can be indexed as a single word: `jump`.
+
+### Analyzer
+* 
+
+## References
+* https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
