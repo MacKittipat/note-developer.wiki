@@ -43,5 +43,12 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Token filter : receives the token stream and may add, remove, or change tokens. 
   * For example, a `lowercase` token filter converts all tokens to lowercase
 
+## Query
+
+### Full text queries
+* Enable you to search analyzed text fields
+### Term-level Query
+* Term-level queries do not analyze search terms. Instead, term-level queries match the exact terms stored in a field.
+
 ## References
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
