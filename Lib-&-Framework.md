@@ -4,7 +4,6 @@
 * https://www.solidjs.com
 * https://qwik.builder.io
 * https://lit.dev/
-* https://pnpm.io : Alternative to NPM but more efficient and save disk space
 * https://remix.run/
 * https://astro.build/
 * https://redwoodjs.com/
@@ -38,3 +37,6 @@
 ### Auth
 * https://supertokens.com/
 * https://lucia-auth.com/
+
+### Package Management
+* https://pnpm.io : Alternative to NPM but more efficient and save disk space
