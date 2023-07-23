@@ -21,6 +21,7 @@
 
 ### Web Framework
 * https://refine.dev/
+* https://fresh.deno.dev/ : Deno Web framework
 
 ### Test 
 * https://wiremock.org
