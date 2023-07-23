@@ -7,7 +7,6 @@
 * https://remix.run/
 * https://astro.build/
 * https://redwoodjs.com/
-* https://qwik.builder.io/
 
 ### Backend
 
