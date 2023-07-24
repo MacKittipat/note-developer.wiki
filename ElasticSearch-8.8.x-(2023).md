@@ -44,8 +44,9 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 
 ### Overview
 * Tokenizer 
-  * Breaking a text down into smaller chunks, called tokens. In most cases, these tokens are individual words.
+  * Breaking a text down into smaller chunks, called `tokens`. In most cases, these tokens are individual words.
 * Normallization
+  * Normalize tokens into a standard format
   * Example
     * `Quick` can be lowercased: `quick`.
     * `foxes` can be stemmed, or reduced to its root word: `fox`.
