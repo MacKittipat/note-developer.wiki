@@ -64,6 +64,13 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
   * Receives the token stream and may add, remove, or change tokens. 
   * For example, a `lowercase` token filter converts all tokens to lowercase
 
+### Index and Search Analysis
+* Text analysis occurs at two times
+  * Index time 
+    * When a document is indexed, any text field values are analyzed.
+  * Search time 
+    * When running a full-text search on a text field, the query string (the text the user is searching for) is analyzed.
+
 ## Field Data Type
 * Text 
   * Text fields are analyzed, that is they are passed through an analyzer to convert the string into a list of individual terms before being indexed
