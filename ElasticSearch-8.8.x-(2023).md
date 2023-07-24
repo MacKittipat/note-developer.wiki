@@ -1,15 +1,3 @@
-## What is ElasticSearch
-
-* Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
-* Elasticsearch is a distributed document store. 
-* When a document is stored, it is indexed and fully searchable in near real-time within 1 second. Elasticsearch uses a data structure called an **inverted index** that supports very fast full-text searches
-* An **inverted index** lists every unique word that appears in any document and identifies all of the documents each word occurs in.
-  * There will be an inverted index for each full-text field per index. So if you have an index containing documents that contain five full-text fields, you will have five inverted indices.
-
-## Architecture 
-* ElasticSearch is distributed. 
-* A node is a server (either physical or virtual) 
-* A cluster is a collection of nodes
 
 ## Run ElasticSearch and Kibana
 
@@ -28,6 +16,19 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 #### 3. Configure Kibana
 * Enter ElasticSearch URL : http://mac-elasticsearch:9200
 * Enter Verification code from the terminal
+
+## What is ElasticSearch
+
+* Elasticsearch is a distributed, free and open search and analytics engine for all types of data, including textual, numerical, geospatial, structured, and unstructured
+* Elasticsearch is a distributed document store. 
+* When a document is stored, it is indexed and fully searchable in near real-time within 1 second. Elasticsearch uses a data structure called an **inverted index** that supports very fast full-text searches
+* An **inverted index** lists every unique word that appears in any document and identifies all of the documents each word occurs in.
+  * There will be an inverted index for each full-text field per index. So if you have an index containing documents that contain five full-text fields, you will have five inverted indices.
+
+## Architecture 
+* ElasticSearch is distributed. 
+* A node is a server (either physical or virtual) 
+* A cluster is a collection of nodes
 
 ## Mapping 
 * Mapping is the process of defining how a document, and the fields it contains, are stored and indexed.
