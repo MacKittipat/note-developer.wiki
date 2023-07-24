@@ -4,6 +4,7 @@
 * Elasticsearch is a distributed document store. 
 * When a document is stored, it is indexed and fully searchable in near real-time within 1 second. Elasticsearch uses a data structure called an **inverted index** that supports very fast full-text searches
 * An **inverted index** lists every unique word that appears in any document and identifies all of the documents each word occurs in.
+  * There will be an inverted index for each full-text field per index. So if you have an index containing documents that contain five full-text fields, you will have five inverted indices.
 
 ## Run ElasticSearch and Kibana
 
@@ -61,3 +62,4 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 
 ## References
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
+* https://codingexplained.com/coding/elasticsearch/understanding-the-inverted-index-in-elasticsearch
