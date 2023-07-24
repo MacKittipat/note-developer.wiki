@@ -29,6 +29,14 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Enter ElasticSearch URL : http://mac-elasticsearch:9200
 * Enter Verification code from the terminal
 
+## Mapping 
+* Mapping is the process of defining how a document, and the fields it contains, are stored and indexed.
+* Type of mapping 
+  * Dynamic mapping
+    * Index the document without defining the mappings.
+  * Explicit mapping 
+    * Mapping is defined before the document is indexed
+
 ## Text Analysis
 
 ### Overview
