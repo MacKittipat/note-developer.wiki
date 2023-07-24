@@ -6,6 +6,11 @@
 * An **inverted index** lists every unique word that appears in any document and identifies all of the documents each word occurs in.
   * There will be an inverted index for each full-text field per index. So if you have an index containing documents that contain five full-text fields, you will have five inverted indices.
 
+## Architecture 
+* ElasticSearch is distributed. 
+* A node is a server (either physical or virtual) 
+* A cluster is a collection of nodes
+
 ## Run ElasticSearch and Kibana
 
 #### 1. Run in Docker
@@ -62,4 +67,5 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 
 ## References
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
+* https://codingexplained.com/coding/elasticsearch/introduction-elasticsearch-architecture
 * https://codingexplained.com/coding/elasticsearch/understanding-the-inverted-index-in-elasticsearch
