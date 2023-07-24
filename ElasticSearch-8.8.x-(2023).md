@@ -83,6 +83,7 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Term-level queries do not analyze search terms. Instead, term-level queries match the exact terms stored in a field.
 
 ## References
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-index-search-time.html
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
 * https://codingexplained.com/coding/elasticsearch/introduction-elasticsearch-architecture
 * https://codingexplained.com/coding/elasticsearch/understanding-the-inverted-index-in-elasticsearch
