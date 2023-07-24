@@ -70,6 +70,7 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
     * When a document is indexed, any text field values are analyzed.
   * Search time 
     * When running a full-text search on a text field, the query string (the text the user is searching for) is analyzed.
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-index-search-time.html
 
 ## Field Data Type
 * Text 
