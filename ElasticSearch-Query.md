@@ -34,3 +34,37 @@ PUT /kibana_sample_data_ecommerce/_mapping
 }
 
 ```
+
+## Search API
+```
+
+// Match single field
+GET /kibana_sample_data_ecommerce/_search
+{
+  "query": {
+    "match": {
+      "customer_full_name": "Eddie Underwood"
+    }
+  }
+}
+
+GET /kibana_sample_data_ecommerce/_search
+{
+  "query": {
+    "match": {
+      "products.product_name": "*navy"
+    }
+  }
+}
+
+// Match single field
+GET /_search
+{
+  "query": {
+    "multi_match" : {
+      "query":    "this is a test", 
+      "fields": [ "subject", "message" ] 
+    }
+  }
+}
+```
