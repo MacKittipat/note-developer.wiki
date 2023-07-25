@@ -87,7 +87,7 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 
 ### Full text queries
 * Enable you to search analyzed text fields
-### Term-level Query
+### Term-level quries
 * Term-level queries do not analyze search terms. Instead, term-level queries match the exact terms stored in a field.
 
 ## References
