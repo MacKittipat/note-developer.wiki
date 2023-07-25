@@ -1,7 +1,3 @@
-# APIs
-
-* Test with index, `kibana_sample_data_ecommerce`
-
 ## Index API
 ```
 // Get mapping of index
@@ -36,6 +32,8 @@ PUT /kibana_sample_data_ecommerce/_mapping
 ```
 
 ## Search API
+
+### Full text queries
 ```
 
 // Match single field
@@ -64,6 +62,19 @@ GET /_search
     "multi_match" : {
       "query":    "this is a test", 
       "fields": [ "subject", "message" ] 
+    }
+  }
+}
+```
+
+### Term-level quries
+
+```
+GET /_search
+{
+  "query": {
+    "term": {
+      "customer_gender": "MALE"
     }
   }
 }
