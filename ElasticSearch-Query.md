@@ -56,7 +56,7 @@ GET /kibana_sample_data_ecommerce/_search
 }
 
 // Match single field
-GET /_search
+GET /kibana_sample_data_ecommerce/_search
 {
   "query": {
     "multi_match" : {
@@ -70,7 +70,7 @@ GET /_search
 ### Term-level quries
 
 ```
-GET /_search
+GET /kibana_sample_data_ecommerce/_search
 {
   "query": {
     "term": {
@@ -79,12 +79,23 @@ GET /_search
   }
 }
 
-GET /_search
+GET /kibana_sample_data_ecommerce/_search
 {
   "query": {
     "wildcard": {
       "customer_full_name.keyword": "Ma*"
     }
   }
+}
+
+GET /kibana_sample_data_ecommerce/_search
+{
+  "query": {
+    "wildcard": {
+      "customer_full_name.keyword": "Ma*"
+    }
+  },
+  "from": 31,
+  "size": 10
 }
 ```
