@@ -18,7 +18,7 @@ PUT /kibana_sample_data_ecommerce/_mapping
 }
 
 // Add multi-fields to an existing field
-// We can search with `city.raw` field
+// We can search with `city` (full-text search) or `city.raw` (match search) field
 PUT /kibana_sample_data_ecommerce/_mapping
 {
   "properties": {
