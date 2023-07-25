@@ -78,4 +78,13 @@ GET /_search
     }
   }
 }
+
+GET /_search
+{
+  "query": {
+    "wildcard": {
+      "customer_full_name.keyword": "Ma*"
+    }
+  }
+}
 ```
