@@ -50,7 +50,7 @@ GET /kibana_sample_data_ecommerce/_search
 {
   "query": {
     "match": {
-      "products.product_name": "*navy"
+      "products.product_name": "navy"
     }
   }
 }
