@@ -29,6 +29,7 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * ElasticSearch is distributed. 
 * A node is a server (either physical or virtual) 
 * A cluster is a collection of nodes
+* As the index is distributed across multiple shards, a query against an index is executed in parallel across all the shards. The results from each shard are then gathered and sent back to the client
 
 ## Mapping 
 * Mapping is the process of defining how a document, and the fields it contains, are stored and indexed.
