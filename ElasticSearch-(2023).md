@@ -92,6 +92,9 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Can be used to query numbers, boolean, dates, and text
 * Can use the term on analyzed or non-analyzed fields. It just looks for the term in the inverted index.
 
+## Courses
+* https://www.youtube.com/watch?v=gS_nHTWZEJ8&list=PL_mJOmq4zsHZYAyK606y7wjQtC0aoE6Es
+
 ## References
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-index-search-time.html
 * https://codecurated.com/blog/basics-of-elasticsearch-for-developer/
