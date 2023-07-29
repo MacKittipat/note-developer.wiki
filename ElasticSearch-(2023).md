@@ -89,6 +89,8 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 * Enable you to search `analyzed text fields`
 ### Term-level quries
 * Term-level queries do not analyze search terms. Instead, term-level queries `match the exact terms` stored in a field.
+* Can be used to query numbers, boolean, dates, and text
+* Can use the term on analyzed or non-analyzed fields. It just looks for the term in the inverted index.
 
 ## References
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/analysis-index-search-time.html
