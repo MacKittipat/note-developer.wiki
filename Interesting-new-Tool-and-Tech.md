@@ -13,5 +13,8 @@
 ### AI
 * https://codeium.com/
 
+### Project Management
+* https://plane.so/, Opensource Jira
+
 ### Other 
 * https://roadmap.sh/
