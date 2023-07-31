@@ -18,3 +18,4 @@
 
 ### Other 
 * https://roadmap.sh/
+* https://pandoc.org/, File converter tools
