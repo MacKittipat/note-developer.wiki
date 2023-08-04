@@ -16,6 +16,10 @@
 ### Project Management
 * https://plane.so/, Opensource Jira
 
+### Shell 
+* https://www.nushell.sh/
+* https://starship.rs/
+
 ### Other 
 * https://roadmap.sh/
 * https://pandoc.org/, File converter tools
