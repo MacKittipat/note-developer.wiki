@@ -40,3 +40,7 @@
 
 ### Package Management
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
+
+### Version Manager
+* https://github.com/nvm-sh/nvm
+* https://sdkman.io/
