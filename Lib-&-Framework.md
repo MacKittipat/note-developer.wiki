@@ -46,3 +46,6 @@
 * https://github.com/nvm-sh/nvm
 * https://github.com/coreybutler/nvm-windows
 * https://sdkman.io/
+
+### MonoRepo
+* https://nx.dev/
