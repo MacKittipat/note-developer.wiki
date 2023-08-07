@@ -8,6 +8,7 @@
 * https://astro.build/
 * https://redwoodjs.com/
 * https://markojs.com/
+* https://htmx.org/
 
 ### Backend
 * https://appwrite.io/
