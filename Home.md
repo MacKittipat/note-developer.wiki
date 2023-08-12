@@ -30,6 +30,7 @@
 * [SQS](https://github.com/MacKittipat/note-developer/wiki/SQS)
 
 ### APIs 
+* [API Architectural Styles](https://github.com/MacKittipat/note-developer/wiki/API-Architectural-Styles)
 * [REST vs SOAP](https://github.com/MacKittipat/note-developer/wiki/Rest-vs-SOAP)
 * [OAuth 2](https://github.com/MacKittipat/note-developer/wiki/OAuth-2)
 * [Open ID Connect](https://github.com/MacKittipat/note-developer/wiki/Open-ID-Connect)
