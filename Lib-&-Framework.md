@@ -9,6 +9,7 @@
 * https://redwoodjs.com/
 * https://markojs.com/
 * https://htmx.org/
+* https://stenciljs.com/
 
 ### Backend
 * https://appwrite.io/
