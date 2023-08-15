@@ -20,6 +20,9 @@
 * https://www.nushell.sh/
 * https://starship.rs/
 
+### Obervability
+* https://opentelemetry.io/
+
 ### Other 
 * https://roadmap.sh/
 * https://pandoc.org/, File converter tools
