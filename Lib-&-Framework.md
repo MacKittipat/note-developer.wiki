@@ -10,6 +10,7 @@
 * https://markojs.com/
 * https://htmx.org/
 * https://stenciljs.com/
+* https://alpinejs.dev/
 
 ### Backend
 * https://appwrite.io/
