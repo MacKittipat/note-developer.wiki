@@ -79,6 +79,7 @@ PUT /user/_doc/1?if_seq_no=0&if_primary_term=1
   "home": "BKK"
 }
 ```
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/optimistic-concurrency-control.html#optimistic-concurrency-control
 
 ### Delete document 
 ```
