@@ -31,6 +31,26 @@ PUT /kibana_sample_data_ecommerce/_mapping
 
 ```
 
+## CRUD API 
+
+### Create document (Index document)
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html
+```
+// Create with specify id
+POST /user/_create/1
+{
+  "name": "A",
+  "age": 11
+}
+
+// Create with random generate id
+POST /user/_doc/
+{
+  "name": "B",
+  "age": 22
+}
+```
+
 ## Search API
 
 ### Full text queries
