@@ -61,8 +61,22 @@ GET /user/_source/1
 
 // Return source and metadata
 GET /user/_doc/1
+
+// Get multiple documents
+GET /user/_mget
+{
+  "docs": [
+    {
+      "_id": "1"
+    },
+    {
+      "_id": "2"
+    }
+  ]
+}
 ```
 * https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-get.html
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-multi-get.html
 
 ### Update document 
 ```
