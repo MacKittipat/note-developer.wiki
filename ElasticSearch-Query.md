@@ -71,6 +71,13 @@ PUT /user/_doc/1
   "age": 12,
   "home": "BKK"
 }
+
+// Optimistic concurrency control
+PUT /user/_doc/1?if_seq_no=0&if_primary_term=1
+{
+  "age": 13,
+  "home": "BKK"
+}
 ```
 
 ### Delete document 
