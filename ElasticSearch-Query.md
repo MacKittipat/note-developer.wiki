@@ -29,9 +29,11 @@ PUT /kibana_sample_data_ecommerce/_mapping
   }
 }
 
+// Delete index 
+DELETE /kibana_sample_data_ecommerce
 ```
 
-## CRUD API 
+## Document API 
 
 ### Create document (Index document)
 ```
