@@ -42,16 +42,16 @@ docker run --name mac-kibana --net elastic -p 5601:5601 docker.elastic.co/kibana
 ## Text Analysis
 * Text analysis is the process of converting unstructured text, like the body of an email or a product description, into a structured format that’s optimized for search.
 * Elasticsearch performs **text analysis when indexing or searching text fields.**
-
-### Overview
-* Tokenizer 
-  * Breaking a text down into smaller chunks, called `tokens`. In most cases, these tokens are individual words.
-* Normallization
-  * Normalize tokens into a standard format
-  * Example
-    * `Quick` can be lowercased: `quick`.
-    * `foxes` can be stemmed, or reduced to its root word: `fox`.
-    * `jump` and `leap` are synonyms and can be indexed as a single word: `jump`.
+* Text Analysis consist of the following processes 
+  * Tokenizer 
+    * Breaking a text down into smaller chunks, called `tokens`. In most cases, these tokens are individual words.
+  * Normalization
+    * Normalize tokens into a standard format
+    * Example
+      * `Quick` can be lowercased: `quick`.
+      * `foxes` can be stemmed, or reduced to its root word: `fox`.
+      * `jump` and `leap` are synonyms and can be indexed as a single word: `jump`.
+* Text Analysis is performed by **Analyzer**
 
 ### Analyzer
 * Consist of `character filters`, `tokenizers`, and `token filters`
