@@ -62,6 +62,7 @@ GET /user/_source/1
 // Return source and metadata
 GET /user/_doc/1
 ```
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-get.html
 
 ### Update document 
 ```
