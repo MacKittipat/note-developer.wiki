@@ -34,7 +34,6 @@ PUT /kibana_sample_data_ecommerce/_mapping
 ## CRUD API 
 
 ### Create document (Index document)
-* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html
 ```
 // Create with specify id
 POST /user/_create/1
@@ -50,15 +49,25 @@ POST /user/_doc/
   "age": 22
 }
 ```
+* Using `_create` guarantees that the document is only indexed if it does not already exist
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-index_.html
 
 ### Get document
-
 ```
 // Return only source not including metadata such as _index, _id, _version
 GET /user/_source/1
 
 // Return source and metadata
 GET /user/_doc/1
+```
+
+### Update document 
+```
+PUT /user/_doc/1
+{
+  "age": 12,
+  "home": "BKK"
+}
 ```
 
 ## Search API
