@@ -51,6 +51,16 @@ POST /user/_doc/
 }
 ```
 
+### Get document
+
+```
+// Return only source not including metadata such as _index, _id, _version
+GET /user/_source/1
+
+// Return source and metadata
+GET /user/_doc/1
+```
+
 ## Search API
 
 ### Full text queries
