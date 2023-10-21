@@ -72,6 +72,12 @@ PUT /user/_doc/1
 }
 ```
 
+### Delete document 
+```
+DELETE /user/_doc/1
+```
+* https://www.elastic.co/guide/en/elasticsearch/reference/current/docs-delete.html
+
 ## Search API
 
 ### Full text queries
