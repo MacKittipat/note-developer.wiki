@@ -45,6 +45,7 @@
 ### Auth
 * https://supertokens.com/
 * https://lucia-auth.com/
+* https://docs.permify.co/docs/permify-overview/intro
 
 ### Package Management
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
