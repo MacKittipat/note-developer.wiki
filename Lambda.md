@@ -17,10 +17,12 @@
 * Node.js, Python, Java, Go, Ruby, C#, PowerShell
 
 ### Invoking Function
-* Synchronous invocation, Lambda runs the function and waits for a response. When the function completes, Lambda returns the response from the function's code with additional data, such as the version of the function that was invoked
-* Asynchronous invocation, Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. If the function returns an error, Lambda attempts to run it two more times
-  *  Amazon Simple Storage Service (Amazon S3) and Amazon Simple Notification Service (Amazon SNS), invoke functions asynchronously to process events.
-### Scaling and Throughput
+* Synchronous invocation 
+  * Lambda runs the function and waits for a response. When the function completes, Lambda returns the response from the function's code with additional data, such as the version of the function that was invoked
+  * If the Lambda function fails, retries are the responsibility of the trigger.
+* Asynchronous invocation
+  * Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. 
+  * If the function returns an error, Lambda attempts to run it two more times
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
 
 * **Concurrency** of a system is the ability to process more than one task simultaneously
