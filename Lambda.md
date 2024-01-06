@@ -9,6 +9,7 @@
   * An event is a JSON-formatted document that contains data for a Lambda function to process
 * Execution environment
   * An execution environment provides a secure and isolated runtime environment for your Lambda function
+  * When you create your Lambda function, you specify configuration information, such as the amount of memory available and the maximum execution time allowed for your function. Lambda uses this information to set up the execution environment.
 * Deployment package
   * A .zip file archive that contains your function code and its dependencies
   * A container image that is compatible with the Open Container Initiative (OCI) specification. You add your function code and dependencies to the image. You must also include the operating system and a Lambda runtime.
