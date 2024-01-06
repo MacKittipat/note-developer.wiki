@@ -28,7 +28,11 @@
   * Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. 
   * If the function returns an error, Lambda attempts to run it two more times
   * Example AWS service that invoke Lambda Asynchronously : S3, SNS
+* Polling invocation 
+  * Amazon DynamoDB Streams
+  * SQS
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
+* https://aws.amazon.com/blogs/architecture/understanding-the-different-ways-to-invoke-lambda-functions/
 
 ### Scaling and Throughput
 
