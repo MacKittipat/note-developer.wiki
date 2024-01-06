@@ -1,4 +1,5 @@
 ### Concepts
+
 * Compute service that lets you run code without provisioning or managing servers.
 * Function
   * A function is a resource that you can invoke to run your code in Lambda. A function has code to process the events that you pass into the function or that other AWS services send to the function.
@@ -14,9 +15,11 @@
   * A container image that is compatible with the Open Container Initiative (OCI) specification. You add your function code and dependencies to the image. You must also include the operating system and a Lambda runtime.
 
 ### Programming Model 
+
 * Node.js, Python, Java, Go, Ruby, C#, PowerShell
 
 ### Invoking Function
+
 * Synchronous invocation 
   * Lambda runs the function and waits for a response. When the function completes, Lambda returns the response from the function's code with additional data, such as the version of the function that was invoked
   * If the Lambda function fails, retries are the responsibility of the trigger.
@@ -24,6 +27,8 @@
   * Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. 
   * If the function returns an error, Lambda attempts to run it two more times
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
+
+### Scaling and Throughput
 
 * **Concurrency** of a system is the ability to process more than one task simultaneously
   * Number of in-flight requests your AWS Lambda function is handling at the same time
