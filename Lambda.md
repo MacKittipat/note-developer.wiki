@@ -23,9 +23,11 @@
 * Synchronous invocation 
   * Lambda runs the function and waits for a response. When the function completes, Lambda returns the response from the function's code with additional data, such as the version of the function that was invoked
   * If the Lambda function fails, retries are the responsibility of the trigger.
+  * Example AWS service that invoke Lambda Synchronously : Amazon API Gateway, Amazon Cognito
 * Asynchronous invocation
   * Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. 
   * If the function returns an error, Lambda attempts to run it two more times
+  * Example AWS service that invoke Lambda Asynchronously : S3, SNS
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
 
 ### Scaling and Throughput
