@@ -40,6 +40,7 @@
 * **Concurrency** of a system is the ability to process more than one task simultaneously
   * Number of in-flight requests your AWS Lambda function is handling at the same time
   * For each concurrent request, Lambda provisions a separate instance of your execution environment
+  * As your functions receive more requests, Lambda automatically handles scaling the number of execution environments until you reach your account's concurrency limit.
   * By default, Lambda provides your account with a total concurrency limit of 1,000 across all functions in a region
   * The burst concurrency quota provides an initial burst of traffic, between 500 and 3000 per minute, depending on the Region
 
