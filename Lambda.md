@@ -1,12 +1,17 @@
 ### Concepts
 
 * Compute service that lets you run code without provisioning or managing servers.
+* Function
+  * A function is a resource that you can invoke to run your code in Lambda. A function has code to process the events that you pass into the function or that other AWS services send to the function.
 * Trigger 
   * A trigger is a resource or configuration that invokes a Lambda function. Triggers include AWS services that you can configure to invoke a function.
 * Event 
   * An event is a JSON-formatted document that contains data for a Lambda function to process
 * Execution environment
   * An execution environment provides a secure and isolated runtime environment for your Lambda function
+* Deployment package
+  * A .zip file archive that contains your function code and its dependencies
+  * A container image that is compatible with the Open Container Initiative (OCI) specification. You add your function code and dependencies to the image. You must also include the operating system and a Lambda runtime.
 
 ### Scaling and Throughput
 
