@@ -13,7 +13,10 @@
 * Deployment package
   * A .zip file archive that contains your function code and its dependencies
   * A container image that is compatible with the Open Container Initiative (OCI) specification. You add your function code and dependencies to the image. You must also include the operating system and a Lambda runtime.
-
+* Layer 
+  * A .zip file archive that can contain additional code or other content. A layer can contain libraries, a custom runtime, data, or configuration files.
+  * Using layers reduces the size of uploaded deployment archives and makes it faster to deploy your code. Layers also promote code sharing and separation of responsibilities so that you can iterate faster on writing business logic.
+  
 ### Programming Model 
 
 * Node.js, Python, Java, Go, Ruby, C#, PowerShell
