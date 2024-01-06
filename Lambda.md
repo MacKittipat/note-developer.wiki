@@ -29,8 +29,9 @@
   * If the function returns an error, Lambda attempts to run it two more times
   * Example AWS service that invoke Lambda Asynchronously : S3, SNS
 * Polling invocation or Event source mappings
-  * Amazon DynamoDB Streams
-  * SQS
+  * An event source mapping is a Lambda resource that reads from an event source and invokes a Lambda function. You can use event source mappings to process items from a stream or queue in services that don't invoke Lambda functions directly
+  * Event source mappings read items from a target event source. By default, an event source mapping batches records together into a single payload that Lambda sends to your function
+  * Example AWS service : Amazon DynamoDB Streams, SQS, Amazon Kinesis
 * https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
 * https://aws.amazon.com/blogs/architecture/understanding-the-different-ways-to-invoke-lambda-functions/
 
