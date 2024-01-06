@@ -21,6 +21,7 @@
 * Asynchronous invocation, Lambda places the event in a queue and returns a success response without additional information. A separate process reads events from the queue and sends them to your function. If the function returns an error, Lambda attempts to run it two more times
   *  Amazon Simple Storage Service (Amazon S3) and Amazon Simple Notification Service (Amazon SNS), invoke functions asynchronously to process events.
 ### Scaling and Throughput
+* https://docs.aws.amazon.com/lambda/latest/operatorguide/invocation-modes.html
 
 * **Concurrency** of a system is the ability to process more than one task simultaneously
   * Number of in-flight requests your AWS Lambda function is handling at the same time
