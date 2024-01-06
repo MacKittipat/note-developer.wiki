@@ -48,6 +48,8 @@
   *  If a function takes 1 second to run, and 10 invocations happen concurrently, Lambda creates 10 execution environments. In this case, Lambda processes 10 requests per second.
   * If the function duration is halved to 500 ms, the Lambda concurrency remains 10. However, transactions per second are now 20.
 
+* https://docs.aws.amazon.com/lambda/latest/dg/lambda-concurrency.html
+
 ### Reserved concurrency and provisioned concurrency
 * Reserved concurrency to reserve a portion of your account's concurrency for a function. This is useful if you don't want other functions taking up all the available unreserved concurrency.
 * Provisioned concurrency to pre-initialize a number of environment instances for a function. This is useful for reducing cold start latencies.
