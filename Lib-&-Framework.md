@@ -11,6 +11,7 @@
 * https://htmx.org/
 * https://stenciljs.com/
 * https://alpinejs.dev/
+* https://quasar.dev/
 
 ### Backend
 * https://appwrite.io/
