@@ -32,6 +32,7 @@
   * https://www.oauth.com/oauth2-servers/access-tokens/authorization-code-request/
   * https://developer.okta.com/blog/2018/04/10/oauth-authorization-code-grant-type
   * https://auth0.com/docs/get-started/authentication-and-authorization-flow/authorization-code-flow
+  * https://www.youtube.com/watch?v=rTzlF-U9Y6Y
 
 * Authorization Code Flow + PKCE (Proof Key for Code Exchange, Pixy)
   * Example, Client-side web app, Mobile app.
