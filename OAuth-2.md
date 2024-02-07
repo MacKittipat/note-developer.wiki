@@ -61,6 +61,7 @@
   * https://www.oauth.com/oauth2-servers/access-tokens/password-grant/
 
 ## Reference
+* https://connect2id.com/learn/oauth-2
 * https://developer.okta.com/blog/2017/06/21/what-the-heck-is-oauth
 * https://auth0.com/docs/authorization/which-oauth-2-0-flow-should-i-use
 * https://alexbilbie.com/guide-to-oauth-2-grants/
