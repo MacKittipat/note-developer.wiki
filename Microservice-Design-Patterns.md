@@ -41,7 +41,7 @@
   * 2 Phase Commit : Guarantee consistency but coordinator could be single point of failure, slow, impact availability.
 * Coordination model 
   * Orchestration
-    * Centralize approach
+    * Centralize approach, Coordinate sagas where a centralized controller tells the saga participants what local transactions to execute.
   * Choreography
     * Coordinate sagas where participants exchange events without a centralized point of control.
     * Having business logic related to Saga in each service which break the idea of loosely couple
