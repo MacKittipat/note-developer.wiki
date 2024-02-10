@@ -43,7 +43,8 @@
   * Orchestration
     * Centralize approach
   * Choreography
-    * Having business logic related to Saga in each service
+    * Coordinate sagas where participants exchange events without a centralized point of control.
+    * Having business logic related to Saga in each service which break the idea of loosely couple
 * Reference 
   * https://www.youtube.com/watch?v=YPbGW3Fnmbc
   * https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga
