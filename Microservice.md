@@ -17,7 +17,7 @@
 ### Benefits
 
 * Each service can be build with different technology.
-* If one of service die, it does not have impact to other service.
+* If one of service die, it does not have impact to other service. (Tolerance to partial failure)
 * Scale only high traffic service.
 * Deploy each service is independent from other service.
 
