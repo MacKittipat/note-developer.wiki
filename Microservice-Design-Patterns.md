@@ -30,6 +30,14 @@
 ### API gateway
 ### Backend for front-end
 
+## Transaction 
+
+### Sagas
+* 2 Phase Commit 
+  * Guarantee consistency but coordinator could be single point of failure, slow, impact availability.
+* 
+* https://www.youtube.com/watch?v=YPbGW3Fnmbc
+
 ## References 
 * https://microservices.io/patterns/index.html
 * https://docs.microsoft.com/en-us/azure/architecture/patterns/
