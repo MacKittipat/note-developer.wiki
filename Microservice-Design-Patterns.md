@@ -36,6 +36,7 @@
 * 2 Phase Commit 
   * Guarantee consistency but coordinator could be single point of failure, slow, impact availability.
 * Create a sequence of local transaction in each services.
+* Not support rollback but support compensation for undo operation
 * https://www.youtube.com/watch?v=YPbGW3Fnmbc
 
 ## References 
