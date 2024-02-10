@@ -33,17 +33,20 @@
 ## Transaction 
 
 ### Sagas
-* 2 Phase Commit 
-  * Guarantee consistency but coordinator could be single point of failure, slow, impact availability.
+* A pattern to manage data consistency across microservices in distributed transaction scenarios
 * Create a sequence of local transaction in each services.
-* Use compensation for undo/rollback operation
+  * A saga is a sequence of transactions that updates each service and publishes a message or event to trigger the next transaction step
+  * If a step fails, the saga executes compensating transactions that undo the preceding transactions
+* Background
+  * 2 Phase Commit : Guarantee consistency but coordinator could be single point of failure, slow, impact availability.
 * Coordination model 
   * Orchestration
     * Centralize approach
   * Choreography
     * Having business logic related to Saga in each service
-* https://www.youtube.com/watch?v=YPbGW3Fnmbc
-
+* Reference 
+  * https://www.youtube.com/watch?v=YPbGW3Fnmbc
+  * https://learn.microsoft.com/en-us/azure/architecture/reference-architectures/saga/saga
 ## References 
 * https://microservices.io/patterns/index.html
 * https://docs.microsoft.com/en-us/azure/architecture/patterns/
