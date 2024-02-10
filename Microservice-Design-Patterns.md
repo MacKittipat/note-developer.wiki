@@ -39,7 +39,9 @@
 * Use compensation for undo/rollback operation
 * Coordination model 
   * Orchestration
+    * Centralize approach
   * Choreography
+    * Having business logic related to Saga in each service
 * https://www.youtube.com/watch?v=YPbGW3Fnmbc
 
 ## References 
