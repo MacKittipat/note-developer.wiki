@@ -9,3 +9,4 @@
 
 * Dependency Injection
   *  One class can use an instance of another class without knowing any details about how that object was constructed or its exact implementation class
+  * If we have a UserController that needs to retrieve data from a database using a UserRepository, rather than directly creating a UserRepository class within the UserController, which would tightly couple both classes, we aim to decouple them by creating the UserRepository separately from the UserController. Subsequently, we inject the UserRepository into the UserController either through a setter or constructor method.
