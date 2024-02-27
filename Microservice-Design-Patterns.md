@@ -23,6 +23,7 @@
 * When the number of consecutive failures crosses a threshold, the circuit breaker trips
 * For the duration of a timeout period all attempts to invoke the remote service will fail immediately
 * Fail fast to prevent cascading failure
+* The circuit breaker pattern can help you avoid cascading failures, reduce timeouts, and provide fallback responses when a service is down or overloaded.
 * Example : Hystrix
 
 ## External API
