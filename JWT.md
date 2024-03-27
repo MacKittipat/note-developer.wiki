@@ -9,3 +9,7 @@
 ### Disadvantage 
 
 * Once token is created, it cannot be invalidate because token is not stored on the server. Need to set proper expire time.
+
+### Best practices
+
+* Always store JWTs inside an HttpOnly cookie. This is a special kind of cookie that’s only sent in HTTP requests to the server. It’s never accessible (both for reading and writing) from JavaScript running in the browser.
