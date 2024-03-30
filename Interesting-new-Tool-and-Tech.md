@@ -22,6 +22,7 @@
 
 ### Obervability
 * https://opentelemetry.io/
+* https://digma.ai/
 
 ### Other 
 * https://roadmap.sh/
