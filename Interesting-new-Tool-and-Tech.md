@@ -12,6 +12,10 @@
 
 ### AI
 * https://codeium.com/
+* https://github.com/joaomdmoura/crewai/
+
+### Automation 
+* https://zapier.com/
 
 ### Project Management
 * https://plane.so/, Opensource Jira
