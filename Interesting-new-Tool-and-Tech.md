@@ -16,6 +16,7 @@
 ### AI
 * https://codeium.com/
 * https://github.com/joaomdmoura/crewai/
+* https://github.com/janhq/jan
 
 ### Automation 
 * https://zapier.com/
