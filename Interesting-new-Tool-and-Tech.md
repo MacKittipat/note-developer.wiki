@@ -12,6 +12,8 @@
 
 ### APIs
 * https://www.asyncapi.com/en
+* https://hoppscotch.io/
+* https://www.usebruno.com/
 
 ### AI
 * https://codeium.com/
