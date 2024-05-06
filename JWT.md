@@ -13,3 +13,6 @@
 ### Best practices
 
 * Always store JWTs inside an HttpOnly cookie. This is a special kind of cookie that’s only sent in HTTP requests to the server. It’s never accessible (both for reading and writing) from JavaScript running in the browser.
+
+### JWT Signature and Verification
+* https://pragmaticwebsecurity.com/articles/apisecurity/hard-parts-of-jwt.html
