@@ -30,6 +30,10 @@
 * https://www.nushell.sh/
 * https://starship.rs/
 
+### Windows package manager
+* https://winget.run/
+* https://scoop.sh/#/
+
 ### Obervability
 * https://opentelemetry.io/
 * https://digma.ai/
