@@ -14,6 +14,7 @@
 * https://www.asyncapi.com/en
 * https://hoppscotch.io/
 * https://www.usebruno.com/
+* https://httpie.io/cli
 
 ### AI
 * https://codeium.com/
