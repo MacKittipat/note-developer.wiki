@@ -40,6 +40,7 @@
 
 ### JS
 * https://unjs.io/
+* https://jsr.io/
 
 ### Other 
 * https://roadmap.sh/
