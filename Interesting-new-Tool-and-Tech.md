@@ -20,6 +20,7 @@
 * https://codeium.com/
 * https://github.com/joaomdmoura/crewai/
 * https://github.com/janhq/jan
+* https://github.com/continuedev/continue
 
 ### Automation 
 * https://zapier.com/
