@@ -44,6 +44,9 @@
 * https://unjs.io/
 * https://jsr.io/
 
+### Auth
+* https://webauthn.guide/
+
 ### Other 
 * https://roadmap.sh/
 * https://pandoc.org/, File converter tools
