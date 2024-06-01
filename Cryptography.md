@@ -1,7 +1,14 @@
 ### Encryption 
 * Encryption is used when data needs to be protected so those without the decryption keys cannot access the original data.
-* Example : 
-  * AES-256
+* There are 2 types of Encryption : 
+  * Symmetric Key Encryption : The same key is used to encrypt and decrypt data
+    * DES (Data Encryption Standard)
+      * Outdated. Don't use it.
+    * AES-256 (Advanced Encryption System)
+  * Asymmetric Key Encryption : One key is used to encrypt data and a different key is used to decrypt the data.
+    * RSA (Rivest Shamir Adleman)
+    * ECC (Elliptical Curve Cryptography)
+
 ### Hash 
 * One-way process where data is transformed into a fixed length alphanumeric string
 * Commonly used to verify the integrity of data, commonly referred to as a checksum
@@ -9,7 +16,10 @@
   * SHA-256 (Secure Hash Algorithm 256-bit)
   * HMAC-SHA256 (Hash-Based Message Authentication Code with SHA-256)
     * Require key
+
 ### Digital Signature
+* Commonly used for verify the authenticity of data 
+
 ### Encoding
 * Commonly used when data cannot be transferred in its original format between systems or applications
 * Reversible process and data can be encoded to a new format and decoded to its original format
@@ -21,3 +31,6 @@
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
+* https://cloud.google.com/kms/docs/digital-signatures
+* https://www.trentonsystems.com/en-us/resource-hub/blog/symmetric-vs-asymmetric-encryption#:~:text=Examples%20of%20asymmetric%20encryption%20include,Elliptical%20Curve%20Cryptography%20(ECC)
+* https://preyproject.com/blog/types-of-encryption-symmetric-or-asymmetric-rsa-or-aes
