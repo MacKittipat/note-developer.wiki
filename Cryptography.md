@@ -19,6 +19,7 @@
 
 ### Digital Signature
 * Commonly used for verify the authenticity of data 
+* A digital signature is information that is attached to data to assure the recipients of the data that it has not been altered and has originated from the signer of the message. Digital signatures perform an equivalent function to a handwritten signature on a paper document.
 
 ### Encoding
 * Commonly used when data cannot be transferred in its original format between systems or applications
@@ -34,3 +35,4 @@
 * https://cloud.google.com/kms/docs/digital-signatures
 * https://www.trentonsystems.com/en-us/resource-hub/blog/symmetric-vs-asymmetric-encryption#:~:text=Examples%20of%20asymmetric%20encryption%20include,Elliptical%20Curve%20Cryptography%20(ECC)
 * https://preyproject.com/blog/types-of-encryption-symmetric-or-asymmetric-rsa-or-aes
+* https://www.ibm.com/docs/en/cics-ts/5.6?topic=protection-digital-signatures
