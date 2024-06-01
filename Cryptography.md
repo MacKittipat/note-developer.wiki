@@ -4,7 +4,7 @@
 * Commonly used to verify the integrity of data, commonly referred to as a checksum
 * Example : 
   * SHA-256 (Secure Hash Algorithm 256-bit)
-  * HmacSHA256 (Keyed-Hash Message Authentication Code with SHA-256)
+  * HMAC-SHA256 (Keyed-Hash Message Authentication Code with SHA-256)
     * Require key
 ### Digital Signature
 ### Encoding
