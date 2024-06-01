@@ -1,4 +1,7 @@
 ### Encryption 
+* Encryption is used when data needs to be protected so those without the decryption keys cannot access the original data.
+* Example : 
+  * AES-256
 ### Hash 
 * One-way process where data is transformed into a fixed length alphanumeric string
 * Commonly used to verify the integrity of data, commonly referred to as a checksum
