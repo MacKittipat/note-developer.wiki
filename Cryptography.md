@@ -1,5 +1,11 @@
 ### Encryption 
 ### Hash 
+* One-way process where data is transformed into a fixed length alphanumeric string
+* Commonly used to verify the integrity of data, commonly referred to as a checksum
+* Example : 
+  * SHA-256 (Secure Hash Algorithm 256-bit)
+  * HmacSHA256 (Keyed-Hash Message Authentication Code with SHA-256)
+    * Require key
 ### Digital Signature
 ### Encoding
 * Commonly used when data cannot be transferred in its original format between systems or applications
@@ -8,3 +14,7 @@
 * Example :
   * Base64 Encoding : encoding binary data into ASCII text format 
   * URL Encoding : encodes special characters in a website’s URL
+
+
+### Reference 
+* https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
