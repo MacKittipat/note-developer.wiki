@@ -15,6 +15,7 @@
 * https://hoppscotch.io/
 * https://www.usebruno.com/
 * https://httpie.io/cli
+* https://supabase.com/
 
 ### AI
 * https://codeium.com/
