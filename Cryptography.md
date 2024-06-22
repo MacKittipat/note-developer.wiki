@@ -10,19 +10,21 @@
 
 ### Hash 
 * One-way process where data is transformed into a fixed length alphanumeric string
-* Commonly used to verify the **integrity of data**, commonly referred to as a checksum
+* Commonly used to verify the **integrity** of data, commonly referred to as a checksum
 * Example : 
   * **SHA-256** (Secure Hash Algorithm 256-bit)
 
 ### Hash-based Message Authentication Code (HMAC)
-* HMAC is a type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key. HMAC makes it possible to confirm the **integrity of data** and **authenticity** of a data
+* HMAC is a type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key. HMAC makes it possible to confirm the **integrity** and **authenticity** of a data
+* Use Symmetric Key 
 * Example : 
   * **HMAC-SHA256** (Hash-Based Message Authentication Code with SHA-256)
 
 
 ### Digital Signature
-* Commonly used for verify the authenticity of data 
+* Commonly used for verify **integrity**, **authenticity** and **non-repudiation** of data
 * A digital signature is information that is attached to data to assure the recipients of the data that it has not been altered and has originated from the signer of the message. Digital signatures perform an equivalent function to a handwritten signature on a paper document.
+* Use Asymmetric Key 
 
 ### Encoding
 * Commonly used when data cannot be transferred in its original format between systems or applications
