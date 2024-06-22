@@ -1,21 +1,24 @@
 ### Encryption 
 * Encryption is used when data needs to be protected so those without the decryption keys cannot access the original data.
 * There are 2 types of Encryption : 
-  * Symmetric Key Encryption : The same key is used to encrypt and decrypt data
-    * DES (Data Encryption Standard)
-      * Outdated. Don't use it.
-    * AES-256 (Advanced Encryption System)
-  * Asymmetric Key Encryption : One key is used to encrypt data and a different key is used to decrypt the data.
-    * RSA (Rivest Shamir Adleman)
-    * ECC (Elliptical Curve Cryptography)
+  * **Symmetric Key Encryption** : The same key is used to encrypt and decrypt data
+    * **DES **(Data Encryption Standard) : Outdated. Don't use it.
+    * **AES-256** (Advanced Encryption System)
+  * **Asymmetric Key Encryption** : One key is used to encrypt data and a different key is used to decrypt the data.
+    * **RSA **(Rivest Shamir Adleman)
+    * **ECC **(Elliptical Curve Cryptography)
 
 ### Hash 
 * One-way process where data is transformed into a fixed length alphanumeric string
-* Commonly used to verify the integrity of data, commonly referred to as a checksum
+* Commonly used to verify the **integrity of data**, commonly referred to as a checksum
 * Example : 
-  * SHA-256 (Secure Hash Algorithm 256-bit)
+  * **SHA-256** (Secure Hash Algorithm 256-bit)
+
+### Hash-based Message Authentication Code (HMAC)
+* HMAC is a type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key. HMAC makes it possible to confirm the **data integrity** and **authenticity** of a message
+* Example : 
   * HMAC-SHA256 (Hash-Based Message Authentication Code with SHA-256)
-    * Require key
+
 
 ### Digital Signature
 * Commonly used for verify the authenticity of data 
