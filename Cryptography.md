@@ -41,8 +41,8 @@
   * Can the recipient be confident that the message originates from the sender?
   * Origin can be identified
 * Non-Repudiation
-  * Non-repudiation refers to the ability to prove that a particular party performed a specific action or transaction. In the context of HMAC, it means that it cannot be used to prove that a particular party sent a specific message.
-  * Prevents an originator from repudiating that he is the origin of a document
+  * Non-repudiation refers to the ability to prove that a particular party performed a specific action or transaction.
+  * Prevents an sender from repudiating that he is the origin of a message
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
