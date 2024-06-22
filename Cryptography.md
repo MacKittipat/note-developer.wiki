@@ -33,6 +33,13 @@
   * Base64 Encoding : encoding binary data into ASCII text format 
   * URL Encoding : encodes special characters in a website’s URL
 
+## Concepts
+* Integrity
+  * Can the recipient be confident that the message has not been modified?
+* Authenticity
+  * Can the recipient be confident that the message originates from the sender?
+* Non-Repudiation
+  * 
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
