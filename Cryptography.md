@@ -46,7 +46,7 @@
   * Origin can be identified
 * Non-Repudiation
   * Non-repudiation refers to the ability to prove that a particular party performed a specific action or transaction.
-  * Prevents an sender from repudiating that he is the origin of a message
+  * Prevents an sender from repudiating that he is the origin of a message (Sender cannot deny that they sent the message)
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
