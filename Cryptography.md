@@ -20,7 +20,6 @@
 * Example : 
   * **HMAC-SHA256** (Hash-Based Message Authentication Code with SHA-256)
 
-
 ### Digital Signature
 * Commonly used for verify **integrity**, **authenticity** and **non-repudiation** of data
 * A digital signature is information that is attached to data to assure the recipients of the data that it has not been altered and has originated from the signer of the message. Digital signatures perform an equivalent function to a handwritten signature on a paper document.
