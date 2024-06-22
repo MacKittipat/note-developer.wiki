@@ -39,7 +39,7 @@
 * Authenticity
   * Can the recipient be confident that the message originates from the sender?
 * Non-Repudiation
-  * 
+  * Non-repudiation refers to the ability to prove that a particular party performed a specific action or transaction. In the context of HMAC, it means that it cannot be used to prove that a particular party sent a specific message.
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
@@ -47,3 +47,5 @@
 * https://www.trentonsystems.com/en-us/resource-hub/blog/symmetric-vs-asymmetric-encryption#:~:text=Examples%20of%20asymmetric%20encryption%20include,Elliptical%20Curve%20Cryptography%20(ECC)
 * https://preyproject.com/blog/types-of-encryption-symmetric-or-asymmetric-rsa-or-aes
 * https://www.ibm.com/docs/en/cics-ts/5.6?topic=protection-digital-signatures
+* https://maxwelldulin.com/BlogPost/Digital-Signatures-HMACs-and-Hashing
+* https://frontegg.com/blog/hmac
