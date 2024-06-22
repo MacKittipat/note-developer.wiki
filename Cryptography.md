@@ -15,7 +15,7 @@
   * **SHA-256** (Secure Hash Algorithm 256-bit)
 
 ### Hash-based Message Authentication Code (HMAC)
-* HMAC is a type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key. HMAC makes it possible to confirm the **data integrity** and **authenticity** of a message
+* HMAC is a type of message authentication code (MAC) involving a cryptographic hash function and a secret cryptographic key. HMAC makes it possible to confirm the **integrity of data** and **authenticity** of a data
 * Example : 
   * **HMAC-SHA256** (Hash-Based Message Authentication Code with SHA-256)
 
