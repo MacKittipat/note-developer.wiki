@@ -20,10 +20,14 @@
 * Example : 
   * **HMAC-SHA256** (Hash-Based Message Authentication Code with SHA-256)
 
+![image](https://github.com/MacKittipat/note-developer/assets/1029736/a580ed0e-fc6c-4cf8-8b91-82a21a28182e)
+
 ### Digital Signature
 * Commonly used for verify **integrity**, **authenticity** and **non-repudiation** of data
 * A digital signature is information that is attached to data to assure the recipients of the data that it has not been altered and has originated from the signer of the message. Digital signatures perform an equivalent function to a handwritten signature on a paper document.
 * Use Asymmetric Key 
+
+![image](https://github.com/MacKittipat/note-developer/assets/1029736/4d817c58-54c7-4586-baa5-c7eba5b2dc89)
 
 ### Encoding
 * Commonly used when data cannot be transferred in its original format between systems or applications
