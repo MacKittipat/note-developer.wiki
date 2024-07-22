@@ -53,6 +53,17 @@
 * https://bubble.io/
 * https://buildship.com/
 
+### IaC
+* Configuration management tools
+  * Chef 
+  * Puppet
+  * Ansible
+* Provisioning tools
+  * CloudFormation
+  * Heat
+  * Pulumi
+  * Terraform
+
 ### Other 
 * https://roadmap.sh/
 * https://pandoc.org/, File converter tools
