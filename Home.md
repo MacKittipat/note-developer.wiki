@@ -88,6 +88,9 @@
 * [Lib & Framework](https://github.com/MacKittipat/note-developer/wiki/Lib-&-Framework)
 * [Interesting new Tool and Tech](https://github.com/MacKittipat/note-developer/wiki/Interesting-new-Tool-and-Tech)
 
+### AI
+* [Generative AI](https://github.com/MacKittipat/note-developer/wiki/Generative-AI)
+
 ### Others 
 * [Prometheus](https://github.com/MacKittipat/note-developer/wiki/Prometheus)
 * [SSO-vs-FIM](https://github.com/MacKittipat/note-developer/wiki/SSO-vs-FIM)
