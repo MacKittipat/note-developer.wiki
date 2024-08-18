@@ -30,6 +30,9 @@
 * [Lambda](https://github.com/MacKittipat/note-developer/wiki/Lambda)
 * [SQS](https://github.com/MacKittipat/note-developer/wiki/SQS)
 
+### IBM Cloud
+* [IBM Cloud](https://github.com/MacKittipat/note-developer/wiki/IBM-Cloud)
+
 ### APIs 
 * [API Architectural Styles](https://github.com/MacKittipat/note-developer/wiki/API-Architectural-Styles)
 * [REST vs SOAP](https://github.com/MacKittipat/note-developer/wiki/Rest-vs-SOAP)
