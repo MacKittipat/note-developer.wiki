@@ -65,6 +65,9 @@
   * Pulumi
   * Terraform
 
+### Cloud 
+* https://github.com/turbot/steampipe
+
 ### Other 
 * https://roadmap.sh/
 * https://pandoc.org/, File converter tools
