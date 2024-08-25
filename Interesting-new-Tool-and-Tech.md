@@ -21,6 +21,7 @@
 * https://codeium.com/
 * https://github.com/joaomdmoura/crewai/
 * https://github.com/janhq/jan
+* https://lmstudio.ai/
 * https://github.com/continuedev/continue
 * https://supermaven.com/
 
