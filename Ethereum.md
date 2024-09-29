@@ -16,3 +16,5 @@
 
 ### Currency 
 * ETH or ether
+* Wei is smallest unit of ether
+  * 10^18 wei = 1 ETH
