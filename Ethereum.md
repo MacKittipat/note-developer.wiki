@@ -18,3 +18,6 @@
 * ETH or ether
 * Wei is smallest unit of ether
   * 10^18 wei = 1 ETH
+
+### Gas fee
+* Every Ethereum transaction require transaction fee called "gas"
