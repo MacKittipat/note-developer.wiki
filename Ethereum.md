@@ -8,3 +8,6 @@
 ## Smart Contract Language
 * Examples : Solidity, Vyper
 * Compiled into bytecode and executed by EVM (Ethereum Virtual Machine).
+
+## DApp
+* A Smart Contract with a Web UI
