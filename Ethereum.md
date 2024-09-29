@@ -21,3 +21,4 @@
 
 ### Gas fee
 * Every Ethereum transaction require transaction fee called "gas"
+* gas can be paid by ETH
