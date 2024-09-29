@@ -22,3 +22,9 @@
 ### Gas fee
 * Every Ethereum transaction require transaction fee called "gas"
 * gas can be paid by ETH
+
+### Account 
+* EOA or Externally Own Account
+  * Have private key
+* Contract Account 
+  * Have smart contract code
