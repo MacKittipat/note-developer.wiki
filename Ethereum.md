@@ -2,12 +2,17 @@
 * Open source, decentralize blockchain platform that can execute smart contract.
 * Bitcoin was designed to be digital currency but Ethereum was designed to be general purpose Blockchain.
 
-## Smart Contract
+### Smart Contract
 * A Computer code that establishes agreements between parties and then executes the transaction when certain conditions are met.
 
-## Smart Contract Language
+### Smart Contract Language
 * Examples : Solidity, Vyper
 * Compiled into bytecode and executed by EVM (Ethereum Virtual Machine).
 
-## DApp
+### DApp
 * A Smart Contract with a Web UI
+
+## Basic 
+
+### Currency 
+* ETH or ether
