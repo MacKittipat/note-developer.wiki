@@ -6,6 +6,8 @@
     * **AES-256** (Advanced Encryption System)
   * **Asymmetric Key Encryption** : One key is used to encrypt data and a different key is used to decrypt the data.
     * **RSA** (Rivest Shamir Adleman)
+    * **DH** (Diffie–Hellman)
+    * **DSA** (Digital Signature Algorithm)
     * **ECC** (Elliptical Curve Cryptography)
 
 ### Hash 
