@@ -47,6 +47,8 @@
 * Non-Repudiation
   * Non-repudiation refers to the ability to prove that a particular party performed a specific action or transaction.
   * Prevents an sender from repudiating that he is the origin of a message (Sender cannot deny that they sent the message)
+  * Non-repudiation of sender ensures that someone sending a message should not be able to deny later that they have sent it. 
+  * Non-repudiation of receiver means that the receiver of a message should not be able to deny that they have received it.
 
 ### Reference 
 * https://www.packetlabs.net/posts/encryption-encoding-and-hashing/
