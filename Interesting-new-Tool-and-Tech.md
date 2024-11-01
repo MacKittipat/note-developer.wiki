@@ -17,6 +17,9 @@
 * https://httpie.io/cli
 * https://supabase.com/
 
+### Event Streaming 
+* https://nats.io/
+
 ### AI
 * https://codeium.com/
 * https://github.com/joaomdmoura/crewai/
