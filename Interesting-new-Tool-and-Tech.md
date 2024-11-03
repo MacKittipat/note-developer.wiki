@@ -22,6 +22,7 @@
 
 ### AI
 * https://codeium.com/
+* https://docs.continue.dev/
 * https://github.com/joaomdmoura/crewai/
 * https://github.com/janhq/jan
 * https://lmstudio.ai/
