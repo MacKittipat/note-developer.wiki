@@ -15,6 +15,7 @@
 
 ### Hash 
 * One-way process where data is transformed into a fixed length alphanumeric string
+* The result of hash is digest
 * Commonly used to verify the **integrity** of data, commonly referred to as a checksum
 * Example : 
   * **SHA-256** (Secure Hash Algorithm 256-bit)
