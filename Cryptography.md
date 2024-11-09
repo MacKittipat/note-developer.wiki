@@ -1,3 +1,6 @@
+### Cipher
+* An algorithm for performing encryption or decryption
+
 ### Encryption 
 * Encryption is used when data needs to be protected so those without the decryption keys cannot access the original data.
 * There are 2 types of Encryption : 
