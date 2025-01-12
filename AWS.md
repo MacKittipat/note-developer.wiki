@@ -50,8 +50,13 @@ https://docs.aws.amazon.com/quickstart/latest/vpc/architecture.html
 
 #### VPC Peering 
 * Allow us to connect 2 or more VPCs togethers as if they are a part of the same network.
+* A Networking connection between two VPCs that enables you to route traffic between them privately
 * You can create a VPC peering connection between your own VPCs, or with a VPC in another AWS account. 
 * The VPCs can be in different Regions
+
+### Transit Gateway
+* Centralized solution for connecting multiple VPCs across regions, accounts, and on-premises network
+* Connects VPCs and On-Premises networks through a central hub 
 
 #### VPC Endpoint 
 *  Enables you to privately connect your VPC to supported AWS services and VPC endpoint services powered by PrivateLink without requiring an internet gateway, NAT device, VPN connection, or AWS Direct Connect connection.
