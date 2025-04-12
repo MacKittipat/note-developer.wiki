@@ -27,6 +27,7 @@
 * https://sst.dev
 * https://wasp-lang.dev/
 * https://opensaas.sh/
+* https://hono.dev/
 
 ### Web Framework
 * https://refine.dev/
