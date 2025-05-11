@@ -10,4 +10,5 @@
 * Phishing 
 * Password reuse
 * Too many password to remember
+* Passwork leak, Service providers do not store passwords, only public keys. This means that even if a service provider's database is breached, attackers cannot obtain user credentials.
 * etc
