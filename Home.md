@@ -94,8 +94,8 @@
 ### AI
 * [Generative AI](https://github.com/MacKittipat/note-developer/wiki/Generative-AI)
 
-## Authentication 
-* (Passkey)(https://github.com/MacKittipat/note-developer/wiki/Passkey)
+### Authentication 
+* [Passkey](https://github.com/MacKittipat/note-developer/wiki/Passkey)
 
 ### Others 
 * [Prometheus](https://github.com/MacKittipat/note-developer/wiki/Prometheus)
