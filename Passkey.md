@@ -17,3 +17,5 @@
 * https://www.passkeys.com/index.html
 * https://webauthn.io/
 * https://www.passkeycentral.org/home/
+* https://passkeys.dev/
+* https://webauthn.guide/
