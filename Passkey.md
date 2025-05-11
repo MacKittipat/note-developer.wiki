@@ -12,3 +12,8 @@
 * Too many password to remember
 * Passwork leak, Service providers do not store passwords, only public keys. This means that even if a service provider's database is breached, attackers cannot obtain user credentials.
 * etc
+
+### References 
+* https://www.passkeys.com/index.html
+* https://webauthn.io/
+* https://www.passkeycentral.org/home/
