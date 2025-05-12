@@ -8,3 +8,4 @@
 
 ## References 
 * https://thesecmaster.com/blog/what-are-the-different-types-of-certificate-formats
+* https://www.ibm.com/support/pages/system/files/inline-files/An_Overview_of_x.509_certificates.pdf
