@@ -95,6 +95,7 @@
 ### AI
 * [Generative AI](https://github.com/MacKittipat/note-developer/wiki/Generative-AI)
 * [AI Agent](https://github.com/MacKittipat/note-developer/wiki/AI-Agent)
+* [AI Tools](https://github.com/MacKittipat/note-developer/wiki/AI-Tools)
 
 ### Authentication 
 * [Passkey](https://github.com/MacKittipat/note-developer/wiki/Passkey)
