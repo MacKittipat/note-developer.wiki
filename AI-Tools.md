@@ -6,3 +6,6 @@
 
 ## Agent 
 * https://github.com/cline/cline, Coding Agent in IDE
+
+## LLM
+* https://docs.opentyphoon.ai/en/
