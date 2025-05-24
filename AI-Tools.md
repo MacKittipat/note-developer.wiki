@@ -1,2 +1,8 @@
+## Workflow
+* https://github.com/n8n-io/n8n
+
 ## API 
 * https://openrouter.ai/
+
+## Agent 
+* https://github.com/cline/cline, Coding Agent in IDE
