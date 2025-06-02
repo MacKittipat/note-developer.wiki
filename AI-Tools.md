@@ -3,6 +3,7 @@
 
 ## API 
 * https://openrouter.ai/
+* https://www.together.ai/
 
 ## Agent 
 * https://github.com/cline/cline, Coding Agent in IDE
