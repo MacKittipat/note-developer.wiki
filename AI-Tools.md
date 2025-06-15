@@ -14,3 +14,6 @@
 ## Chat 
 * https://poe.com/
 * https://chat4data.ai/
+
+# Search
+* https://www.tavily.com/
