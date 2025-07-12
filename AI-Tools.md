@@ -14,6 +14,7 @@
 ## Chat 
 * https://poe.com/
 * https://chat4data.ai/
+* https://github.com/danny-avila/LibreChat
 
 # Search
 * https://www.tavily.com/
