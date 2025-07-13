@@ -15,6 +15,7 @@
 
 ### Backend
 * https://appwrite.io/
+* https://github.com/honojs/hono
 
 ### Database
 * https://kysely.dev/
