@@ -52,6 +52,8 @@
 * https://supertokens.com/
 * https://lucia-auth.com/
 * https://docs.permify.co/docs/permify-overview/intro
+* https://arcticjs.dev/
+* https://www.authelia.com/
 
 ### Package Management
 * https://pnpm.io : Alternative to NPM but more efficient and save disk space
