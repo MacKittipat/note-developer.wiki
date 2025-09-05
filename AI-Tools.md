@@ -7,6 +7,7 @@
 
 ## Agent 
 * https://github.com/cline/cline, Coding Agent in IDE
+* https://ai.pydantic.dev/
 
 ## LLM
 * https://docs.opentyphoon.ai/en/
