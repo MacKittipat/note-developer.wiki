@@ -11,6 +11,7 @@
 
 ## LLM
 * https://docs.opentyphoon.ai/en/
+* https://lmstudio.ai/
 
 ## Chat 
 * https://poe.com/
