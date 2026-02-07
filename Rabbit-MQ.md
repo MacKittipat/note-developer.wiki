@@ -5,7 +5,7 @@ Term | Meaning
 Producer | Sends messages
 Consumer | Receives messages
 Queue | Stores messages
-Exchange | Routes messages
+Exchange | Routes messages. It receives messages from producers and pushes them to queues
 Binding | Rule linking exchange → queue
 Routing Key | Message tag used for routing
 
