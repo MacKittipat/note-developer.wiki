@@ -1,4 +1,4 @@
-## Core Concepts
+### Core Concepts
 
 Term | Meaning
 -- | --
@@ -9,7 +9,7 @@ Exchange | Routes messages. It receives messages from producers and pushes them 
 Binding | Rule linking exchange → queue
 Routing Key | Message tag used for routing
 
-## Message Flow
+### Message Flow
 ```
 Producer
    ↓
@@ -20,13 +20,15 @@ Queue
 Consumer
 ```
 
-## Exchange Type 
+### Exchange Type 
 
-### Direct Exchange
+#### Default Exchange
+
+#### Direct Exchange
 Direct exchange routes messages to queues using exact routing key match.
 Exchange checks which queues are bound with EXACT same key. Only those queues receive message.
 
-### Fanout Exchange
+#### Fanout Exchange
 Fanout exchange broadcasts messages to ALL bound queues.
 It ignores routing keys completely.
 
