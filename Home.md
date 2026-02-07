@@ -67,6 +67,7 @@
 * [Queue, Pub/Sub, Event Streaming](https://github.com/MacKittipat/note-developer/wiki/Queue,-Pub-Sub-and-Event-Streaming)
 * [Camel & ActiveMQ](https://github.com/MacKittipat/note-developer/wiki/Camel-&-ActiveMQ)
 * [Kafka](https://github.com/MacKittipat/note-developer/wiki/Kafka)
+* [RabbitMQ](https://github.com/MacKittipat/note-developer/wiki/Rabbit-MQ)
 * [Message Broker vs Event Streaming](https://github.com/MacKittipat/note-developer/wiki/Message-Broker-vs-Event-Streaming-Platform)
 * [Messaging Model](https://github.com/MacKittipat/note-developer/wiki/Messaging-Model)
 
